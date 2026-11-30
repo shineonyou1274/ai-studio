@@ -9,11 +9,11 @@ BGM은 영상 생성과 따로 만든다(Suno 또는 제미나이 Lyria, 아리�
 
 | 곡 | 쓰는 곳 | 느낌 | Suno·Lyria 스타일 문구(초안) |
 |---|---|---|---|
-| A 코믹 테마 | S02–S06, S09 후반(도주), S11 | 통통 튀는 90년대 가요 반주, 경쾌 | `1997 Korean pop instrumental, bouncy funky bass, bright synth brass stabs, drum machine, playful comedic, no vocals` |
+| A 코믹 테마 | S02–S06, S09 후반(도주), S10(아침 아이러니), S12 | 통통 튀는 90년대 가요 반주, 경쾌 | `1997 Korean pop instrumental, bouncy funky bass, bright synth brass stabs, drum machine, playful comedic, no vocals` |
 | B 아련 테마 | S01, S07, S08, S09 전반(프롬 등장, 미러볼 아래 몽환 편곡) | 카세트테이프 질감 피아노·신스 패드, 노을빛 그리움 | `1990s Korean ballad instrumental, lo-fi cassette warmth, soft electric piano, warm synth pad, nostalgic and tender, no vocals` |
-| C 반전·엔딩 | S10, S12 | B의 멜로디를 밝고 크게, 설렘과 통쾌함 | `uplifting 90s K-pop instrumental, same melody as a nostalgic theme but brighter, driving beat, sparkling synths, triumphant and romantic, no vocals` |
+| C 반전·엔딩 | S11, S13 | B의 멜로디를 밝고 크게, 설렘과 통쾌함 | `uplifting 90s K-pop instrumental, same melody as a nostalgic theme but brighter, driving beat, sparkling synths, triumphant and romantic, no vocals` |
 
-v2.0(12씬) 번호 기준. S09 프롬 등장은 B를 느린 왈츠·디스코 볼 느낌으로 편곡하면 B → C 사이 다리가 된다.
+v2.1(13씬) 번호 기준. S09 프롬 등장은 B를 느린 왈츠·디스코 볼 느낌으로 편곡하면 B → C 사이 다리가 된다.
 B와 C는 같은 멜로디로 이어지면 엔딩의 낙차가 커진다.
 
 ## 편집 규칙 (아리아 교훈)
