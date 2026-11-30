@@ -9,7 +9,7 @@ BGM은 영상 생성과 따로 만든다(Suno 또는 제미나이 Lyria, 아리�
 
 | 곡 | 쓰는 곳 | 느낌 | Suno·Lyria 스타일 문구(초안) |
 |---|---|---|---|
-| A 코믹 테마 | S02–S06, S09 후반(도주), S10(아침 아이러니), S12 | 통통 튀는 90년대 가요 반주, 경쾌 | `1997 Korean pop instrumental, bouncy funky bass, bright synth brass stabs, drum machine, playful comedic, no vocals` |
+| A 메인 테마 (2026-11-30: **터보풍**) | 각 화 오프닝·하굣길·코믹·도주 | 90년대 한국 유로댄스: 빠른 4비트 킥, 통통 튀는 신스 리드, 오케스트라 히트, 신나는데 살짝 아련 | `1997 Korean eurodance instrumental, 140 bpm four-on-the-floor kick, bright bouncy synth lead, orchestra hits, retro drum machine, catchy and nostalgic, no vocals` (실제 가수·곡 이름은 프롬프트에 넣지 않음) |
 | B 아련 테마 | S01, S07, S08, S09 전반(프롬 등장, 미러볼 아래 몽환 편곡) | 카세트테이프 질감 피아노·신스 패드, 노을빛 그리움 | `1990s Korean ballad instrumental, lo-fi cassette warmth, soft electric piano, warm synth pad, nostalgic and tender, no vocals` |
 | C 반전·엔딩 | S11, S13 | B의 멜로디를 밝고 크게, 설렘과 통쾌함 | `uplifting 90s K-pop instrumental, same melody as a nostalgic theme but brighter, driving beat, sparkling synths, triumphant and romantic, no vocals` |
 
