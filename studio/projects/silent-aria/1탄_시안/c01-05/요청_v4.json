@@ -1,0 +1,170 @@
+{
+ "requests": [
+  {
+   "index": 1,
+   "cut": "c02",
+   "params": {
+    "model": "seedance_2_5",
+    "prompt": "Cinematic. Empty opera stage <<<8d2d99b6-2add-448e-9ff4-adfde84e6912>>> after the show: house lights off, one dim cold work light, empty red seats in darkness. The singer <<<252b1374-c0a8-4292-a94c-b3a56ba92982>>> in <<<cc9a1218-81d2-4f41-a109-9f6bcf21fc8e>>> (black tailored jacket, cream shirt) stands alone. Static camera, 3/4 profile from his left at eye level, 85mm medium close-up. He has just finished singing to an empty hall; the applause is long gone. 0-2s: blank, distant gaze, face still, breathing slowly. 2-3.5s: without his expression changing, his eyes slowly fill and glisten. 3.5-5s: as if to hide it from no one, he lifts his chin very slightly, about 10 degrees, and blinks once; the tear stays in his eye. Lips stay closed the whole time. Keep each face's features and proportions consistent and clear throughout, no distortion or melting; the reference images are for identity and costume only. No open mouth, no gasp, no sobbing, no big head tilt. The reference video is an earlier take of this same shot: keep its stage, light and his look, but follow the new angle and the smaller acting written here. No text.",
+    "mode": "omni_reference",
+    "draft": true,
+    "resolution": "480p",
+    "aspect_ratio": "9:16",
+    "duration": 5,
+    "generate_audio": false,
+    "use_unlim": false,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "694b175d-301a-4435-bf0e-330aa72002b8"
+     },
+     {
+      "role": "video_references",
+      "value": "98fa783a-d63e-45e0-8bb6-920e4cb27677"
+     }
+    ]
+   }
+  },
+  {
+   "index": 2,
+   "cut": "c03a",
+   "params": {
+    "model": "seedance_2_5",
+    "prompt": "Cinematic. Candle-lit glass workshop <<<e520fa77-fdba-4fec-b608-4be29f51ffea>>> at night, warm amber light, glass glinting, private and quiet, only the two of them. Gentle handheld, medium two-shot from the side at her eye level. The glass artisan <<<4b59570d-d390-4e98-b9c9-58c9722fbd5d>>> in <<<a397808f-8946-4d0d-a8f1-b1696be41a21>>> (cream shirt rolled sleeves, grey-blue skirt, low ponytail, leather cord necklace) is deaf; the singer <<<252b1374-c0a8-4292-a94c-b3a56ba92982>>> in <<<cc9a1218-81d2-4f41-a109-9f6bcf21fc8e>>> hums softly for her. Height: he is about 187cm, she is about 167cm, a 20cm difference; the top of her head reaches just below his chin. 0-2s: she places her right palm flat on the side of his throat to feel the vibration of his humming, looking up at him, eyes smiling, lips closed; he looks down at her tenderly, still humming. 2-3.5s: he wraps both arms around her back and draws her in; she slides her arms up around his neck, rising slightly on her toes. 3.5-5s: he bends his head and presses a gentle kiss to her forehead; she closes her eyes and smiles. Keep each face's features and proportions consistent and clear throughout, no distortion or melting; the reference images are for identity and costume only. Natural body weight, both people move, no extra limbs. The reference video is an earlier take of this same scene: keep its workshop, light, costumes and the couple's look; follow the new action written here (forehead kiss, not a lip kiss). No text.",
+    "mode": "omni_reference",
+    "draft": true,
+    "resolution": "480p",
+    "aspect_ratio": "9:16",
+    "duration": 5,
+    "generate_audio": false,
+    "use_unlim": false,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "8eb8f5f0-76c8-4b2b-842c-a514558fc792"
+     },
+     {
+      "role": "image_references",
+      "value": "694b175d-301a-4435-bf0e-330aa72002b8"
+     },
+     {
+      "role": "video_references",
+      "value": "d2943889-bf07-4ad6-a789-6fae59f1da2e"
+     }
+    ]
+   }
+  },
+  {
+   "index": 3,
+   "cut": "c03b",
+   "params": {
+    "model": "seedance_2_5",
+    "prompt": "Cinematic. Candle-lit glass workshop <<<e520fa77-fdba-4fec-b608-4be29f51ffea>>>, warm amber light. Static camera, intimate over-the-shoulder close-up from behind the singer <<<252b1374-c0a8-4292-a94c-b3a56ba92982>>> in <<<cc9a1218-81d2-4f41-a109-9f6bcf21fc8e>>>; his shoulder and the back of his head are soft in the foreground, his head bowed toward her. The glass artisan <<<4b59570d-d390-4e98-b9c9-58c9722fbd5d>>> in <<<a397808f-8946-4d0d-a8f1-b1696be41a21>>> (low ponytail) is held in his embrace, her cheek resting on his shoulder, her face toward camera. Height: he is about 187cm, she is about 167cm, a 20cm difference; the top of her head reaches just below his chin. He holds her more deeply than she holds him: both his arms wrap fully around her back and press her close; his head leans down against hers. 0-1.5s: she glances slightly upward, content, then softly closes her eyes. 1.5-3.5s: a closed-mouth smile spreads slowly, eyes still closed and smiling; she loosens her arms for a moment. 3.5-5s: she wraps her arms tighter around his neck again, and he pulls her even closer in answer. Keep each face's features and proportions consistent and clear throughout, no distortion or melting; the reference images are for identity and costume only. No wide eyes, no open mouth. The reference video is an earlier take of this exact shot: keep her expression and timing as in it; change only his embrace to be deeper and responsive as written here. No text.",
+    "mode": "omni_reference",
+    "draft": true,
+    "resolution": "480p",
+    "aspect_ratio": "9:16",
+    "duration": 5,
+    "generate_audio": false,
+    "use_unlim": false,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "8eb8f5f0-76c8-4b2b-842c-a514558fc792"
+     },
+     {
+      "role": "image_references",
+      "value": "694b175d-301a-4435-bf0e-330aa72002b8"
+     },
+     {
+      "role": "video_references",
+      "value": "edb95568-f92c-4418-ba60-4f8a4585c977"
+     }
+    ]
+   }
+  },
+  {
+   "index": 4,
+   "cut": "c04",
+   "params": {
+    "model": "seedance_2_5",
+    "prompt": "Cinematic. Inside the witch's private room at night: dark old wood, a small round table, candles and one low lamp, deep shadows. The witch <<<86380cfe-c0aa-471f-89b0-24693be4f1d2>>> in <<<3fd6fca1-1e99-4cc2-897f-e11f3b24a252>>> (black lace dress), bare hands, wearing the empty clear teardrop pendant <<<c0e2c827-103c-4db5-bb95-d5bbf3f21dbc>>> on a thin silver chain, perfectly transparent with no light inside. 0-2s: low camera on the hem of her dress sweeping the floor as she walks slowly; the camera rises and arcs a quarter circle around her to reveal her figure. 2-3.5s: she stops beside the table, chin lifted slightly, eyes looking down, a small closed-lip smile, a short breath out through the nose — someone who has already won. 3.5-5s: her fingertips idly roll the empty glass pendant. Slow, unhurried movement. Keep each face's features and proportions consistent and clear throughout, no distortion or melting; the reference images are for identity and costume only. No glowing pendant, no gloves, no wide grin. The reference video shows this witch and this pendant: keep her face, dress and the pendant's look; the setting and action are new as written here. No text.",
+    "mode": "omni_reference",
+    "draft": true,
+    "resolution": "480p",
+    "aspect_ratio": "9:16",
+    "duration": 5,
+    "generate_audio": false,
+    "use_unlim": false,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "ad07f6c5-3802-4820-8507-0570344a4334"
+     },
+     {
+      "role": "video_references",
+      "value": "18cf46c2-3abb-4f53-9480-aac565fdcaea"
+     }
+    ]
+   }
+  },
+  {
+   "index": 5,
+   "cut": "c05a",
+   "params": {
+    "model": "seedance_2_5",
+    "prompt": "Cinematic. The old stone street <<<c7ee1e55-0394-4e82-8a4f-752d46df1865>>> at golden sunset, warm low backlight, a happy memory. Medium-wide, slight handheld, camera behind her. The singer <<<252b1374-c0a8-4292-a94c-b3a56ba92982>>> in <<<cc9a1218-81d2-4f41-a109-9f6bcf21fc8e>>> walks a few steps ahead; the deaf glass artisan <<<4b59570d-d390-4e98-b9c9-58c9722fbd5d>>> in <<<a397808f-8946-4d0d-a8f1-b1696be41a21>>> (cream shirt rolled sleeves, grey-blue skirt, low ponytail) follows, looking down at the cobblestones. Height: he is about 187cm, she is about 167cm, a 20cm difference; the top of her head reaches just below his chin. Playful: he stops on purpose, knowing she cannot hear his steps stop. 0-1.5s: he slows, plants his feet and turns around to face her. 1.5-3s: she nearly walks into him, looks up, startled; her shoulders lift slightly and her eyes go round for an instant. 3-5s: the surprise melts into a big laugh, eyes smiling; he grins down at her. Keep each face's features and proportions consistent and clear throughout, no distortion or melting; the reference images are for identity and costume only. Natural walking weight, no jumping. The reference video is an earlier take of this scene: keep the street, sunset light, costumes and their look; follow the action written here. No text.",
+    "mode": "omni_reference",
+    "draft": true,
+    "resolution": "480p",
+    "aspect_ratio": "9:16",
+    "duration": 5,
+    "generate_audio": false,
+    "use_unlim": false,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "8eb8f5f0-76c8-4b2b-842c-a514558fc792"
+     },
+     {
+      "role": "image_references",
+      "value": "694b175d-301a-4435-bf0e-330aa72002b8"
+     },
+     {
+      "role": "video_references",
+      "value": "af76a346-8ce5-4c47-a45b-d54cf28e7502"
+     }
+    ]
+   }
+  },
+  {
+   "index": 6,
+   "cut": "c05b",
+   "params": {
+    "model": "seedance_2_5",
+    "prompt": "Cinematic. The old stone street <<<c7ee1e55-0394-4e82-8a4f-752d46df1865>>> at golden sunset, warm low backlight, a happy memory. Static medium-wide shot from the side. The singer <<<252b1374-c0a8-4292-a94c-b3a56ba92982>>> in <<<cc9a1218-81d2-4f41-a109-9f6bcf21fc8e>>> and the glass artisan <<<4b59570d-d390-4e98-b9c9-58c9722fbd5d>>> in <<<a397808f-8946-4d0d-a8f1-b1696be41a21>>> (cream shirt, grey-blue skirt, low ponytail) stand face to face, laughing. Height: he is about 187cm, she is about 167cm, a 20cm difference; the top of her head reaches just below his chin. 0-1.5s: he bends his knees, slides both hands under her arms and lifts her up, lips pressed together with effort; she holds his shoulders, laughing. 1.5-3s: he holds her up for a moment, her knees softly bent together, she smiles down at him. 3-5s: he lowers her gently until her feet touch the ground and wraps her in a tight hug; both close their eyes and smile. Keep each face's features and proportions consistent and clear throughout, no distortion or melting; the reference images are for identity and costume only. Natural body weight, no kicking or flailing legs, no extra limbs. The reference video is an earlier take of this scene: keep the street, sunset light, costumes and the lift; follow the action written here, with calm legs. No text.",
+    "mode": "omni_reference",
+    "draft": true,
+    "resolution": "480p",
+    "aspect_ratio": "9:16",
+    "duration": 5,
+    "generate_audio": false,
+    "use_unlim": false,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "8eb8f5f0-76c8-4b2b-842c-a514558fc792"
+     },
+     {
+      "role": "image_references",
+      "value": "694b175d-301a-4435-bf0e-330aa72002b8"
+     },
+     {
+      "role": "video_references",
+      "value": "af76a346-8ce5-4c47-a45b-d54cf28e7502"
+     }
+    ]
+   }
+  }
+ ]
+}
