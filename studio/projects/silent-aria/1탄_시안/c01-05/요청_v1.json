@@ -1,0 +1,88 @@
+{
+ "requests": [
+  {
+   "index": 1,
+   "params": {
+    "model": "seedance_2_5",
+    "prompt": "Cinematic dark fairy-tale, night. Tight close-up on the chest of the witch <<<86380cfe-c0aa-471f-89b0-24693be4f1d2>>> wearing <<<3fd6fca1-1e99-4cc2-897f-e11f3b24a252>>>: black lace high collar, and the empty clear teardrop glass pendant <<<c0e2c827-103c-4db5-bb95-d5bbf3f21dbc>>> on a thin silver chain, perfectly transparent with no light inside. Background is the night street <<<c7ee1e55-0394-4e82-8a4f-752d46df1865>>> as soft out-of-focus warm streetlamp bokeh. She breathes slowly; the pendant rises and falls gently on her chest and catches one cold glint of streetlamp light. Face not visible, frame cuts at the chin. Very slow push-in. Ominous, quiet. No text.",
+    "mode": "omni_reference",
+    "draft": true,
+    "resolution": "480p",
+    "aspect_ratio": "9:16",
+    "duration": 5,
+    "generate_audio": false,
+    "use_unlim": false
+   }
+  },
+  {
+   "index": 2,
+   "params": {
+    "model": "seedance_2_5",
+    "prompt": "Cinematic, empty opera stage <<<8d2d99b6-2add-448e-9ff4-adfde84e6912>>> after the show: house lights off, one dim cold work light, empty seats in darkness. The opera singer <<<252b1374-c0a8-4292-a94c-b3a56ba92982>>> wearing <<<cc9a1218-81d2-4f41-a109-9f6bcf21fc8e>>> (black tailored jacket, cream shirt) stands alone, filmed from a 3/4 front angle at chest height, medium close-up. 0-1.5s: his eyes are unfocused, staring at nothing, face still. 1.5-2.5s: a tear wells in his eye; he notices it and gives a tiny startled flinch, as if surprised at himself. 2.5-4s: he tilts his head up about 45 degrees, looking up into the dark so the tear will not fall, and lets out one small soft breath through parted lips, a quiet sigh. 4-5s: he holds still, eyes glistening, looking up. Subtle restrained acting, no sobbing. Static camera. No text.",
+    "mode": "omni_reference",
+    "draft": true,
+    "resolution": "480p",
+    "aspect_ratio": "9:16",
+    "duration": 5,
+    "generate_audio": false,
+    "use_unlim": false
+   }
+  },
+  {
+   "index": 3,
+   "params": {
+    "model": "seedance_2_5",
+    "prompt": "Cinematic, warm candle-lit glass workshop <<<e520fa77-fdba-4fec-b608-4be29f51ffea>>>, amber light, glass pieces glinting, intimate and private, only the two of them. Handheld camera, close two-shot. The glass artisan <<<4b59570d-d390-4e98-b9c9-58c9722fbd5d>>> wearing <<<a397808f-8946-4d0d-a8f1-b1696be41a21>>> (cream shirt with rolled sleeves, grey-blue skirt, low ponytail, leather cord necklace) and the singer <<<252b1374-c0a8-4292-a94c-b3a56ba92982>>> wearing <<<cc9a1218-81d2-4f41-a109-9f6bcf21fc8e>>> stand facing each other. 0-1.5s: her hands rest softly on the sides of his neck, feeling his throat, both smiling. 1.5-3s: she pulls him in and they embrace tightly. 3-5s: they share a gentle tender kiss, then fold into a close hug. Faces consistent, natural lips. Warm, everything-in-the-world happiness. No text.",
+    "mode": "omni_reference",
+    "draft": true,
+    "resolution": "480p",
+    "aspect_ratio": "9:16",
+    "duration": 5,
+    "generate_audio": false,
+    "use_unlim": false
+   }
+  },
+  {
+   "index": 4,
+   "params": {
+    "model": "seedance_2_5",
+    "prompt": "Cinematic, warm candle-lit glass workshop <<<e520fa77-fdba-4fec-b608-4be29f51ffea>>>, amber light. Static camera, intimate over-the-shoulder close-up: the singer <<<252b1374-c0a8-4292-a94c-b3a56ba92982>>> wearing <<<cc9a1218-81d2-4f41-a109-9f6bcf21fc8e>>> is seen from behind, his shoulder in soft foreground; the glass artisan <<<4b59570d-d390-4e98-b9c9-58c9722fbd5d>>> wearing <<<a397808f-8946-4d0d-a8f1-b1696be41a21>>> (low ponytail) rests her chin on his shoulder in a tight hug, her face toward camera. 0-1s: her eyes glance slightly upward for a moment, content. 1-1.5s: she softly closes her eyes. 1.5-2.5s: half a second later her lips spread into a closed-mouth smile, mouth not opening. 2.5-5s: still smiling, she squeezes her arms tighter around his neck and keeps her eyes closed, deeply satisfied, as if she has everything. When she smiles her eyes stay soft and smiling, not wide. No text.",
+    "mode": "omni_reference",
+    "draft": true,
+    "resolution": "480p",
+    "aspect_ratio": "9:16",
+    "duration": 5,
+    "generate_audio": false,
+    "use_unlim": false
+   }
+  },
+  {
+   "index": 5,
+   "params": {
+    "model": "seedance_2_5",
+    "prompt": "Cinematic, night street <<<c7ee1e55-0394-4e82-8a4f-752d46df1865>>>, an outdoor cafe table under warm streetlamps. The witch <<<86380cfe-c0aa-471f-89b0-24693be4f1d2>>> wearing <<<3fd6fca1-1e99-4cc2-897f-e11f3b24a252>>> (black lace dress) and the empty clear teardrop pendant <<<c0e2c827-103c-4db5-bb95-d5bbf3f21dbc>>>. 0-2s: camera starts low on the hem of her black dress at the ground as she walks, then rises upward while orbiting half a circle around her, revealing her whole figure. 2-3.5s: she stops at the cafe table, face front, chin lifted about 10 degrees to her right, eyes looking down, haughty; corners of her mouth curl into a satisfied smile and she exhales through her nose. 3.5-5s: she pulls off one black glove and drops it on the table, then idly toys with the empty glass pendant between her fingers. The walk of someone who has already won. No text.",
+    "mode": "omni_reference",
+    "draft": true,
+    "resolution": "480p",
+    "aspect_ratio": "9:16",
+    "duration": 5,
+    "generate_audio": false,
+    "use_unlim": false
+   }
+  },
+  {
+   "index": 6,
+   "params": {
+    "model": "seedance_2_5",
+    "prompt": "Cinematic, the same street <<<c7ee1e55-0394-4e82-8a4f-752d46df1865>>> at golden sunset, warm low orange light, past memory, happy. The singer <<<252b1374-c0a8-4292-a94c-b3a56ba92982>>> wearing <<<cc9a1218-81d2-4f41-a109-9f6bcf21fc8e>>> walks a little fast ahead; the glass artisan <<<4b59570d-d390-4e98-b9c9-58c9722fbd5d>>> wearing <<<a397808f-8946-4d0d-a8f1-b1696be41a21>>> (cream shirt rolled sleeves, grey-blue skirt, low ponytail, leather cord necklace) follows behind. Medium-wide shot, slight handheld. 0-1s: he suddenly turns around; she is startled, shoulders lift and drop, her eyes go round for an instant. 1-1.8s: her surprise instantly turns into a big open-mouthed laugh, eyes smiling. 1.8-3s: he turns fully, slides his hands under her arms and lifts her up into the air, his lips pressed tight with effort; she squeals then laughs, eyes still smiling. 3-5s: he lowers her gently to the ground and wraps her in a tight hug; both close their eyes tight and smile. Natural body weight and physics, faces consistent. No text.",
+    "mode": "omni_reference",
+    "draft": true,
+    "resolution": "480p",
+    "aspect_ratio": "9:16",
+    "duration": 5,
+    "generate_audio": false,
+    "use_unlim": false
+   }
+  }
+ ]
+}

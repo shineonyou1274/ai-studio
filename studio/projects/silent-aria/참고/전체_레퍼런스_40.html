@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>전체 레퍼런스 40개</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#121315;color:#f3f1ed;font:16px/1.55 system-ui,sans-serif}main{max-width:1190px;margin:auto;padding:54px 24px}h1{font-size:clamp(32px,6vw,58px);letter-spacing:-.06em;line-height:1.1;margin:0 0 12px}h2{font-size:22px;margin:4px 0}p{margin:8px 0}a{color:#ffb6c9}header p,.muted,small{color:#bdb9bd}.filters{margin:30px 0 16px;display:grid;grid-template-columns:2fr repeat(4,1fr) auto;gap:10px;align-items:end}label{display:grid;gap:5px;color:#d1cbd1;font-size:14px}input,select,button,.action,summary{font:inherit;color:inherit}input,select,button,.action{border:1px solid #575158;background:#242226;border-radius:8px;padding:9px 11px;min-width:0}button,summary{cursor:pointer}#venice[aria-pressed="true"]{background:#ffb6c9;color:#291420;border-color:#ffb6c9}.action{text-decoration:none;background:#ffb6c9;color:#291420;border-color:#ffb6c9;font-weight:650}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid #ffb6c9;outline-offset:3px}#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}.card{display:flex;flex-direction:column;background:#1c1b1e;border:1px solid #39363b;border-radius:14px;padding:19px}.archive-links{display:flex;flex-wrap:wrap;gap:6px 16px}.tech{color:#ffb6c9;font-size:14px}.tags{display:flex;gap:6px;flex-wrap:wrap}.tags button{padding:2px 8px;font-size:13px}.prompt{padding:12px;background:#121215;border-radius:8px;color:#e2dce0;font-size:14px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:8px}.actions>*{font-size:14px}details{margin-top:12px;font-size:14px}details input{width:100%;margin-top:7px}iframe{width:100%;aspect-ratio:16/9;border:0;margin-top:8px}video{width:100%;max-height:270px;margin-top:8px}#notice{min-height:1.5em;color:#ffb6c9}@media(max-width:760px){main{padding:35px 16px}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.browse{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px}.browse button{padding:10px 14px}.browse button[aria-pressed=true]{border-color:#ffb6c9;color:#ffb6c9}
+</style>
+<main>
+<header>
+<h1>전체 레퍼런스 40개</h1>
+<p>보고 싶은 장면을 누르면 관련 카드가 펼쳐져요.</p>
+<details>
+<summary>광고 아카이브 바로가기</summary>
+<ul class="archive-links">
+<li><a href="https://tvcf.co.kr/" target="_blank" rel="noopener noreferrer">TVCF · 국내 CF</a></li>
+<li><a href="https://www.adic.or.kr/ad/tv/list.do" target="_blank" rel="noopener noreferrer">광고정보센터 · 국내 TVCF</a></li>
+<li><a href="https://www.adsoftheworld.com/" target="_blank" rel="noopener noreferrer">Ads of the World · 해외 캠페인</a></li>
+<li><a href="https://ads.tiktok.com/business/creativecenter/inspiration/topads/pc/en" target="_blank" rel="noopener noreferrer">TikTok Top Ads · 숏폼</a></li>
+<li><a href="https://business.facebook.com/ads/library" target="_blank" rel="noopener noreferrer">Meta 광고 라이브러리</a></li>
+<li><a href="https://eyecannndy.com/" target="_blank" rel="noopener noreferrer">Eyecandy · 영상 기법</a></li>
+</ul>
+</details>
+</header>
+<p><a class="action" href="venice-magic.html">중세 베네치아 마법 장면 16개 열기 →</a> <a href="eyecandy-reference.html">앱 첫 화면으로</a></p>
+<h2>어떤 장면을 보고 싶어요?</h2>
+<div id="browse" class="browse"></div>
+<details><summary>검색 · 세부 필터</summary>
+<section class="filters" aria-label="레퍼런스 필터">
+<label>검색<input id="search" type="search" placeholder="예: 불안, 복도, Dolly Zoom"></label>
+<label>감정<select id="mood"></select></label>
+<label>상황<select id="scene"></select></label>
+<label>기법<select id="tech"></select></label>
+<label>출처<select id="source"></select></label>
+<button id="reset" type="button">초기화</button>
+</section></details>
+<p id="count" class="muted" aria-live="polite"></p>
+<p id="notice" role="status"></p>
+<section id="grid" aria-label="레퍼런스 카드"></section>
+<noscript><style>#browse,.filters,#browse+details{display:none}</style><article class="card"><small>TVCF · 브랜드 캠페인</small><h2>배달의민족 · 처음맛난날</h2><p>음식과 함께한 순간을 어떤 행동과 소품으로 기억하게 하는지 살펴보세요.</p><a href="https://v.tvcf.co.kr/play/ah17922-980488">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>A fixed medium shot of a kitchen table at dusk. A parent slides a warm bowl toward a child. Cut to the child&#x27;s hands curling around the bowl as steam catches the window light.</details></article><article class="card"><small>Nike Newsroom · 스포츠 캠페인</small><h2>Nike · Why Do It?</h2><p>첫 시도와 다시 시도하는 순간을 어떤 순서와 리듬으로 이어갈지 참고하세요.</p><a href="https://about.nike.com/en/newsroom/releases/nike-why-do-it-campaign">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>Start on a hesitant runner at an empty track. Cut between a skater stepping back onto her board and the runner finally taking the first stride. Let shoe impacts set the editing rhythm.</details></article><article class="card"><small>Nike Newsroom · 스포츠 캠페인</small><h2>Nike · Winning Isn’t for Everyone</h2><p>승부욕을 내레이션으로 표현하고 여러 종목의 장면을 한 흐름으로 엮는 방식을 참고하세요.</p><a href="https://about.nike.com/en/newsroom/releases/winning-isnt-for-everyone-campaign">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>Cut between a sprinter settling into the blocks and a basketball player waiting at the free throw line. Hold briefly on each athlete&#x27;s eyes, then cut on the first explosive movement.</details></article><article class="card"><small>Ads of the World · 공익 캠페인</small><h2>Metro Trains · Dumb Ways to Die</h2><p>짧은 캐릭터 에피소드와 반복되는 노래가 캠페인 메시지로 모이는 구조를 참고하세요.</p><a href="https://www.adsoftheworld.com/campaigns/dumb-ways-to-die">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>A flat, pastel 2D animation in three short beats. Three round mascots narrowly avoid dropping their groceries, each recovering on the same musical beat. End with all three setting their bags down together.</details></article><article class="card"><small>Apple Newsroom · 제품 기능</small><h2>Apple · One Night on iPhone 7</h2><p>야간 사진 캠페인. 제품의 저조도 성능을 밤 풍경의 색과 질감으로 보여주는 접근을 참고하세요.</p><a href="https://www.apple.com/newsroom/2017/01/behind-apples-new-campaign-one-night-on-iphone-7/">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>At midnight, hold a wide shot of a quiet street after rain. Move slowly toward a puddle reflecting a blue shop sign while a cyclist passes through the edge of frame.</details></article><article class="card"><small>이노션 · 기술과 일상</small><h2>현대자동차그룹 · 세상에서 가장 조용한 택시</h2><p>택시라는 익숙한 공간에서 기술의 사용 순간과 승객의 반응을 어떻게 연결하는지 보세요.</p><a href="https://www.innocean.com/ww-ko/work/recent/738">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>Inside a parked taxi at night, cut from a dashboard light pulsing to the driver noticing the signal, then to a passenger relaxing in the back seat.</details></article><article class="card"><small>현대자동차그룹 · 브랜드 캠페인</small><h2>현대자동차그룹 · 디어 마이 히어로</h2><p>평범한 노동의 구체적인 디테일로 인물을 먼저 보여주는 구성을 참고하세요.</p><a href="https://www.hyundaimotorgroup.com/ko/story/CONT0000000000050743">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>At dawn, follow a municipal worker from behind as he puts on gloves, greets a colleague, and starts his route. Hold on small gestures between tasks.</details></article><article class="card"><small>현대자동차그룹 · 기술과 일상</small><h2>현대자동차그룹 · 리틀빅 이모션</h2><p>제품을 사용하는 사람의 표정 변화로 기술의 역할을 전달하는 데 참고하세요.</p><a href="https://www.hyundaimotorgroup.com/ko/story/CONT0000000000001844">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>Frame a child at eye level in a quiet waiting room. Follow her gaze as a tiny electric car rolls into view, then hold on her face as her shoulders relax.</details></article><article class="card"><small>한국관광공사 · 관광 홍보</small><h2>한국관광공사 · Feel the Rhythm of Korea: SEOUL</h2><p>장소를 바꿔도 음악과 안무의 리듬을 유지하는 방식을 보세요.</p><a href="https://www.youtube.com/watch?v=3P1CnWI62Ik">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>Cut on the beat between three city landmarks. At each location, dancers enter in a wide shot and finish the same two-step phrase before the next cut.</details></article><article class="card"><small>Volvo Trucks · 제품 기능</small><h2>Volvo Trucks · The Epic Split</h2><p>대칭을 유지한 채 화면이 넓어지면서 제품의 움직임이 얼마나 정밀한지 드러나는 구성을 보세요.</p><a href="https://www.youtube.com/watch?v=M7FIvfx5J10">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>Start tight on a precision instrument. Pull back slowly on the center axis to reveal two platforms sliding apart at exactly the same speed, with the instrument remaining centered.</details></article><article class="card"><small>Ogilvy · 사회적 메시지</small><h2>Dove · Real Beauty Sketches</h2><p>인터뷰에서 나온 두 시점을 나란히 배치해 마지막 공개에 의미가 생기도록 하는 구조를 참고하세요.</p><a href="https://www.ogilvy.com/work/real-beauty-sketches">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>Intercut two interviewees describing the same room from memory with close-ups of an illustrator sketching. Reveal both drawings side by side, then hold on their reactions.</details></article><article class="card"><small>Eyecandy · 운하·물</small><h2>운하의 반영이 먼저 움직인다</h2><p>실제 인물은 멈춰 두고 반영만 먼저 움직인다. 반영을 수면 마스크 안에 가두고 물결 왜곡을 얹는다.</p><a href="https://eyecannndy.com/technique/reflections">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>Locked low shot beside a moonlit Venetian canal. A masked figure stands still on the bridge while their reflection slowly turns its head toward the camera. Small ripples distort only the reflection.</details></article><article class="card"><small>Eyecandy · 운하·물</small><h2>운하에서 물이 거꾸로 솟는다</h2><p>물기둥의 그림자와 물방울을 수면에 연결한다. 배경은 고정하고 물 시뮬레이션만 역방향으로 움직인다.</p><a href="https://eyecannndy.com/technique/surrealism">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>A fixed wide shot of a medieval Venetian canal at night. Droplets rise from the canal and converge into a thin suspended ribbon of water above a stone landing. The rest of the canal ripples gently.</details></article><article class="card"><small>Eyecandy · 운하·물</small><h2>물 아래로 가라앉는 등불</h2><p>바닥 쪽으로 갈수록 색과 대비를 낮추고 등불 주변에만 따뜻한 빛을 남긴다.</p><a href="https://eyecannndy.com/technique/underwater">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>Below the surface of a Venetian canal, a tiny lantern sinks slowly past mossy stone steps. Its flame still burns inside the sealed glass, lighting drifting silt as the camera holds still.</details></article><article class="card"><small>Eyecandy · 운하·물</small><h2>은빛 물안개에 배가 떠오른다</h2><p>배 바로 아래에 물결과 그림자를 남겨 공중에 떠 있는 높이가 읽히게 한다.</p><a href="https://eyecannndy.com/technique/floating">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>Wide side view of a small wooden boat drifting along a foggy medieval Venetian canal. The boat rises one handspan above the water, leaving its moving reflection below as droplets fall from the hull.</details></article><article class="card"><small>Eyecandy · 거울·포털</small><h2>황동 거울이 다른 베네치아를 비춘다</h2><p>거울 테두리는 고정하고 내부 풍경에만 카메라 이동에 따른 시차를 준다.</p><a href="https://eyecannndy.com/technique/object-portal">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>Slow push toward a tarnished brass mirror in a candlelit Venetian room. Inside its frame, a sunlit city square moves with realistic parallax as the camera advances; the dark room stays visible around the glass.</details></article><article class="card"><small>Eyecandy · 거울·포털</small><h2>가면의 눈구멍 너머로 들어간다</h2><p>화면을 검게 가리는 가면 가장자리에 컷을 숨기고 다음 샷의 전진 속도를 맞춘다.</p><a href="https://eyecannndy.com/technique/object-portal">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>Push slowly toward the dark eyehole of a stationary Venetian carnival mask. The black edge fills the frame, then the same forward motion emerges into an empty moonlit courtyard.</details></article><article class="card"><small>Eyecandy · 가면·변신</small><h2>가면 밑으로 다른 얼굴이 번진다</h2><p>눈과 입 위치를 기준으로 변형을 고정하고 변화는 가면의 윤곽선에서 시작한다.</p><a href="https://eyecannndy.com/technique/morphing">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>A steady close-up of a figure in a carved leather Venetian mask. The mask surface gradually turns from worn leather to living skin, spreading inward from the edges while the eye positions and head shape stay fixed.</details></article><article class="card"><small>Eyecandy · 가면·변신</small><h2>까마귀 떼가 망토로 모인다</h2><p>검은 실루엣이 인물 뒤를 완전히 덮는 순간 망토의 천 움직임으로 연결한다.</p><a href="https://eyecannndy.com/technique/morphing">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>Backlit wide shot in a narrow Venetian alley. A flock of dark birds sweeps behind a stationary figure, gathering into a black cloth cloak that drops naturally over the shoulders.</details></article><article class="card"><small>Eyecandy · 가면·변신</small><h2>그림자가 주인보다 늦게 멈춘다</h2><p>고정 카메라에서 벽 그림자만 별도 레이어로 만들고 인물이 멈춘 뒤 두 박자 더 움직인다.</p><a href="https://eyecannndy.com/technique/silhouette">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>Side view of a masked traveler stopping beside a plaster wall. A single lantern casts a sharp silhouette. The traveler freezes, but the shadow takes one more step before coming to a stop.</details></article><article class="card"><small>Eyecandy · 촛불·빛</small><h2>촛불이 차례로 푸르게 변한다</h2><p>불꽃만 색을 바꾸고 변화가 닿은 벽과 손에 약한 파란 반사광을 더한다.</p><a href="https://eyecannndy.com/technique/color-shift">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>Locked close-up along a row of beeswax candles in a stone chapel. The flames shift from amber to deep blue one by one, casting brief cool reflections over the nearby stone.</details></article><article class="card"><small>Eyecandy · 촛불·빛</small><h2>벽에 빛으로 지도가 그려진다</h2><p>문양을 벽 평면에 맞추고 돌 틈에서 밝기가 끊기도록 만든다.</p><a href="https://eyecannndy.com/technique/projections">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>A thin amber line crawls along a rough stone wall, tracing a map of medieval Venetian canals. The light follows every crack and fades in the deeper mortar joints.</details></article><article class="card"><small>Eyecandy · 촛불·빛</small><h2>종소리에 맞춰 안개가 갈라진다</h2><p>전경과 후경 안개를 분리해 중앙 통로만 열고 양옆 안개는 흐르게 둔다.</p><a href="https://eyecannndy.com/technique/haze">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>Wide locked shot of a stone bridge before dawn. On a single bell strike, low fog peels slowly to both sides, revealing a solitary lantern in the middle of the bridge.</details></article><article class="card"><small>Eyecandy · 유물·연금술</small><h2>잉크가 지도에서 빠져나온다</h2><p>종이 위 잉크가 실제로 줄어들게 하고 공중 잉크 아래로 접촉 그림자를 이어준다.</p><a href="https://eyecannndy.com/technique/surrealism">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>Overhead view of a parchment map lit by candlelight. A thin line of black ink lifts from the paper and curls into a small floating spiral, leaving the original line blank.</details></article><article class="card"><small>Eyecandy · 유물·연금술</small><h2>동전이 하나씩 공중에 멈춘다</h2><p>떨어지던 속도를 순서대로 감속시키고 동전마다 회전 타이밍을 다르게 준다.</p><a href="https://eyecannndy.com/technique/floating">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>A locked medium close-up on a wooden alchemist&#x27;s table. Six silver coins spill from a leather pouch and stop in midair one after another, each slowly rotating in the warm candlelight.</details></article><article class="card"><small>Eyecandy · 기억·환영</small><h2>폐허에 옛 연회가 겹쳐 보인다</h2><p>같은 카메라 구도로 현재와 과거를 겹치고 창과 기둥의 위치를 맞춘다.</p><a href="https://eyecannndy.com/technique/double-exposure">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>A static wide shot of an empty Venetian hall. A faint second exposure of a candlelit banquet appears over the room, with both layers perfectly aligned on the pillars and windows.</details></article><article class="card"><small>Eyecandy · 유물·연금술</small><h2>유리병 속 작은 폭풍</h2><p>유리의 굴절과 번개 반사광을 분리한다. 섬광이 병 주변 탁자에만 잠깐 닿게 한다.</p><a href="https://eyecannndy.com/technique/reflections">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>Macro close-up of a sealed handblown glass vial on an alchemist&#x27;s table. A miniature dark cloud turns inside. A brief flash lights the thick glass and the wood immediately beneath it.</details></article><article class="card"><small>Eyecandy · 낯선 공간</small><h2>복도 끝에서 들리는 소리</h2><p>미세한 흔들림을 유지하다 문 앞에서 움직임을 멈춘다.</p><a href="https://eyecannndy.com/technique/shaky-cam">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>A slightly shaky handheld camera follows her down a narrow hallway and stops just behind her as she reaches for the door.</details></article><article class="card"><small>Eyecandy · 낯선 공간</small><h2>공간이 어딘가 어긋나 보일 때</h2><p>문틀과 바닥이 기울어져 보이게 프레임을 잡는다.</p><a href="https://eyecannndy.com/technique/dutch-angle">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>Frame a closed door from the end of a hallway with the camera tilted 15 degrees. Hold the shot as a thin line of light appears beneath the door.</details></article><article class="card"><small>Eyecandy · 두 사람의 교감</small><h2>손끝에서 눈빛으로</h2><p>가까운 손끝에서 뒤쪽 인물의 눈으로 초점을 옮긴다.</p><a href="https://eyecannndy.com/technique/focal-shift">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>Across a café table, start with their nearly touching fingertips in sharp focus. Shift focus to her eyes as she looks up.</details></article><article class="card"><small>Eyecandy · 두 사람의 교감</small><h2>말 대신 남는 표정</h2><p>시선과 입꼬리의 작은 변화가 읽히는 크기로 잡는다.</p><a href="https://eyecannndy.com/technique/close-up">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>Hold a close-up on her face as her eyes drop to the table and the corner of her mouth slowly lifts.</details></article><article class="card"><small>Eyecandy · 이별 후</small><h2>기차가 떠나고 혼자 남음</h2><p>카메라를 고정하고 인물을 화면 가장자리에 작게 둔다.</p><a href="https://eyecannndy.com/technique/wide-shot">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>A locked-off wide shot of a train platform. One person stands small at the far edge of the frame as the train pulls away and exposes the empty tracks.</details></article><article class="card"><small>Eyecandy · 단서 발견</small><h2>사진 속 얼굴을 알아봄</h2><p>인물 크기를 유지하면서 배경의 원근만 달라지게 한다.</p><a href="https://eyecannndy.com/technique/dolly-zoom">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>As he recognizes the face in a photo, dolly toward him while zooming out. His face stays the same size as the corridor behind him appears to stretch.</details></article><article class="card"><small>Eyecandy · 회상</small><h2>유리창에 겹쳐지는 기억</h2><p>현재의 반사 위에 과거 풍경을 반투명하게 겹친다.</p><a href="https://eyecannndy.com/technique/double-exposure">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>A faint image of a childhood garden fades in over her reflection in a dark window. Both images remain visible as she slowly turns her head.</details></article><article class="card"><small>Eyecandy · 회상</small><h2>따뜻한 창가의 오후</h2><p>강한 빛과 어두운 경계에만 따뜻한 빛 번짐을 남긴다.</p><a href="https://eyecannndy.com/technique/halation">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>Late afternoon sunlight spills through a window, with a subtle reddish glow along the brightest edges of the window frame.</details></article><article class="card"><small>Eyecandy · 꿈</small><h2>아무도 없는 밤의 수영장</h2><p>익숙한 장소에 현실에서 어긋나는 디테일 하나를 넣는다.</p><a href="https://eyecannndy.com/technique/dreamcore">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>The camera glides through an empty indoor pool at night. Pink ceiling lights ripple across the tiles while the water stays perfectly still.</details></article><article class="card"><small>Eyecandy · 몽타주</small><h2>마감 직전의 세 동작</h2><p>짧은 세 컷의 길이를 점점 줄인다.</p><a href="https://eyecannndy.com/technique/quick-cuts">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>Cut from a hand grabbing keys to a shoe hitting a stair to an elevator door snapping shut. Each shot is shorter than the last.</details></article><article class="card"><small>Eyecandy · 장면 전환</small><h2>커피에서 레코드로</h2><p>두 컷에서 원의 중심 위치와 회전 방향을 맞춘다.</p><a href="https://eyecannndy.com/technique/match-cut">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>Overhead shot of coffee swirling clockwise. Cut to a vinyl record rotating clockwise, keeping the circle centered at the same scale.</details></article><article class="card"><small>Eyecandy · 제품 공개</small><h2>물방울 사이로 제품 공개</h2><p>렌즈가 표면 가까이에서 이동하다 제품 형태를 보여준다.</p><a href="https://eyecannndy.com/technique/probe-lens">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>Glide just above the condensation on a glass bottle, then pull back until the full bottle and label are visible.</details></article><article class="card"><small>Eyecandy · 반복·루프</small><h2>첫 프레임으로 돌아오는 복도</h2><p>가림을 이용해 마지막과 처음의 구도와 속도를 맞춘다.</p><a href="https://eyecannndy.com/technique/infinite">원본 보기 ↗</a><details><summary>영문 프롬프트</summary>Track sideways past a pillar that briefly fills the frame. As it clears, return to the opening composition at the same camera speed for a seamless loop.</details></article></noscript></main>
+<script>
+const techniqueReferences = [
+ ["복도 끝에서 들리는 소리","불안|긴장","낯선 공간","Handheld","shaky-cam","미세한 흔들림을 유지하다 문 앞에서 움직임을 멈춘다.","A slightly shaky handheld camera follows her down a narrow hallway and stops just behind her as she reaches for the door."],
+ ["공간이 어딘가 어긋나 보일 때","불안|낯섦","낯선 공간","Dutch Angle","dutch-angle","문틀과 바닥이 기울어져 보이게 프레임을 잡는다.","Frame a closed door from the end of a hallway with the camera tilted 15 degrees. Hold the shot as a thin line of light appears beneath the door."],
+ ["손끝에서 눈빛으로","설렘|친밀함","두 사람의 교감","Focal Shift","focal-shift","가까운 손끝에서 뒤쪽 인물의 눈으로 초점을 옮긴다.","Across a café table, start with their nearly touching fingertips in sharp focus. Shift focus to her eyes as she looks up."],
+ ["말 대신 남는 표정","설렘|친밀함","두 사람의 교감","Close-Up","close-up","시선과 입꼬리의 작은 변화가 읽히는 크기로 잡는다.","Hold a close-up on her face as her eyes drop to the table and the corner of her mouth slowly lifts."],
+ ["기차가 떠나고 혼자 남음","외로움|공허함","이별 후","Wide Shot","wide-shot","카메라를 고정하고 인물을 화면 가장자리에 작게 둔다.","A locked-off wide shot of a train platform. One person stands small at the far edge of the frame as the train pulls away and exposes the empty tracks."],
+ ["사진 속 얼굴을 알아봄","충격|긴장","단서 발견","Dolly Zoom","dolly-zoom","인물 크기를 유지하면서 배경의 원근만 달라지게 한다.","As he recognizes the face in a photo, dolly toward him while zooming out. His face stays the same size as the corridor behind him appears to stretch."],
+ ["유리창에 겹쳐지는 기억","그리움|몽환","회상","Double Exposure","double-exposure","현재의 반사 위에 과거 풍경을 반투명하게 겹친다.","A faint image of a childhood garden fades in over her reflection in a dark window. Both images remain visible as she slowly turns her head."],
+ ["따뜻한 창가의 오후","그리움|평온","회상","Halation","halation","강한 빛과 어두운 경계에만 따뜻한 빛 번짐을 남긴다.","Late afternoon sunlight spills through a window, with a subtle reddish glow along the brightest edges of the window frame."],
+ ["아무도 없는 밤의 수영장","몽환|낯섦","꿈","Dreamcore","dreamcore","익숙한 장소에 현실에서 어긋나는 디테일 하나를 넣는다.","The camera glides through an empty indoor pool at night. Pink ceiling lights ripple across the tiles while the water stays perfectly still."],
+ ["마감 직전의 세 동작","긴장|고조","몽타주","Quick Cuts","quick-cuts","짧은 세 컷의 길이를 점점 줄인다.","Cut from a hand grabbing keys to a shoe hitting a stair to an elevator door snapping shut. Each shot is shorter than the last."],
+ ["커피에서 레코드로","경쾌함","장면 전환","Match Cut","match-cut","두 컷에서 원의 중심 위치와 회전 방향을 맞춘다.","Overhead shot of coffee swirling clockwise. Cut to a vinyl record rotating clockwise, keeping the circle centered at the same scale."],
+ ["물방울 사이로 제품 공개","호기심","제품 공개","Probe","probe-lens","렌즈가 표면 가까이에서 이동하다 제품 형태를 보여준다.","Glide just above the condensation on a glass bottle, then pull back until the full bottle and label are visible."],
+ ["첫 프레임으로 돌아오는 복도","낯섦|몽환","반복·루프","Infinite Loop","infinite","가림을 이용해 마지막과 처음의 구도와 속도를 맞춘다.","Track sideways past a pillar that briefly fills the frame. As it clears, return to the opening composition at the same camera speed for a seamless loop."]
+];
+const campaignReferences = [
+ ["배달의민족 · 처음맛난날","따뜻함|그리움","브랜드 캠페인","브랜드 스토리","baemin-first-meal","음식과 함께한 순간을 어떤 행동과 소품으로 기억하게 하는지 살펴보세요.","A fixed medium shot of a kitchen table at dusk. A parent slides a warm bowl toward a child. Cut to the child's hands curling around the bowl as steam catches the window light.","TVCF","https://v.tvcf.co.kr/play/ah17922-980488"],
+ ["Nike · Why Do It?","도전|고조","스포츠 캠페인","스포츠 몽타주","nike-why-do-it","첫 시도와 다시 시도하는 순간을 어떤 순서와 리듬으로 이어갈지 참고하세요.","Start on a hesitant runner at an empty track. Cut between a skater stepping back onto her board and the runner finally taking the first stride. Let shoe impacts set the editing rhythm.","Nike Newsroom","https://about.nike.com/en/newsroom/releases/nike-why-do-it-campaign"],
+ ["Nike · Winning Isn’t for Everyone","긴장|투지","스포츠 캠페인","스포츠 몽타주","nike-winning","승부욕을 내레이션으로 표현하고 여러 종목의 장면을 한 흐름으로 엮는 방식을 참고하세요.","Cut between a sprinter settling into the blocks and a basketball player waiting at the free throw line. Hold briefly on each athlete's eyes, then cut on the first explosive movement.","Nike Newsroom","https://about.nike.com/en/newsroom/releases/winning-isnt-for-everyone-campaign"],
+ ["Metro Trains · Dumb Ways to Die","유머|낯섦","공익 캠페인","캐릭터 애니메이션","metro-dumb-ways","짧은 캐릭터 에피소드와 반복되는 노래가 캠페인 메시지로 모이는 구조를 참고하세요.","A flat, pastel 2D animation in three short beats. Three round mascots narrowly avoid dropping their groceries, each recovering on the same musical beat. End with all three setting their bags down together.","Ads of the World","https://www.adsoftheworld.com/campaigns/dumb-ways-to-die"],
+ ["Apple · One Night on iPhone 7","몽환|호기심","제품 기능","야간 촬영","apple-one-night","야간 사진 캠페인. 제품의 저조도 성능을 밤 풍경의 색과 질감으로 보여주는 접근을 참고하세요.","At midnight, hold a wide shot of a quiet street after rain. Move slowly toward a puddle reflecting a blue shop sign while a cyclist passes through the edge of frame.","Apple Newsroom","https://www.apple.com/newsroom/2017/01/behind-apples-new-campaign-one-night-on-iphone-7/"],
+ ["현대자동차그룹 · 세상에서 가장 조용한 택시","공감|따뜻함","기술과 일상","체험형 기술 데모","hyundai-quiet-taxi","택시라는 익숙한 공간에서 기술의 사용 순간과 승객의 반응을 어떻게 연결하는지 보세요.","Inside a parked taxi at night, cut from a dashboard light pulsing to the driver noticing the signal, then to a passenger relaxing in the back seat.","이노션","https://www.innocean.com/ww-ko/work/recent/738","0dshwSuoa6s"],
+ ["현대자동차그룹 · 디어 마이 히어로","감동|따뜻함","브랜드 캠페인","인물 다큐멘터리","hyundai-dear-hero","평범한 노동의 구체적인 디테일로 인물을 먼저 보여주는 구성을 참고하세요.","At dawn, follow a municipal worker from behind as he puts on gloves, greets a colleague, and starts his route. Hold on small gestures between tasks.","현대자동차그룹","https://www.hyundaimotorgroup.com/ko/story/CONT0000000000050743"],
+ ["현대자동차그룹 · 리틀빅 이모션","따뜻함|안도","기술과 일상","인물 중심 스토리","hyundai-little-big","제품을 사용하는 사람의 표정 변화로 기술의 역할을 전달하는 데 참고하세요.","Frame a child at eye level in a quiet waiting room. Follow her gaze as a tiny electric car rolls into view, then hold on her face as her shoulders relax.","현대자동차그룹","https://www.hyundaimotorgroup.com/ko/story/CONT0000000000001844"],
+ ["한국관광공사 · Feel the Rhythm of Korea: SEOUL","경쾌함|흥겨움","관광 홍보","춤·비트 편집","kto-seoul","장소를 바꿔도 음악과 안무의 리듬을 유지하는 방식을 보세요.","Cut on the beat between three city landmarks. At each location, dancers enter in a wide shot and finish the same two-step phrase before the next cut.","한국관광공사","https://www.youtube.com/watch?v=3P1CnWI62Ik","3P1CnWI62Ik"],
+ ["Volvo Trucks · The Epic Split","긴장|경이","제품 기능","대칭 구도·점진적 공개","volvo-epic-split","대칭을 유지한 채 화면이 넓어지면서 제품의 움직임이 얼마나 정밀한지 드러나는 구성을 보세요.","Start tight on a precision instrument. Pull back slowly on the center axis to reveal two platforms sliding apart at exactly the same speed, with the instrument remaining centered.","Volvo Trucks","https://www.youtube.com/watch?v=M7FIvfx5J10","M7FIvfx5J10"],
+ ["Dove · Real Beauty Sketches","공감|놀라움","사회적 메시지","인터뷰·결과 공개","dove-sketches","인터뷰에서 나온 두 시점을 나란히 배치해 마지막 공개에 의미가 생기도록 하는 구조를 참고하세요.","Intercut two interviewees describing the same room from memory with close-ups of an illustrator sketching. Reveal both drawings side by side, then hold on their reactions.","Ogilvy","https://www.ogilvy.com/work/real-beauty-sketches"]
+];
+const veniceReferences = [
+ ["운하의 반영이 먼저 움직인다", "불안", "운하·물", "Reflections", "venice-1", "실제 인물은 멈춰 두고 반영만 먼저 움직인다. 반영을 수면 마스크 안에 가두고 물결 왜곡을 얹는다.", "Locked low shot beside a moonlit Venetian canal. A masked figure stands still on the bridge while their reflection slowly turns its head toward the camera. Small ripples distort only the reflection.", "Eyecandy", "https://eyecannndy.com/technique/reflections", null, "중세 베네치아 마법"],
+ ["운하에서 물이 거꾸로 솟는다", "경이", "운하·물", "Magical realism", "venice-2", "물기둥의 그림자와 물방울을 수면에 연결한다. 배경은 고정하고 물 시뮬레이션만 역방향으로 움직인다.", "A fixed wide shot of a medieval Venetian canal at night. Droplets rise from the canal and converge into a thin suspended ribbon of water above a stone landing. The rest of the canal ripples gently.", "Eyecandy", "https://eyecannndy.com/technique/surrealism", null, "중세 베네치아 마법"],
+ ["물 아래로 가라앉는 등불", "공포", "운하·물", "Underwater", "venice-3", "바닥 쪽으로 갈수록 색과 대비를 낮추고 등불 주변에만 따뜻한 빛을 남긴다.", "Below the surface of a Venetian canal, a tiny lantern sinks slowly past mossy stone steps. Its flame still burns inside the sealed glass, lighting drifting silt as the camera holds still.", "Eyecandy", "https://eyecannndy.com/technique/underwater", null, "중세 베네치아 마법"],
+ ["은빛 물안개에 배가 떠오른다", "몽환", "운하·물", "Levitation", "venice-4", "배 바로 아래에 물결과 그림자를 남겨 공중에 떠 있는 높이가 읽히게 한다.", "Wide side view of a small wooden boat drifting along a foggy medieval Venetian canal. The boat rises one handspan above the water, leaving its moving reflection below as droplets fall from the hull.", "Eyecandy", "https://eyecannndy.com/technique/floating", null, "중세 베네치아 마법"],
+ ["황동 거울이 다른 베네치아를 비춘다", "호기심", "거울·포털", "Object Portal", "venice-5", "거울 테두리는 고정하고 내부 풍경에만 카메라 이동에 따른 시차를 준다.", "Slow push toward a tarnished brass mirror in a candlelit Venetian room. Inside its frame, a sunlit city square moves with realistic parallax as the camera advances; the dark room stays visible around the glass.", "Eyecandy", "https://eyecannndy.com/technique/object-portal", null, "중세 베네치아 마법"],
+ ["가면의 눈구멍 너머로 들어간다", "몽환", "거울·포털", "Object Portal", "venice-6", "화면을 검게 가리는 가면 가장자리에 컷을 숨기고 다음 샷의 전진 속도를 맞춘다.", "Push slowly toward the dark eyehole of a stationary Venetian carnival mask. The black edge fills the frame, then the same forward motion emerges into an empty moonlit courtyard.", "Eyecandy", "https://eyecannndy.com/technique/object-portal", null, "중세 베네치아 마법"],
+ ["가면 밑으로 다른 얼굴이 번진다", "불안", "가면·변신", "Morphing", "venice-7", "눈과 입 위치를 기준으로 변형을 고정하고 변화는 가면의 윤곽선에서 시작한다.", "A steady close-up of a figure in a carved leather Venetian mask. The mask surface gradually turns from worn leather to living skin, spreading inward from the edges while the eye positions and head shape stay fixed.", "Eyecandy", "https://eyecannndy.com/technique/morphing", null, "중세 베네치아 마법"],
+ ["까마귀 떼가 망토로 모인다", "위압", "가면·변신", "Morphing", "venice-8", "검은 실루엣이 인물 뒤를 완전히 덮는 순간 망토의 천 움직임으로 연결한다.", "Backlit wide shot in a narrow Venetian alley. A flock of dark birds sweeps behind a stationary figure, gathering into a black cloth cloak that drops naturally over the shoulders.", "Eyecandy", "https://eyecannndy.com/technique/morphing", null, "중세 베네치아 마법"],
+ ["그림자가 주인보다 늦게 멈춘다", "공포", "가면·변신", "Silhouette", "venice-9", "고정 카메라에서 벽 그림자만 별도 레이어로 만들고 인물이 멈춘 뒤 두 박자 더 움직인다.", "Side view of a masked traveler stopping beside a plaster wall. A single lantern casts a sharp silhouette. The traveler freezes, but the shadow takes one more step before coming to a stop.", "Eyecandy", "https://eyecannndy.com/technique/silhouette", null, "중세 베네치아 마법"],
+ ["촛불이 차례로 푸르게 변한다", "긴장", "촛불·빛", "Color Shift", "venice-10", "불꽃만 색을 바꾸고 변화가 닿은 벽과 손에 약한 파란 반사광을 더한다.", "Locked close-up along a row of beeswax candles in a stone chapel. The flames shift from amber to deep blue one by one, casting brief cool reflections over the nearby stone.", "Eyecandy", "https://eyecannndy.com/technique/color-shift", null, "중세 베네치아 마법"],
+ ["벽에 빛으로 지도가 그려진다", "호기심", "촛불·빛", "Projections", "venice-11", "문양을 벽 평면에 맞추고 돌 틈에서 밝기가 끊기도록 만든다.", "A thin amber line crawls along a rough stone wall, tracing a map of medieval Venetian canals. The light follows every crack and fades in the deeper mortar joints.", "Eyecandy", "https://eyecannndy.com/technique/projections", null, "중세 베네치아 마법"],
+ ["종소리에 맞춰 안개가 갈라진다", "경이", "촛불·빛", "Haze", "venice-12", "전경과 후경 안개를 분리해 중앙 통로만 열고 양옆 안개는 흐르게 둔다.", "Wide locked shot of a stone bridge before dawn. On a single bell strike, low fog peels slowly to both sides, revealing a solitary lantern in the middle of the bridge.", "Eyecandy", "https://eyecannndy.com/technique/haze", null, "중세 베네치아 마법"],
+ ["잉크가 지도에서 빠져나온다", "호기심", "유물·연금술", "Magical realism", "venice-13", "종이 위 잉크가 실제로 줄어들게 하고 공중 잉크 아래로 접촉 그림자를 이어준다.", "Overhead view of a parchment map lit by candlelight. A thin line of black ink lifts from the paper and curls into a small floating spiral, leaving the original line blank.", "Eyecandy", "https://eyecannndy.com/technique/surrealism", null, "중세 베네치아 마법"],
+ ["동전이 하나씩 공중에 멈춘다", "경이", "유물·연금술", "Levitation", "venice-14", "떨어지던 속도를 순서대로 감속시키고 동전마다 회전 타이밍을 다르게 준다.", "A locked medium close-up on a wooden alchemist's table. Six silver coins spill from a leather pouch and stop in midair one after another, each slowly rotating in the warm candlelight.", "Eyecandy", "https://eyecannndy.com/technique/floating", null, "중세 베네치아 마법"],
+ ["폐허에 옛 연회가 겹쳐 보인다", "그리움", "기억·환영", "Double Exposure", "venice-15", "같은 카메라 구도로 현재와 과거를 겹치고 창과 기둥의 위치를 맞춘다.", "A static wide shot of an empty Venetian hall. A faint second exposure of a candlelit banquet appears over the room, with both layers perfectly aligned on the pillars and windows.", "Eyecandy", "https://eyecannndy.com/technique/double-exposure", null, "중세 베네치아 마법"],
+ ["유리병 속 작은 폭풍", "경이", "유물·연금술", "Reflections", "venice-16", "유리의 굴절과 번개 반사광을 분리한다. 섬광이 병 주변 탁자에만 잠깐 닿게 한다.", "Macro close-up of a sealed handblown glass vial on an alchemist's table. A miniature dark cloud turns inside. A brief flash lights the thick glass and the wood immediately beneath it.", "Eyecandy", "https://eyecannndy.com/technique/reflections", null, "중세 베네치아 마법"]
+];
+const references = [
+ ...campaignReferences,
+ ...veniceReferences,
+ ...techniqueReferences.map(row => [...row,"Eyecandy","https://eyecannndy.com/technique/"+row[4]])
+];
+
+const byId = id => document.getElementById(id);
+const fields = {mood:1, scene:2, tech:3, source:7};
+const grid = byId("grid");
+
+const onlyVenice = !location.pathname.endsWith("/all-references.html");
+const notice = byId("notice");
+const media = new Map();
+function el(tag, text, className){
+ const node = document.createElement(tag);
+ if(text) node.textContent = text;
+ if(className) node.className = className;
+ return node;
+}
+for(const field of Object.keys(fields)){
+ byId(field).addEventListener("change",render);
+}
+function clearFilters(){
+ byId("search").value = "";
+ for(const field of Object.keys(fields)) byId(field).value = "";
+}
+const sceneNames = {"운하·물":"🌊 운하와 물", "거울·포털":"🪞 다른 세계로 통하는 문", "가면·변신":"🎭 가면과 변신", "촛불·빛":"🕯️ 촛불과 안개", "기억·환영":"👻 유령과 기억", "유물·연금술":"⚗️ 마법 물건"};
+function updateFilters(){
+ const pool = onlyVenice ? veniceReferences : references;
+ const scenes = ["", ...new Set(pool.map(row=>row[2]))];
+ const buttons = scenes.map(scene=>{
+  const button = el("button",sceneNames[scene] || scene || "모든 장면");
+  button.type = "button";
+  button.value = scene;
+  button.addEventListener("click",()=>{
+   clearFilters();
+   byId("scene").value = scene;
+   render();
+  });
+  return button;
+ });
+ byId("browse").replaceChildren(...buttons);
+ for(const [field,index] of Object.entries(fields)){
+  const filter = byId(field);
+  const names = [...new Set(pool.flatMap(row => row[index].split("|")))].sort((a,b)=>a.localeCompare(b,"ko"));
+  const previous = filter.value;
+  filter.replaceChildren(new Option("전체",""),...names.map(name=>new Option(name,name)));
+  filter.value = names.includes(previous) ? previous : "";
+ }
+}
+function makeTag(field,value){
+ const button = el("button","#"+value);
+ button.type = "button";
+ button.addEventListener("click",()=>{byId(field).value=value;render();byId(field).focus();});
+ return button;
+}
+async function copyPrompt(prompt,node){
+ try {
+  await navigator.clipboard.writeText(prompt);
+  notice.textContent = "영문 프롬프트를 복사했어요.";
+ } catch {
+  const range = document.createRange();
+  range.selectNodeContents(node);
+  const selection = window.getSelection();
+  selection.removeAllRanges();
+  selection.addRange(range);
+  notice.textContent = "프롬프트를 선택했어요. ⌘C 또는 Ctrl+C로 복사하세요.";
+ }
+}
+function makeCard(row){
+ const [title,moods,scene,tech,slug,note,prompt,source,url,videoId,project] = row;
+ const card = el("article",null,"card");
+ const tags = el("div",null,"tags");
+ for(const mood of moods.split("|")) tags.append(makeTag("mood",mood));
+ tags.append(makeTag("scene",scene),makeTag("source",source));
+ if(project) tags.append(el("small",project));
+ const promptNode = el("p",prompt,"prompt");
+ promptNode.lang = "en";
+ const actions = el("div",null,"actions");
+ const link = el("a",source === "Eyecandy" ? "원본 클립 모음 ↗" : "캠페인 원본 ↗","action");
+ link.href = url;
+ link.target = "_blank";
+ link.rel = "noopener noreferrer";
+ const copy = el("button","프롬프트 복사");
+ copy.type = "button";
+ copy.addEventListener("click",()=>copyPrompt(prompt,promptNode));
+ actions.append(link,copy);
+ const preview = el("details");
+ preview.append(el("summary","내 영상 미리보기"));
+ const input = el("input");
+ input.type = "file";
+ input.accept = "video/*";
+ input.setAttribute("aria-label",title+"에 연결할 영상 선택");
+ const player = el("video");
+ player.controls = true;
+ player.playsInline = true;
+ const prior = media.get(slug);
+ player.hidden = !prior;
+ if(prior){preview.open = true;player.src = prior;}
+ input.addEventListener("change",()=>{
+  const file = input.files[0];
+  if(!file) return;
+  if(media.has(slug)) URL.revokeObjectURL(media.get(slug));
+  const url = URL.createObjectURL(file);
+  media.set(slug,url);
+  player.src = url;
+  player.hidden = false;
+ });
+ player.addEventListener("error",()=>{notice.textContent="이 영상 형식은 브라우저에서 재생할 수 없어요. MP4 또는 WebM 파일을 선택해 보세요.";});
+ preview.append(input,el("small"," 선택한 파일은 이 탭에서만 재생돼요."),player);
+ card.append(el("div",tech,"tech"),el("h2",title),tags,el("p",note,"muted"),promptNode,actions);
+ if(videoId){
+  const embedded = el("details");
+  embedded.append(el("summary","YouTube 미리보기"));
+  const watch = el("a","YouTube에서 보기 ↗");
+  watch.href = "https://www.youtube.com/watch?v="+videoId;
+  watch.target = "_blank";
+  watch.rel = "noopener noreferrer";
+  embedded.append(watch);
+  embedded.addEventListener("toggle",()=>{
+   if(!embedded.open || embedded.querySelector("iframe")) return;
+   const frame = el("iframe");
+   frame.title = title+" 공식 영상";
+   frame.src = "https://www.youtube-nocookie.com/embed/"+videoId;
+   frame.allowFullscreen = true;
+   embedded.insertBefore(frame,watch);
+  });
+  card.append(embedded);
+ }
+ card.append(preview);
+ return card;
+}
+function render(){
+ for(const button of byId("browse").children) button.setAttribute("aria-pressed",String(button.value === byId("scene").value));
+ const terms = byId("search").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+ const pool = onlyVenice ? veniceReferences : references;
+ const results = pool.filter(row =>
+  terms.every(term=>row.join(" ").toLowerCase().includes(term)) &&
+  Object.entries(fields).every(([id,index])=>!byId(id).value || row[index].split("|").includes(byId(id).value))
+ );
+ grid.replaceChildren(...results.map(makeCard));
+ byId("count").textContent = results.length+"개 / "+(onlyVenice ? "중세 베네치아 마법 " : "전체 ")+pool.length+"개";
+ if(!results.length) grid.append(el("p","조건에 맞는 카드가 없어요. 검색어를 줄이거나 필터를 초기화해 보세요."));
+ notice.textContent = "";
+}
+byId("search").addEventListener("input",render);
+byId("reset").addEventListener("click",()=>{
+ clearFilters();
+ render();
+});
+updateFilters();
+render();
+</script>
+</html>
