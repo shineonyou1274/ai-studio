@@ -62,3 +62,64 @@ Suno MCP 연결 후 서브 클로드가 뽑는다. 곡마다 견적(크레딧)�
 | C 엔딩 ① | 39.2초 | c61a29fa-8c98-46a9-821e-8ba76f247382 |
 | C 엔딩 ② | 36.9초 | 27f8c80d-5b79-4760-b337-41f9555e2282 |
 미생성: A 코믹·도주, A 아련 변주, B 피아노 솔로(필요하면 사장님 승인 후).
+
+---
+## 곡 D — 015B 풍, 주인공이 슬플 때 듣는 노래 (2026-12-01, 오픈코드 작성)
+사장님 설명: "가사 유무는 중요하지 않다. 주인공이 슬플 때 듣는 노래처럼 흘러나오는 정도." 실제 그룹·곡 이름은 프롬프트에 넣지 않았다(스타일로만). 아직 생성하지 않았다. 생성은 서브 클로드가 MCP로 하고, 크레딧 견적은 먼저 사장님께 말한다(견적 숫자는 문서에 없음 → 확인 필요). Suno는 한 호출에 2곡이므로 가사 있는 버전 1호출, 가사 없는 버전 1호출이면 4곡이 나온다. 다운로드는 월 20개 한도(남은 15)라 들어 보고 고른 곡만 받는다.
+
+### 입력칸 1 — Style of Music (영어, 378자·361자, 1000자 이하)
+**가사 있는 버전:**
+```
+1990s Korean urban pop ballad, warm and mellow, laid-back mid-tempo groove around 78 bpm, nylon-string acoustic guitar arpeggios, Rhodes electric piano, soft saxophone fills, subtle fretless bass, brushed drums, gentle cassette tape warmth, intimate close-mic male vocal, restrained and wistful, late-night headphone feeling, snowy night mood, nostalgic and tender, clean ending
+```
+**가사 없는 버전** (Instrumental 켜기):
+```
+1990s Korean urban pop ballad instrumental, warm and mellow, laid-back mid-tempo groove around 78 bpm, nylon-string acoustic guitar arpeggios, Rhodes electric piano, soft saxophone carrying the melody, subtle fretless bass, brushed drums, gentle cassette tape warmth, late-night headphone feeling, snowy night mood, nostalgic and tender, no vocals, clean ending
+```
+
+### 입력칸 2 — Exclude styles
+```
+rap, EDM, trap, autotune, heavy drums, distorted guitar, screaming, belting, dance beat, brass fanfare, orchestral hits, upbeat
+```
+
+### 입력칸 3 — 길이·구조 태그 (Lyrics 칸 맨 위에 적는다)
+길이 목표 **45~75초**(곡 A·B와 겹치지 않게 60초 안팎이 쓰기 좋다).
+**가사 있는 버전** 구조 태그:
+```
+[Intro: 4 bars, nylon guitar and Rhodes, quiet]
+[Verse]
+(아래 가사 4줄)
+[Chorus]
+(아래 가사 4줄)
+[Instrumental break: soft saxophone, 4 bars]
+[Short clean ending, last chord rings out]
+```
+**가사 없는 버전** 구조 태그 (Lyrics 칸에 이 태그만):
+```
+[Instrumental]
+[Intro: 4 bars, nylon guitar and Rhodes, quiet]
+[Main melody: soft saxophone over Rhodes]
+[Bridge: guitar arpeggios only, 4 bars]
+[Main melody returns, softer]
+[Short clean ending, last chord rings out]
+```
+
+### 입력칸 4 — 가사 (한국어, 8줄, 1화 이야기 = 빵점·안경·노을·혼자·귀찮은 하루의 슬픔, 직설은 피함)
+```
+[Verse]
+노을 지는 골목 끝에서
+오늘도 점수는 영이래
+안경 너머로 보이는 하늘은
+왜 이렇게 멀고 조용한지
+[Chorus]
+괜찮다고 말하긴 쉬워도
+이어폰 속엔 나 혼자
+오늘은 좀 귀찮은 하루
+내일은 나아지겠지
+```
+메모: "빵점"은 "영"으로, "혼자 산다"는 "이어폰 속엔 나 혼자"로 돌려 썼다. 노래 속 화자가 세라의 속마음처럼 들리되 "슬프다"는 단어는 쓰지 않았다.
+
+### 영상 용도 (컷 위치 제안)
+- **가사 없는 버전**: 1화 회상 "그날 아침"(교무실, 편집본 약 0:29.8~0:40, 곡 B 자리). 담임·세라 대사가 있으므로 대사 구간은 -18dB로 덕킹. 곡 B를 대체하거나 곡 B와 비교용.
+- **가사 있는 버전**: 이어폰으로 혼자 듣는 장면이 생길 때(대본에는 아직 없음). 1화 엔딩 직전은 곡 C·무음 계획(제미나이 BGM 배치)과 겹치므로 권하지 않는다. 쓰려면 2화 #3-2 어릴 적 사진 인서트(약 6초, 곡 B 자리)나 5화 "참는 눈물" 장면 앞뒤가 후보(5화 대본은 확인 필요).
+- 사진·눈물 장면에서는 가사가 대사·내레이션과 겹치지 않도록 가사 없는 버전을 우선 쓴다.
