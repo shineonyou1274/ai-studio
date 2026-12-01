@@ -1,0 +1,39 @@
+# BGM Suno 프롬프트 (2026-12-01, 사장님: "음악은 수노로")
+
+Higgsfield 도구에는 Suno가 없다(모델 검색 결과 0건). **Suno 웹에서 사장님이 직접 만들고**, 나온 mp3를 `C:\Users\경남교육청\Desktop\1997_princess\bgm\` 에 넣어 주시면 제미나이가 듣고 평가하고 코덱스가 영상에 깐다.
+(참고: 같은 방향으로 ElevenLabs Music 후보 2곡을 이미 뽑았다 — 같은 폴더 `A_터보풍_v2*.mp3`. 비교용으로만 쓴다.)
+
+규칙: 실제 가수·그룹·곡 이름은 프롬프트에 넣지 않는다(저작권). "터보풍"은 아래 장르 설명으로 대신한다. 가사 없는 연주곡(Instrumental 켜기).
+
+## 곡 A — 터보풍 메인 (오프닝·하굣길·코믹·도주)
+- **Style of Music:**
+  `1997 Korean eurodance, instrumental, 140 bpm, four-on-the-floor kick, bright bouncy synth lead, brass and orchestra hits, retro drum machine, catchy hook, cheerful with a bittersweet touch, no vocals`
+- **Exclude styles:** `vocals, rap, modern trap, autotune, EDM drop, dubstep`
+- **길이:** 60~90초. 아래 구성을 요청에 덧붙인다(Custom 모드 Lyrics 칸에 구조 태그만 적는다):
+  ```
+  [Instrumental]
+  [Intro: 4 bars, drum machine and synth stab]
+  [Main hook, bouncy synth lead]
+  [Break: kick drops out, 2 bars]
+  [Main hook returns, brass hits]
+  [Short clean ending, last chord rings out]
+  ```
+- 만들 때 같은 프롬프트로 **2~3번** 뽑아 고른다(Suno는 한 번에 2곡). 후렴(훅)이 대사와 겹치지 않을 만큼 단순한 곡이 좋다.
+
+## 곡 B — 아련 (회상·"그날 아침"·손수건 이후)
+- **Style:** `1990s Korean ballad instrumental, lo-fi cassette warmth, soft electric piano, warm synth pad, slow tempo 70 bpm, nostalgic and tender, no vocals`
+- **Exclude:** `vocals, drums heavy, EDM`
+- 길이 45~60초, 끝맺음 깔끔하게.
+
+## 곡 C — 반전·엔딩 (2화 마지막 세라 미소, 1화 엔딩 질문)
+- **Style:** `uplifting 90s Korean pop instrumental, brighter version of a nostalgic ballad melody, driving beat 120 bpm, sparkling synths, triumphant and romantic, no vocals`
+- **Exclude:** `vocals, dark, aggressive`
+- 길이 30~45초. B와 같은 멜로디로 이어지면 좋다(Suno의 "Extend"로 B에서 이어 만들기).
+
+## 효과음(BGM 아님)
+치리릭(카세트 되감기), 풍선 터짐, 지퍼, 휘파람은 Suno가 아니라 효과음 라이브러리나 영상 클립 소리에서 쓴다. 필요하면 별도 지시.
+
+## 사장님이 정할 것
+- [ ] 곡 A를 Suno에서 뽑아 `bgm\` 폴더에 넣기(파일명 `A_수노_01.mp3` 식으로)
+- [ ] 3곡 구성(A/B/C) 확정
+- [ ] 엔딩(C)에만 노래를 넣을지(지금은 전부 가사 없음)
