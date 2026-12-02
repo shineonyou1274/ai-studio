@@ -230,7 +230,7 @@ IMPERFECT REALISM (스투디움 탈피): unretouched, visible pores, raw beauty 
 ---
 
 ## ★ 실패에서 나온 프롬프트 규칙 (2026-12-02 추가 — 1997 1화)
-- 길이 600~1,300자(넘치면 공간·빛 문장부터 줄임, 연기 줄 유지).
+- 길이: **상세하게**(사장님 2026-12-02 확정, Seedance 상한 ≤4,900자 안에서). 얼굴이 흐르면 공간·빛 문장부터 줄이고 연기 줄은 유지. (아리아 때 "1,300자 이하만 확정"은 관찰 기록)
 - 감정 연기: `Trigger:` 문장 → 초 단위 창(0-2s/2-3.5s/3.5-5s) → 눈→숨→입→손 → 숫자(about 10 degrees, blinks once) → 부정문(no tear streaks, lips closed) → 두 감정 묶는 끝줄. (원문: 1997 `00_지침/인물연기_사전_1997.md` 5절)
 - 화면 밖 사건: `Trigger (off-screen, not heard in this clip)` — 안 그러면 고함 소리가 생긴다.
 - 얼굴 보이는 인물 컷당 2명까지, 가슴~어깨 위. `no bystanders, no other people`.
