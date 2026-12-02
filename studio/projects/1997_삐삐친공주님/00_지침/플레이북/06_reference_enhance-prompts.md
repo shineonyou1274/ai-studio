@@ -229,6 +229,15 @@ IMPERFECT REALISM (스투디움 탈피): unretouched, visible pores, raw beauty 
 
 ---
 
+## ★ 실패에서 나온 프롬프트 규칙 (2026-12-02 추가 — 1997 1화)
+- 길이 600~1,300자(넘치면 공간·빛 문장부터 줄임, 연기 줄 유지).
+- 감정 연기: `Trigger:` 문장 → 초 단위 창(0-2s/2-3.5s/3.5-5s) → 눈→숨→입→손 → 숫자(about 10 degrees, blinks once) → 부정문(no tear streaks, lips closed) → 두 감정 묶는 끝줄. (원문: 1997 `00_지침/인물연기_사전_1997.md` 5절)
+- 화면 밖 사건: `Trigger (off-screen, not heard in this clip)` — 안 그러면 고함 소리가 생긴다.
+- 얼굴 보이는 인물 컷당 2명까지, 가슴~어깨 위. `no bystanders, no other people`.
+- **국적·시대 단어(Korean, 1997) 삭제 금지** — 지우면 다른 인종 얼굴이 나온다. 저작권 반려 시 고유명사·브랜드를 바꾼다.
+- 한국어 대사를 입 모양으로 지시하지 않는다 → `lips move on one short line at Xs (dubbed later)`.
+- 인물 [Art]는 고정표 블록 글자 그대로.
+
 ## 크로스 엔진 노트
 
 - 이미지: `nano_banana_2`(인물 일관성) · `gpt_image_2`(캐릭터 시트·텍스트·정보 구도) · `seedream-4`/Magnific NB(포토리얼 질감) · 나노바나나-라이트(480p 초벌). 호출 전 `models_explore(action='get')`/`models_list`로 resolution 라벨·medias role 확정.
