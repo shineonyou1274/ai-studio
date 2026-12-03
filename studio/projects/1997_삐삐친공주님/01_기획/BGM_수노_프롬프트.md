@@ -455,3 +455,59 @@ Custom 모드, Instrumental 끔. 곡마다 2번 생성. 파일: `가게1_막내_
 - 가사 맨 위 첫 줄에 추가: `[Vocal: soft young male voice, clear and airy, no rasp]`
 - 태그 교체: `[Guitar Solo …]` → `[Instrumental Break: piano and strings carry the melody]`, `[Drum Fill …]` → `[Build-up: strings rise gently]`, `[Final Chorus: key change, clear high head voice, strings swell]`
 - 그래도 쉰 목소리면: (a) Style 맨 앞에 `teenage boy vocal, 18 years old` 추가, (b) 마음에 드는 목소리 결과가 하나라도 나오면 그 곡으로 Suno **Persona**를 만들어 같은 목소리로 다시 생성.
+
+## 곡 B v4 「모르는 척해 줘」 — 심심함 고친 판 (12/03 사장님: "노래가 너무 심심해")
+심심했던 이유: 피아노·브러시 드럼만 있고, 귀에 남는 **후렴 훅·전주 리프·간주 솔로**가 없었다. → 90년대 히트 발라드의 장치(외워지는 피아노 리프, 제목을 반복하는 후렴, 신스 스트링 히트, 색소폰 간주, 여성 코러스, 마지막 전조)를 넣고 템포를 올림. 목소리는 맑게 유지.
+쓰는 곳: 어린 시절 회상, 분식집 라디오(잔잔한 날), 매 화 486 꼬리 인트로(전주 리프 2마디).
+- **Style:** `1990s Korean pop ballad hit, 88 bpm, memorable piano riff intro, catchy title hook chorus, DX7 electric piano, synth strings, punchy drums with big reverb snare, warm bass, alto saxophone solo, female backing vocals oohs, clear young male vocal, soft and bright, sweet and earnest, emotional build-up, key change final chorus, radio hit, nostalgic`
+- **Exclude:** `husky, raspy, belting, screaming, rock distortion, lo-fi, bedroom pop, modern K-pop, EDM, hip-hop, trap, auto-tune, trot`
+- **Lyrics:**
+```
+[Intro: memorable piano riff, synth strings, 4 bars]
+
+[Verse 1: clear young male vocal, light drums]
+골목 끝 가로등 아래서
+넌 아직도 날 오빠라 불러
+어릴 적 사진 속 웃음 그대로
+아무것도 모르는 얼굴로
+
+[Pre-Chorus: drums build, female backing vocals oohs]
+한 걸음 다가서면
+멀어질까 봐 겁이 나
+
+[Chorus: full band, catchy hook, strings hits]
+모르는 척해 줘, 내 맘 들켜도
+오늘처럼 웃어 줘, 아무 일 없는 듯
+모르는 척해 줘, 그게 더 좋아
+네 곁에 있을 수만 있다면
+
+[Verse 2: groove continues]
+라디오에 몰래 보낸 사연
+이름 대신 숫자만 적었어
+쉬는 시간 종소리 울릴 때마다
+괜히 네 교실 쪽을 봐
+
+[Pre-Chorus: drums build, female backing vocals oohs]
+한 걸음 다가서면
+멀어질까 봐 겁이 나
+
+[Chorus: full band, catchy hook, strings hits]
+모르는 척해 줘, 내 맘 들켜도
+오늘처럼 웃어 줘, 아무 일 없는 듯
+모르는 척해 줘, 그게 더 좋아
+네 곁에 있을 수만 있다면
+
+[Saxophone Solo: emotional alto sax, 8 bars]
+
+[Bridge: piano and vocal, soft]
+언젠가 시간이 흘러
+이 골목이 사라져도
+
+[Final Chorus: key change up, female backing vocals, bigger strings]
+모르는 척해 줘, 내 맘 들켜도
+오늘처럼 웃어 줘, 아무 일 없는 듯
+모르는 척해 줘, 끝내 말 못 해도
+네 곁에 있을 수만 있다면
+
+[Outro: piano riff returns, fade]
+```
