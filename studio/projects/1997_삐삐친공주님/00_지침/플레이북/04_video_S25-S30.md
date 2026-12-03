@@ -65,6 +65,11 @@ voice_settings: { stability, similarity_boost, style }  # 인물 톤에 맞춰 �
 [저장] projects/narrative/{name}/v{날짜}/voice_sheets/{인물}.json
 ```
 
+### 26-4b. 실전 방법 (2026-12-03, 사장님 전달 — 다른 팀 검증)
+- **한국어 TTS**: Higgsfield Text to Speech → **ElevenLabs v3**(한 줄 0.3cr). 영어 이름 프리셋도 한국어 대본을 한국어로 읽는다. 감정은 `[sighs]` `[whispers]` `[panicked]` `[laughs]` 태그로 넣는다. 소리를 글자(ㅋㅋ·크크)로 쓰지 않는다. 락 = voice_id + 모델 쌍.
+- **사람 목소리 복제**: Create custom voice 40cr, **10초 이상, 44.1kHz 스테레오 WAV 사람 녹음**만. AI 영상 소리로 복제하지 않는다(변조음, 말끝 씹힘).
+- **입 모양이 맞는 대사 컷**: Seedance 2.5에 얼굴 요소 + **락 음성 대사 오디오를 레퍼런스로 함께** 넣어 한 번에 뽑는다(ZCRE에서 검증, Higgsfield 지원 여부는 시험). 나중에 더빙하는 것보다 우선한다.
+
 ### 26-5. 일관성 강제 규칙 (전 씬 적용)
 - **대사 오디오는 항상 이 voice_id로 생성**하고 영상에 얹는다(포스트 더빙). 영상 클립 자체 오디오는 규칙 0-[B]대로 **SFX only**.
 - 립싱크가 필요한 대사 씬: 락 음성 오디오를 **입력/가이드로** 주거나(엔진이 지원 시), 지원 안 되면 **무음 영상 생성 → 락 음성으로 후반 더빙 + 립싱크 컷 회피 화각**(OTS·3/4·리액션, S21).
