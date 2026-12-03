@@ -125,7 +125,7 @@ rap, EDM, trap, autotune, heavy drums, distorted guitar, screaming, belting, dan
 - 사진·눈물 장면에서는 가사가 대사·내레이션과 겹치지 않도록 가사 없는 버전을 우선 쓴다.
 
 ---
-# 가게 노래 2곡 (2026-12-03, 사장님이 Suno로 직접) — 화면 속 라디오에서 나오는 가상 1997 히트곡
+# ~~가게 노래 2곡 v1~~ (폐기 — 아래 v2로 대체, 12/03 사장님) (2026-12-03, 사장님이 Suno로 직접) — 화면 속 라디오에서 나오는 가상 1997 히트곡
 Custom 모드, **Instrumental 끔**(노래 있음). 곡마다 2번 생성(4곡). 고르지 말고 전부 `bgm\` 폴더에 `가게1_호출해줘_01.mp3`, `가게2_우산하나_01.mp3` 식으로 넣으면 제미나이가 고른다(실제 곡과 비슷하게 들리는지도 제미나이가 확인).
 
 ## 가게노래 ① 「호출해 줘」 — 분식집 라디오 (2·5·7화)
@@ -204,3 +204,108 @@ Custom 모드, **Instrumental 끔**(노래 있음). 곡마다 2번 생성(4곡).
 [Outro: soft piano, last chord rings out]
 ```
 메모: 486·8282 같은 이야기 숫자는 가사에 넣지 않았다. ②의 Verse 2는 "좋아해도 말 못 하는" 1997 정서.
+
+
+---
+# 가게 노래 v2 (2026-12-03 사장님 방향: "015B·피노키오 느낌 발라드") — v1 「호출해 줘」「우산 하나」 대체
+가수·곡 이름은 Suno에 넣지 않는다. 가사·제목도 실제 곡과 겹치는 표현을 쓰지 않았다(오리지널).
+Custom 모드, Instrumental 끔. 곡마다 2번 생성. 파일: `가게1_막내_01.mp3`, `가게2_하지못한말_01.mp3` → `bgm\` 폴더.
+
+## ① 「막내라고 부르던 너」 — 서정 신스 팝 발라드 (분식집 라디오, 2·5·6화 / 486 꼬리)
+- **Style of Music:** `1990s Korean pop ballad, 90s retro synth-pop, warm electric piano, Rhodes, soft acoustic guitar, airy synth pad, nostalgic, sentimental, clear emotional male vocal, gentle drum machine, 84 bpm, vintage K-pop`
+- **Exclude styles:** `trot, ppongjjak, modern pop, autotune, EDM, rap, rock guitar solo`
+- **Lyrics:**
+```
+[Intro: Rhodes, soft synth pad]
+
+[Verse 1]
+골목 끝 가로등 아래서
+넌 아직도 날 오빠라 불러
+어릴 적 사진 속 웃음 그대로
+아무것도 모르는 얼굴로
+
+[Pre-Chorus]
+한 걸음 다가서면
+멀어질까 봐
+
+[Chorus]
+친구라는 이름 뒤에 숨어
+오늘도 말하지 못했어
+네가 웃으면 그걸로 됐다고
+나 혼자 그렇게 믿어
+
+[Verse 2]
+라디오에 몰래 보낸 사연
+이름 대신 숫자만 적었어
+네가 듣고 있을지 몰라도
+그냥 그걸로 좋아
+
+[Chorus]
+친구라는 이름 뒤에 숨어
+오늘도 말하지 못했어
+네가 웃으면 그걸로 됐다고
+나 혼자 그렇게 믿어
+
+[Bridge]
+언젠가 시간이 흘러
+이 골목이 사라져도
+
+[Final Chorus]
+친구라는 이름 뒤에 숨어
+끝내 말하지 못한 말
+네가 웃으면 그걸로 됐다고
+지금도 그렇게 믿어
+
+[Outro: Rhodes, slow fade]
+```
+
+## ② 「끝내 하지 못한 말」 — 록 발라드 (4화 끝 → 5화 구출, 8화 486 정답 몽타주)
+- **Style of Music:** `1990s Korean rock ballad, emotional power ballad, dramatic piano intro, soaring electric guitar solo, soaring high-pitched male vocal, husky and passionate, nostalgic 90s K-rock, orchestral strings, 68 bpm, final chorus key change`
+- **Exclude styles:** `trot, ppongjjak, modern pop, autotune, EDM, rap, metal screaming`
+- **Lyrics:**
+```
+[Intro: dramatic piano, rain]
+
+[Verse 1]
+비에 젖은 어깨로 문 앞에 섰지
+아무 말도 할 수가 없었어
+떨리는 너의 숨소리만
+어둠 속에 들려와
+
+[Pre-Chorus]
+괜찮다고 말해 줄 걸
+그 한마디가 왜 그리 어려웠는지
+
+[Chorus]
+사랑한단 말 대신
+네 곁에 서 있을게
+너는 몰라도 돼
+그래도 난 여기 있을게
+
+[Verse 2]
+몰래 두고 온 작은 마음들
+누가 한 건지 몰라도 좋아
+네가 다시 웃을 수만 있다면
+그걸로 충분해
+
+[Chorus]
+사랑한단 말 대신
+네 곁에 서 있을게
+너는 몰라도 돼
+그래도 난 여기 있을게
+
+[Guitar Solo]
+
+[Bridge: strings building]
+시간이 흘러 우리 어른이 되면
+오늘 이 밤을 기억할까
+
+[Final Chorus: key change, high and powerful]
+사랑한단 말 대신
+네 곁에 서 있을게
+끝내 하지 못한 말
+가슴에 묻어 둘게
+
+[Outro: solo piano, last note rings]
+```
+메모: 두 곡 다 "좋아해도 말 못 하는" 1997 정서(구성안 v4). ①은 친구·막내 사이의 망설임(도현 라디오 사연과 걸침), ②는 몰래 챙기는 마음(태오 실과 걸침). 486 같은 숫자는 직접 쓰지 않았다.
