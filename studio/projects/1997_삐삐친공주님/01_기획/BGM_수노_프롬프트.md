@@ -511,3 +511,8 @@ Custom 모드, Instrumental 끔. 곡마다 2번 생성. 파일: `가게1_막내_
 
 [Outro: piano riff returns, fade]
 ```
+
+## 곡 B v5 — 잔잔하되 귀에 남게 (12/03 사장님: "잔잔한 거 필요하다며, 잔잔한 거 맞아?")
+v4는 심심함을 고치려다 너무 신나졌다(88bpm·센 드럼·색소폰). 곡 B가 실제로 쓰이는 곳은 ① 486 꼬리 전주 2마디(4~6초) ② 5화 어린 시절 회상 15~20초 ③ 비 오는 밤·조용한 분식집 라디오 — 전부 **조용한 순간**이다. 그래서 **빠르기·드럼은 잔잔하게, 대신 귀에 남는 피아노 전주와 후렴 멜로디**로 심심함을 푼다. 가사는 v4 그대로, 태그의 `[Saxophone Solo]` → `[Interlude: piano riff and strings]`.
+- **Style:** `1990s Korean soft ballad, 74 bpm, memorable music box like piano riff intro, gentle catchy chorus melody, warm electric piano, soft synth strings, light drums, female backing vocals oohs, clear young male vocal, soft and bright, tender and innocent, nostalgic first love, subtle key change final chorus`
+- **Exclude:** `husky, raspy, belting, saxophone, heavy drums, rock, upbeat, lo-fi, bedroom pop, modern K-pop, EDM, hip-hop, auto-tune, trot`
