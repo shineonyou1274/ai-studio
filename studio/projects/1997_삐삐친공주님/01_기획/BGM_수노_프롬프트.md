@@ -123,3 +123,82 @@ rap, EDM, trap, autotune, heavy drums, distorted guitar, screaming, belting, dan
 - **가사 없는 버전**: 1화 회상 "그날 아침"(교무실, 편집본 약 0:29.8~0:40, 곡 B 자리). 담임·세라 대사가 있으므로 대사 구간은 -18dB로 덕킹. 곡 B를 대체하거나 곡 B와 비교용.
 - **가사 있는 버전**: 이어폰으로 혼자 듣는 장면이 생길 때(대본에는 아직 없음). 1화 엔딩 직전은 곡 C·무음 계획(제미나이 BGM 배치)과 겹치므로 권하지 않는다. 쓰려면 2화 #3-2 어릴 적 사진 인서트(약 6초, 곡 B 자리)나 5화 "참는 눈물" 장면 앞뒤가 후보(5화 대본은 확인 필요).
 - 사진·눈물 장면에서는 가사가 대사·내레이션과 겹치지 않도록 가사 없는 버전을 우선 쓴다.
+
+---
+# 가게 노래 2곡 (2026-12-03, 사장님이 Suno로 직접) — 화면 속 라디오에서 나오는 가상 1997 히트곡
+Custom 모드, **Instrumental 끔**(노래 있음). 곡마다 2번 생성(4곡). 고르지 말고 전부 `bgm\` 폴더에 `가게1_호출해줘_01.mp3`, `가게2_우산하나_01.mp3` 식으로 넣으면 제미나이가 고른다(실제 곡과 비슷하게 들리는지도 제미나이가 확인).
+
+## 가게노래 ① 「호출해 줘」 — 분식집 라디오 (2·5·7화)
+- **Title:** 호출해 줘
+- **Style of Music:** `1997 Korean teen dance pop, female duo vocals, 128 bpm, new jack swing drums, bright synth brass stabs, slap bass, catchy simple Korean chorus, cassette radio era, nostalgic`
+- **Exclude styles:** `modern trap, autotune, EDM drop, English lyrics, rap verse, male vocals`
+- **Lyrics:**
+```
+[Intro: synth brass stab, drum machine]
+
+[Verse 1]
+학교 앞 골목길 너를 기다려
+주머니 속에서 울리는 내 맘
+숫자 세 개로는 다 말 못 해도
+오늘은 꼭 알아줬으면 해
+
+[Pre-Chorus]
+동전 하나 남았어
+떨리는 손끝으로
+
+[Chorus]
+호출해 줘, 호출해 줘
+번호 하나 남겨 줘
+공중전화 앞에서 동전 세며
+너의 이름 기다려
+
+[Verse 2]
+쉬는 시간 종소리 달려가는 복도
+네 뒷모습 찾느라 라면도 불어
+친구들은 날 보고 날라리래
+그래도 난 좋은걸
+
+[Chorus]
+호출해 줘, 호출해 줘
+번호 하나 남겨 줘
+공중전화 앞에서 동전 세며
+너의 이름 기다려
+
+[Outro: brass stab, short clean ending]
+```
+
+## 가게노래 ② 「우산 하나」 — 비 오는 밤 분식집 라디오 (4·5화)
+- **Title:** 우산 하나
+- **Style of Music:** `1997 Korean R&B ballad, male solo vocal, 72 bpm, electric piano, soft string pad, gentle drum machine, warm cassette tape saturation, tender and nostalgic, unspoken first love`
+- **Exclude styles:** `modern pop production, autotune, rap, EDM, female vocals`
+- **Lyrics:**
+```
+[Intro: electric piano, rain ambience]
+
+[Verse 1]
+비가 오던 날 문 앞에 서서
+아무 말 없이 너를 기다렸어
+젖은 어깨는 괜찮다며
+웃어 보이던 너
+
+[Chorus]
+우산 하나면 돼
+둘이 쓰기엔 좁아도
+네가 울지 않게
+내가 비를 맞을게
+
+[Verse 2]
+하고 싶은 말은 늘 목에 걸려
+돌아서는 길엔 혼잣말만
+언젠가 네가 알게 될까
+몰라도 괜찮아
+
+[Chorus]
+우산 하나면 돼
+둘이 쓰기엔 좁아도
+네가 울지 않게
+내가 비를 맞을게
+
+[Outro: soft piano, last chord rings out]
+```
+메모: 486·8282 같은 이야기 숫자는 가사에 넣지 않았다. ②의 Verse 2는 "좋아해도 말 못 하는" 1997 정서.
