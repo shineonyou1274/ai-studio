@@ -403,3 +403,47 @@ Custom 모드, Instrumental 끔. 곡마다 2번 생성. 파일: `가게1_막내_
   - `[Drum Fill: gentle build-up]`
   - `[Final Chorus: key change higher, clear and sweet high notes, soft falsetto touches, strings swell]`
   - Intro·Verse·Pre-Chorus·Outro 태그는 v2 그대로.
+
+## ① v3 「막내라고 부르던 너」 — 맑은 서정 발라드 (12/03 사장님: "015B 실패, ①도 ② v3처럼 맑게")
+②보다 가볍게: 록 밴드 클라이맥스 없이 피아노·어쿠스틱 기타·스트링, 미디엄 템포. 가사 본문은 ① v2 그대로.
+- **Style:** `1990s Korean lyrical ballad, medium tempo 80 bpm, warm acoustic piano, soft acoustic guitar, gentle Rhodes, light strings, soft drum brush, clean warm male tenor vocal, smooth and clear tone, tender and sincere, gentle falsetto, nostalgic analog warmth, radio ballad`
+- **Exclude:** `husky, raspy, gravelly, hoarse, belting, screaming, distortion, rock guitar solo, heavy drums, upbeat, EDM, hip-hop, trap, auto-tune, modern K-pop, lo-fi, trot`
+- 태그: `[Intro: warm piano and soft acoustic guitar]` / `[Verse 1: gentle narrative vocal, sparse]` / `[Pre-Chorus: strings enter softly]` / `[Chorus: full warm arrangement, clear melodic vocal]` / `[Verse 2: soft brush drums join]` / `[Bridge: only piano and tender vocal]` / `[Final Chorus: slight key lift, soft falsetto touches, strings swell]` / `[Outro: piano alone, slow fade]`
+
+## ④ 「오빠 동생 사이」 — 사장님이 만든 인디 록 곡을 고친 판 (12/03) = **도현 테마**
+고친 이유: (1) ( ) 지시문은 노래로 불릴 수 있어 [ ]로. (2) "오늘 밤엔 전부 다 말할래"는 1997 정서(말 못 함)와 반대 → 끝내 말 못 하는 쪽으로. (3) `lo-fi, bedroom pop, dream pop`은 2010년대 말이라 1997 라디오에 안 맞음 → 그 시절 실제로 있던 **90년대 후반 한국 모던 록(홍대 인디 초창기)**으로 바꿈. (4) "맑게" 요청대로 `vocal distortion`, `saturation` 뺌.
+쓰는 곳: 도현 실. 8화 라디오에서 도현 사연이 읽힌 뒤 "신청곡"으로 흘러나옴. 2·5화 도현이 혼자 있는 짧은 순간에도.
+- **Style:** `late 1990s Korean modern rock, early Hongdae indie, warm chorus electric guitar with spring reverb, jangly guitar strumming, laid-back drums, muted bassline, clean boyish male vocal, conversational and warm, nostalgic, romantic, vintage analog tape`
+- **Exclude:** `husky, raspy, vocal distortion, heavy distortion, screaming, EDM, hip-hop, trap, auto-tune, modern K-pop, trot`
+- **Lyrics:**
+```
+[Intro: warm electric guitar with spring reverb, soft tape hiss, laid-back tempo]
+
+[Verse 1: intimate conversational male vocal, close to the mic]
+우리는 그저 친한 오빠 동생 사이였지
+아무 생각 없이 웃고 떠들어도 좋았어
+그런데 요즘 너를 볼 때마다
+나는 자꾸만 다른 생각을 하게 돼
+
+[Chorus: warm chorus guitar strumming, synth pad swells, nostalgic and earnest]
+친구라는 말은 이제 나한테 너무 작아
+네 옆자리를 다른 사람한테 주기 싫어졌어
+조금 어색해져도 난 상관없는데
+오늘도 결국 웃기만 하고 돌아섰어
+
+[Verse 2: laid-back rhythm, muted bass]
+언제부터였을까, 네가 자꾸 예뻐 보이고
+집에 가는 길에 괜히 한 번 더 뒤돌아보게 돼
+이런 내 맘을 넌 아마 전혀 모르겠지
+알게 되면 넌 어떤 얼굴로 날 쳐다볼까
+
+[Bridge: single reverberating electric guitar and quiet vocal]
+내가 널 좋아해도 될까
+조금 더 가까이 가도 될까
+다 망쳐버릴까 봐 겁이 나기도 하지만
+나랑 아니면 너도 재미없잖아
+
+[Guitar Solo: lyrical vintage electric guitar, light overdrive, lots of reverb]
+
+[Outro: slowing down, warm tape hiss, lingering guitar chord]
+```
