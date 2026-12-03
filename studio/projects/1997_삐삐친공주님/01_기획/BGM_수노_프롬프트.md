@@ -447,3 +447,11 @@ Custom 모드, Instrumental 끔. 곡마다 2번 생성. 파일: `가게1_막내_
 
 [Outro: slowing down, warm tape hiss, lingering guitar chord]
 ```
+
+## ② v4 — 청춘 드라마 OST로 (12/03 사장님: "태오 노래 너무 허스키, 청춘드라마엔 안 어울림")
+원인: `rock ballad`, `power ballad`, `guitar solo`, `tenor` 같은 말만 있어도 Suno는 성인 록 보컬(쉰 목소리)을 고른다. → 록 단어를 전부 빼고 **"청춘 드라마 OST, 소년 같은 맑은 목소리"**로 장르 자체를 바꾼다. 가사 본문은 그대로.
+- **Style:** `1990s Korean youth drama OST ballad, young boyish male vocal, light airy and clear voice, sweet and pure tone, soft head voice on high notes, sincere, piano and strings, soft acoustic guitar, gentle drums, emotional build-up, key change final chorus, nostalgic, innocent first love`
+- **Exclude:** `husky, raspy, gravelly, hoarse, deep voice, mature voice, belting, rock, power ballad, guitar solo, distortion, screaming, EDM, hip-hop, trap, auto-tune, modern K-pop, trot`
+- 가사 맨 위 첫 줄에 추가: `[Vocal: soft young male voice, clear and airy, no rasp]`
+- 태그 교체: `[Guitar Solo …]` → `[Instrumental Break: piano and strings carry the melody]`, `[Drum Fill …]` → `[Build-up: strings rise gently]`, `[Final Chorus: key change, clear high head voice, strings swell]`
+- 그래도 쉰 목소리면: (a) Style 맨 앞에 `teenage boy vocal, 18 years old` 추가, (b) 마음에 드는 목소리 결과가 하나라도 나오면 그 곡으로 Suno **Persona**를 만들어 같은 목소리로 다시 생성.
