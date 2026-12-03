@@ -130,8 +130,10 @@ Custom 모드, **Instrumental 끔**(노래 있음). 곡마다 2번 생성(4곡).
 
 ## 가게노래 ① 「호출해 줘」 — 분식집 라디오 (2·5·7화)
 - **Title:** 호출해 줘
-- **Style of Music:** `1997 Korean teen dance pop, female duo vocals, 128 bpm, new jack swing drums, bright synth brass stabs, slap bass, catchy simple Korean chorus, cassette radio era, nostalgic`
-- **Exclude styles:** `modern trap, autotune, EDM drop, English lyrics, rap verse, male vocals`
+- (12/03 사장님: "뽕짝? 당시 유행 맞아? S.E.S.·핑클·룰라 느낌으로") → 가수 이름은 Suno에 넣지 않고(막힘·저작권) 그 결을 장르 말로 푼다. **곡마다 A·B 두 결을 1번씩** 뽑는다.
+- **A (청량 걸그룹 — 그 시절 3인조 요정 걸그룹 결, 추천)** Style: `late 1990s Korean girl group dance pop, three female vocals with bright harmonies, 120 bpm, R&B tinged new jack swing groove, crisp drum machine, shiny synth bells and strings, sweet and innocent, catchy unison chorus, clean cassette era production`
+- **B (혼성 레게 댄스 — 그 시절 혼성 그룹 결)** Style: `mid 1990s Korean mixed gender dance group, reggae dance groove, 100 bpm, offbeat synth skank, male rap verse and female sung chorus, bright synth brass, fun and catchy, cassette era production`
+- **Exclude styles (공통):** `trot, ppongjjak, modern trap, autotune, EDM drop, English chorus, dubstep`
 - **Lyrics:**
 ```
 [Intro: synth brass stab, drum machine]
@@ -142,7 +144,7 @@ Custom 모드, **Instrumental 끔**(노래 있음). 곡마다 2번 생성(4곡).
 숫자 세 개로는 다 말 못 해도
 오늘은 꼭 알아줬으면 해
 
-[Pre-Chorus]
+[Pre-Chorus: harmonies]
 동전 하나 남았어
 떨리는 손끝으로
 
