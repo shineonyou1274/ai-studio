@@ -309,3 +309,44 @@ Custom 모드, Instrumental 끔. 곡마다 2번 생성. 파일: `가게1_막내_
 [Outro: solo piano, last note rings]
 ```
 메모: 두 곡 다 "좋아해도 말 못 하는" 1997 정서(구성안 v4). ①은 친구·막내 사이의 망설임(도현 라디오 사연과 걸침), ②는 몰래 챙기는 마음(태오 실과 걸침). 486 같은 숫자는 직접 쓰지 않았다.
+
+
+## ③ 「삐삐 쳐 줘」 — 90년대 걸그룹 댄스 (v1 「호출해 줘」를 살려 제목·후렴 변경, 12/03 사장님 "호출해 줘는 어색, 삐삐 쳐 줘")
+쓰는 곳: 낮 분식집·하굣길 코믹(2화 도현이 볼륨 올릴 때, 3·7화 매점 질주). 발라드 ①②는 감정 장면.
+- **Style of Music:** 위 v1의 A(청량 걸그룹) 또는 B(혼성 레게 댄스) 그대로. 둘 다 1번씩.
+- **Exclude styles:** `trot, ppongjjak, modern trap, autotune, EDM drop, English chorus, dubstep`
+- 파일: `가게3_삐삐쳐줘_A01.mp3`, `_B01.mp3`
+- **Lyrics:**
+```
+[Intro: synth brass stab, drum machine]
+
+[Verse 1]
+학교 앞 골목길 너를 기다려
+주머니 속에서 울리는 내 맘
+숫자 세 개로는 다 말 못 해도
+오늘은 꼭 알아줬으면 해
+
+[Pre-Chorus: harmonies]
+동전 하나 남았어
+떨리는 손끝으로
+
+[Chorus]
+삐삐 쳐 줘, 삐삐 쳐 줘
+번호 하나 남겨 줘
+공중전화 앞에서 동전 세며
+너의 호출 기다려
+
+[Verse 2]
+쉬는 시간 종소리 달려가는 복도
+네 뒷모습 찾느라 라면도 불어
+친구들은 날 보고 날라리래
+그래도 난 좋은걸
+
+[Chorus]
+삐삐 쳐 줘, 삐삐 쳐 줘
+번호 하나 남겨 줘
+공중전화 앞에서 동전 세며
+너의 호출 기다려
+
+[Outro: brass stab, short clean ending]
+```
