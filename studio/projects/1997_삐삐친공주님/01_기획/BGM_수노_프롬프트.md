@@ -391,3 +391,15 @@ Custom 모드, Instrumental 끔. 곡마다 2번 생성. 파일: `가게1_막내_
 
 [Outro: slowing down, lingering electric guitar note, soft piano fade out]
 ```
+
+## ② v3 — 목소리 맑게 (12/03 사장님: "너무 허스키해, 서정적인 발라드인데")
+원인: 스타일·태그의 `raw belting`, `raspy high notes`, `husky`, `maximum vocal power`, `distortion`, `stadium`이 쉰 목소리·록 창법을 끌어옴. → 맑고 부드러운 미성 + 서정 발라드로 바꾸고, 쉰 소리를 제외 칸에 명시. 가사 본문은 v2 그대로, [ ] 태그만 교체.
+- **Style:** `1990s Korean lyrical ballad, emotional piano ballad with soft rock band, clean warm male tenor vocal, smooth and clear tone, tender and sincere, gentle falsetto on high notes, clean electric guitar arpeggios, melodic electric guitar solo, lush orchestral strings, dramatic but gentle build-up, key change final chorus, nostalgic analog warmth`
+- **Exclude:** `husky, raspy, gravelly, hoarse, growl, belting, screaming, shouting, distortion, heavy rock, metal, upbeat, funky, EDM, hip-hop, trap, auto-tune, whisper vocal, modern K-pop, lo-fi, trot`
+- 태그 교체:
+  - `[Chorus: full band enters, warm strings, clear soaring vocal, sing-along melody]`
+  - `[Guitar Solo: melodic clean electric guitar, singing tone, not distorted]`
+  - `[Bridge: only piano and soft tender vocal]`
+  - `[Drum Fill: gentle build-up]`
+  - `[Final Chorus: key change higher, clear and sweet high notes, soft falsetto touches, strings swell]`
+  - Intro·Verse·Pre-Chorus·Outro 태그는 v2 그대로.
