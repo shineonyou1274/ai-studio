@@ -28,6 +28,8 @@
 - **실존 인물·배우 얼굴 금지**(규칙 4). "잘생긴 아이돌 평균 얼굴"로 뭉개지지 않게, 개성 있는 특징(비대칭·점·흉터·눈매)을 명시해 **식별 가능한 고유 얼굴**을 만든다.
 - 규칙 0-[A]의 IDENTITY LOCK 문법 + `06`의 룩 상수 주입. 단 시트는 **정면 포함 멀티뷰가 목적**이라 규칙0의 '정면 배제'는 시트에 한해 예외(씬에는 적용).
 
+- **조명 = "플랫하지만 광고 실사"(2026-12-03 사장님, 이미지 전용).** 강한 대비·번들거리는 피부·하드 스페큘러는 CGI처럼 읽힌다. 소프트박스 키, 완만한 네거티브 필, 중간 대비, 매트한 피부(이마·광대에만 아주 약한 자연광택). 영어 문장: `Lighting: flat but premium commercial-photo realism — large softbox key light, gentle negative fill, medium contrast, matte natural skin with only a faint natural sheen on the brow and cheekbones, real skin texture with pores, no glossy sweat, no hard specular highlights, no crushed blacks, no HDR look, no CGI look. Looks like a premium campaign photo shot on a real camera.` 영상 프롬프트에는 쓰지 않는다(영상은 대비가 강하게 나와 잘 쓰지 않음).
+
 ### 19-3. 생성 · 확정
 - 4종 프리뷰 승인(MODEL=gpt_image_2 / 해상도·안 수는 MODE / 오디오 N/A / 비율=시트는 가로 넓게 권장). **안 수는 19-1 MODE 훅을 따른다 — QUALITY=인물별 3안 → 사용자 선택 / ECO=인물별 1안 → 수정 루프.**
 - 확정 시트를 **얼굴 크롭 + 히어로 의상 크롭**으로 잘라 **ref 세트**로 저장(다운스케일: 얼굴 ~1280px, <300KB — 대용량 ref는 실패·지연 주범).
