@@ -350,3 +350,44 @@ Custom 모드, Instrumental 끔. 곡마다 2번 생성. 파일: `가게1_막내_
 
 [Outro: brass stab, short clean ending]
 ```
+
+## ② v2 「끝내 하지 못한 말」 — 사장님 가져온 록 발라드 프롬프트를 고친 판 (12/03) · 위 ②를 대체
+고친 이유: (1) 후렴 "사랑과 우정 사이"는 실제 곡 제목·후렴 그대로, 첫 줄 "머리를 쓸어올리는"도 실제 곡 첫 소절 → 저작권·표절 위험이라 바꿈. (2) 가사 속 ( ) 지시문은 Suno가 노래로 부를 수 있어 [ ] 태그 안으로 옮김. (3) 마지막 "오늘 밤 전부 고백할게"는 1997 정서(말 못 함)와 반대라 "가슴속에만"으로. (4) 첫 줄을 세라 안경 손짓으로 바꿔 우리 이야기에 붙임. 스타일·구조·전조·떼창은 그대로.
+- **Style:** `early 1990s Korean rock ballad, 90s power ballad, emotional piano intro, clean chorus electric guitar, dramatic build-up, soaring distortion guitar solo, anthemic sing-along chorus, passionate high-pitched male tenor vocal, raw belting, orchestral strings, nostalgic vintage analog`
+- **Exclude:** `upbeat, funky, slap bass, synth-pop, EDM, hip-hop, trap, R&B riffs, auto-tune, whisper vocal, cheerful, modern K-pop, lo-fi, trot`
+- **Lyrics:**
+```
+[Intro: melancholic acoustic piano, soft clean electric guitar arpeggio, slow and emotional]
+
+[Verse 1: gentle narrative male vocal, sparse accompaniment]
+창밖엔 비가 내리고 넌 아무 말 없네
+안경을 고쳐 쓰는 너의 그 손짓에
+내 마음은 또다시 무너져 내리는데
+넌 그저 오빠라 부르며 웃고만 있네
+
+[Pre-Chorus: bass and snare enter, building tension]
+더 이상은 숨길 수가 없는데
+이러면 안 된다고 다짐해 봐도
+
+[Chorus: explosive 90s rock ballad drums, heavy guitar chords, soaring strings, anthemic sing-along]
+막내라는 이름 뒤에 아슬아슬한 거리에서
+나는 오늘도 너를 바라보며 울고 있어
+한 걸음만 다가서면 무너질까 봐
+터질 것 같은 내 마음을 너는 알까, 오오오
+
+[Guitar Solo: weeping 90s rock guitar, dramatic and passionate]
+
+[Bridge: only piano and raw emotional vocal]
+차라리 너를 몰랐다면 좋았을까
+이젠 돌아갈 수 없는 걸 아는데
+
+[Drum Fill: heavy build-up]
+
+[Final Chorus: key change higher, maximum vocal power, raspy high notes, stadium sing-along]
+막내라는 이름 뒤에 지독한 그리움 속에서
+오늘도 끝내 하지 못한 그 한마디
+네가 웃을 수 있다면 그걸로 된 거야
+가슴속에만 외칠게, 사랑해
+
+[Outro: slowing down, lingering electric guitar note, soft piano fade out]
+```
