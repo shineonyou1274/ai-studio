@@ -516,3 +516,57 @@ Custom 모드, Instrumental 끔. 곡마다 2번 생성. 파일: `가게1_막내_
 v4는 심심함을 고치려다 너무 신나졌다(88bpm·센 드럼·색소폰). 곡 B가 실제로 쓰이는 곳은 ① 486 꼬리 전주 2마디(4~6초) ② 5화 어린 시절 회상 15~20초 ③ 비 오는 밤·조용한 분식집 라디오 — 전부 **조용한 순간**이다. 그래서 **빠르기·드럼은 잔잔하게, 대신 귀에 남는 피아노 전주와 후렴 멜로디**로 심심함을 푼다. 가사는 v4 그대로, 태그의 `[Saxophone Solo]` → `[Interlude: piano riff and strings]`.
 - **Style:** `1990s Korean soft ballad, 74 bpm, memorable music box like piano riff intro, gentle catchy chorus melody, warm electric piano, soft synth strings, light drums, female backing vocals oohs, clear young male vocal, soft and bright, tender and innocent, nostalgic first love, subtle key change final chorus`
 - **Exclude:** `husky, raspy, belting, saxophone, heavy drums, rock, upbeat, lo-fi, bedroom pop, modern K-pop, EDM, hip-hop, auto-tune, trot`
+
+## 곡 B v6 — 1997 라디오 히트 발라드 결 (12/03 사장님 제안: 그 해 유행한 남자 솔로 발라드 스타일)
+판단: 사장님이 가져온 ①(90년대 후반 감성 발라드)은 **1997 그대로라 채택**. ②(2010년대 고음 발라드)는 시대가 안 맞아 쓰지 않음. 예시 가사는 실제 곡 제목 문구가 들어 있고 이별·후회 이야기라 쓰지 않고, 우리 가사 「모르는 척해 줘」를 그 구조(담담한 1절 → 터지는 후렴)에 얹음. 곡 B 용도(486 꼬리 전주, 회상, 조용한 라디오)에는 **전주 피아노와 담담한 1절**이 쓰이고, 후렴의 고음은 라디오가 본곡으로 열리는 순간에 쓴다.
+- **Style:** `late 1990s Korean ballad, 1997 radio hit, emotional clear male vocal, sweet slightly nasal tone, acoustic piano, warm string arrangement, nostalgic pop ballad, slow tempo 72 bpm, calm narrative verses, dramatic chorus buildup, soaring clear high notes, memorable piano intro melody`
+- **Exclude:** `husky, raspy, gravelly, screaming, rock, saxophone, EDM, hip-hop, auto-tune, modern K-pop, 2010s ballad, trot`
+- 팁(사장님 자료): 1절+후렴까지 먼저 만들고 마음에 드는 것을 Extend로 브리지·마지막 후렴 이어 붙이기.
+- **Lyrics:**
+```
+[Intro: soft emotional piano melody, memorable, 4 bars]
+
+[Verse 1: calm narrative male vocal, low register, piano only]
+골목 끝 가로등 아래서
+넌 아직도 날 오빠라 불러
+어릴 적 사진 속 웃음 그대로
+아무것도 모르는 얼굴로
+
+[Pre-Chorus: building tension, strings entering]
+한 걸음 다가서면
+멀어질까 봐 겁이 나
+
+[Chorus: emotional climax, soaring clear high notes, full strings]
+모르는 척해 줘, 내 맘 들켜도
+오늘처럼 웃어 줘, 아무 일 없는 듯
+모르는 척해 줘, 그게 더 좋아
+네 곁에 있을 수만 있다면
+
+[Verse 2: calm, light drums join]
+라디오에 몰래 보낸 사연
+이름 대신 숫자만 적었어
+쉬는 시간 종소리 울릴 때마다
+괜히 네 교실 쪽을 봐
+
+[Pre-Chorus: building tension, strings]
+한 걸음 다가서면
+멀어질까 봐 겁이 나
+
+[Chorus: emotional climax, soaring clear high notes, full strings]
+모르는 척해 줘, 내 맘 들켜도
+오늘처럼 웃어 줘, 아무 일 없는 듯
+모르는 척해 줘, 그게 더 좋아
+네 곁에 있을 수만 있다면
+
+[Bridge: dramatic pause, piano and tender vocal]
+언젠가 시간이 흘러
+이 골목이 사라져도
+
+[Final Chorus: key change, strongest clear high notes, grand strings]
+모르는 척해 줘, 내 맘 들켜도
+오늘처럼 웃어 줘, 아무 일 없는 듯
+모르는 척해 줘, 끝내 말 못 해도
+네 곁에 있을 수만 있다면
+
+[Outro: piano intro melody returns, fade]
+```
