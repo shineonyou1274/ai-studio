@@ -10,6 +10,7 @@ SEG = [
  ('06_boys_bboo','good_chorus',7.80,9.80,('src','good_chorus',7.80),{'alen':2.00},[(T,0.05,1.95,'뭐야, 저게 은성여고라고?')]),
  ('07_card0','c62a285d',1.50,2.20,('src','good_chorus',10.00),{'afade':0.08,'zoom':1},[(T,0,0.7,'빵점!')]),
  ('08_hairtie','f24aa08c',1.50,3.30,'native',{},[]),
+ ('08b_sera_roast','n_sera',1.30,4.20,'native',{},[(T,1.25,2.6,'…거울부터 보고 와.')]),
  ('09_yujin_in','good_yujin_ppang',0.30,1.20,'native',{'crop':0.80},[]),
  ('10_yujin','good_yujin_ppang',3.70,6.30,'native',{'crop':0.80},[(T,0.15,2.6,'어머, 이 빵떡은 뭐니?')]),
  ('11_sera_wae','7ec824ec',0.00,3.35,'native',{'over':('good_yujin_ppang',6.30,1.45)},[(T,0.0,1.45,'격 떨어지게.'),(T,1.6,3.35,'그래서 왜?')]),
@@ -20,9 +21,10 @@ SEG = [
  ('16_balchi','73979891',2.30,4.60,'native',{},[(T,0.2,2.3,'…발 치워.')]),
  ('17_mwo','good_mwo',1.60,2.70,'native',{'crop':0.80},[(T,0.25,1.1,'뭐?')]),
  ('18_oppas','0832d778',1.75,4.10,'native',{},[(T,0.2,2.35,'잠깐, 세라야!')]),
- ('19_taeo','76aa88e2',0.00,2.40,'native',{'glow':1},[('Name',0.8,2.4,'{\\an2\\pos(240,640)\\fs30}강태오')]),
+ ('19_taeo','n_taeo',0.30,4.60,'native',{},[('Name',1.4,4.3,'{\\an2\\pos(240,640)\\fs30}강태오')]),
  ('20_taeo_oppa','bdd9e654',0.75,2.75,'native',{},[(T,0.1,2.0,'…태오 오빠?')]),
  ('21_sera_end','6f09f846',2.95,5.04,'native',{},[(T,0.15,2.09,'…귀찮게 됐네.')]),
+ ('21b_night','n_night',0.30,4.30,'tone',{'vol0':1},[]),
  ('22_preview','41487e64',1.20,4.55,'native',{},[('Next',0,3.35,'다음 화'),(T,1.76,3.35,'…우유는 마시는 거야.')]),
  ('23_endcard','41487e64',5.20,6.60,'native',{'pad':1.0},[('End',0,2.4,'{\\an2\\pos(240,700)}2화 「오빠들」\\N일요일 저녁 8시')]),
 ]
@@ -47,7 +49,7 @@ for name,src,vi,vo,au,ex,subs in SEG:
     cmd=['ffmpeg','-v','error','-y','-i',A+src+'.mp4']
     def nin(): return len([c for c in cmd if c=='-i'])-1
     if au=='native': af=f"[0:a]atrim={vi}:{vo},asetpts=PTS-STARTPTS"
-    elif au=='tone': cmd+=['-i','tone.wav']; af=f"[1:a]atrim=0:{D},asetpts=PTS-STARTPTS,volume=0.6"
+    elif au=='tone': cmd+=['-i','tone.wav']; af=f"[1:a]atrim=0:{D},asetpts=PTS-STARTPTS,volume={0.0 if ex.get('vol0') else 0.6}"
     elif au[0]=='file': cmd+=['-i',au[1]]; af=f"[1:a]atrim={au[2]}:{au[2]+D},asetpts=PTS-STARTPTS"
     else:
         cmd+=['-i',A+au[1]+'.mp4']; al=ex.get('alen',D)
