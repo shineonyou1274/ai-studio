@@ -8,7 +8,7 @@ for l in open('subs.ass'):
         ev.append((f(m[1])-0.15,f(m[2])+0.1))
 duck='+'.join(f"between(t,{a:.2f},{b:.2f})" for a,b in ev)
 total=T['23_hand'][1]
-a0=T['01_boys'][0]; a1=T['12_stomp'][0]+0.60
+a0=T['01_boys'][0]; a1=T['12_stomp'][0]+1.45
 b0=T['16_taeo'][0]-0.15; b1=total
 GA,DA=float(sys.argv[1]),float(sys.argv[2]); GB,DB=float(sys.argv[3]),float(sys.argv[4])
 fc=(f"[1:a]atrim=0:{a1-a0},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,equalizer=f=3000:width_type=o:w=1.5:g=-4,"
