@@ -2,7 +2,7 @@ import subprocess, os, json
 A='../all/'
 # subs: (kind, rel_start, rel_end, text) kind: D dialogue, K key line, X explain, N name tag
 SEG=[
- ('01_boys','good_chorus',0.30,3.15,'native',{},[('X',0,2.85,"1997년 방배동,\\N여고 하굣길 '점수 매기기'"),('D',0.1,2.75,'어, 은성여고다!')]),
+ ('01_boys','good_chorus',0.30,3.15,'native',{},[('X',0,2.85,"1997년 방배동 여고 하굣길,\\N남학생들의 '얼굴 점수' 매기기"),('D',0.1,2.75,'어, 은성여고다!')]),
  ('02_sera_walk','good_chorus',4.40,5.60,'native',{},[('N',0,1.2,'한세라 · 전학 첫날')]),
  ('03_boys_bboo','good_chorus',7.80,9.80,('src','good_chorus',7.80),{'alen':2.0},[('D',0.1,1.95,'뭐야, 저게\\N은성여고라고?')]),
  ('04_card0','c62a285d',1.50,2.20,('src','good_chorus',10.00),{'afade':0.08,'zoom':1},[('K',0,0.85,'빵점!')]),
