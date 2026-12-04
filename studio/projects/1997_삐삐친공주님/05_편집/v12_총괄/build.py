@@ -1,0 +1,84 @@
+import subprocess, os, json
+A='../all/'
+# subs: (kind, rel_start, rel_end, text) kind: D dialogue, K key line, X explain, N name tag
+SEG=[
+ ('01_boys','good_chorus',0.30,3.15,'native',{},[('X',0,2.85,"1997년 방배동,\\N여고 하굣길 '점수 매기기'"),('D',0.1,2.75,'어, 은성여고다!')]),
+ ('02_sera_walk','good_chorus',4.40,5.60,'native',{},[('N',0,1.2,'한세라 · 전학 첫날')]),
+ ('03_boys_bboo','good_chorus',7.80,9.80,('src','good_chorus',7.80),{'alen':2.0},[('D',0.1,1.95,'뭐야, 저게\\N은성여고라고?')]),
+ ('04_card0','c62a285d',1.50,2.20,('src','good_chorus',10.00),{'afade':0.08,'zoom':1},[('K',0,0.85,'빵점!')]),
+ ('05_hairtie','f24aa08c',1.50,3.30,'native',{},[]),
+ ('06_yujin_in','good_yujin_ppang',0.30,1.20,'native',{'crop':0.80},[('N',0,0.9,'차유진 · 은성여고 퀸카')]),
+ ('07_yujin','good_yujin_ppang',3.70,6.30,'native',{'crop':0.80},[('D',0.15,2.6,'어머, 이 빵떡은 뭐니?')]),
+ ('08_sera_blink','7ec824ec',0.00,1.45,('src','good_yujin_ppang',6.30),{'alen':1.45},[('D',0,1.45,'격 떨어지게.')]),
+ ('09_knock','67730294',1.50,2.90,'native',{},[]),
+ ('10_bagfall','077d4ed6',4.05,5.30,'native',{},[]),
+ ('11_lift','1535767d',3.60,4.60,('src','1535767d',4.85),{'alen':1.0},[('D',0.15,1.0,'어머.')]),
+ ('12_stomp','1535767d',6.90,8.80,('file','shoe.wav',0.0),{},[]),
+ ('13_balchi','73979891',2.30,4.60,'native',{},[('K',0.35,2.3,'…발 치워.')]),
+ ('14_mwo','good_mwo',1.60,2.70,'native',{'crop':0.80},[('D',0.25,1.1,'뭐?')]),
+ ('15_oppas','0832d778',1.75,3.95,'native',{},[('D',0.2,2.2,'잠깐, 세라야!')]),
+ ('16_taeo','n_taeo',0.30,3.40,'native',{},[('N',1.2,3.1,'강태오')]),
+ ('17_taeo_oppa','bdd9e654',0.75,2.75,'native',{},[('D',0.1,2.0,'…태오 오빠?')]),
+ ('18_dohyun','476be8df',0.00,6.00,'native',{},[('N',0,2.0,'윤도현'),('D',0,2.9,'어이구 우리 막내~\\N누가 빵떡이래?'),('D',3.0,5.0,'내 눈엔\\N찹쌀떡인데!')]),
+ ('19_sera_end','6f09f846',2.95,5.04,'native',{},[('D',0.15,2.09,'…귀찮게 됐네.')]),
+ ('20_pager','pager486b',0.00,1.60,'native',{},[]),
+ ('21_sera_q','cc209504',0.15,0.85,'tone',{},[]),
+ ('22_yujin_q','0832d778',5.10,5.80,'tone',{},[]),
+ ('23_hand','hand486',0.20,3.40,'tone',{'pad':1.6},[('X',0.3,3.2,'486 = 사랑해'),('E',3.2,4.8,'2화 「오빠들」\\N일요일 저녁 8시')]),
+]
+os.makedirs('seg',exist_ok=True); lst=[]; t=0.0; times={}; ev=[]
+def ts(x): return f"{int(x//3600)}:{int(x%3600//60):02d}:{x%60:05.2f}"
+for name,src,vi,vo,au,ex,subs in SEG:
+    d=vo-vi; pad=ex.get('pad',0); D=round(d+pad,3)
+    vf=[f"trim={vi}:{vo}","setpts=PTS-STARTPTS"]
+    z=ex.get('crop')
+    if z: vf.append(f"crop=iw*{z}:ih*{z}:(iw-iw*{z})/2:0")
+    vf+=["scale=480:854","fps=24","setsar=1"]
+    if pad: vf.append(f"tpad=stop_mode=clone:stop_duration={pad}")
+    if ex.get('zoom'): vf.append(f"zoompan=z='1+0.07*on/({D}*24)':d=1:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=480x854:fps=24")
+    cmd=['ffmpeg','-v','error','-y','-i',A+src+'.mp4']
+    if au=='native': af=f"[0:a]atrim={vi}:{vo},asetpts=PTS-STARTPTS"
+    elif au=='tone': cmd+=['-i','tone.wav']; af=f"[1:a]atrim=0:{D},asetpts=PTS-STARTPTS,volume=0.5"
+    elif au[0]=='file': cmd+=['-i',au[1]]; af=f"[1:a]atrim={au[2]}:{au[2]+D},asetpts=PTS-STARTPTS"
+    else: cmd+=['-i',A+au[1]+'.mp4']; al=ex.get('alen',D); af=f"[1:a]atrim={au[2]}:{au[2]+al},asetpts=PTS-STARTPTS"
+    fd=ex.get('afade',0.012)
+    af+=f",aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,apad=whole_dur={D},atrim=0:{D},afade=t=in:d=0.012,afade=t=out:st={max(0,D-fd)}:d={fd}[a]"
+    out=f"seg/{name}.mp4"
+    subprocess.run(cmd+['-filter_complex',f"[0:v]{','.join(vf)}[v];{af}",'-map','[v]','-map','[a]','-t',f"{D}",'-c:v','libx264','-crf','16','-pix_fmt','yuv420p','-c:a','pcm_s16le',out],check=True)
+    for k,a,b,txt in subs: ev.append((k,t+a,t+b,txt))
+    times[name]=(round(t,3),round(t+D,3)); t+=D; lst.append(f"file '{out}'")
+open('list.txt','w').write('\n'.join(lst)+'\n'); json.dump(times,open('times.json','w'),indent=0)
+H='''[Script Info]
+ScriptType: v4.00+
+PlayResX: 480
+PlayResY: 854
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: DO,BM DoHyeon,40,&H004DE1FF,&H00FFFFFF,&H0012243A,&H80000000,0,0,0,0,100,100,0,0,1,4,1.5,2,40,40,222,1
+Style: DF,BM DoHyeon,40,&H004DE1FF,&H00FFFFFF,&H0012243A,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,40,40,222,1
+Style: KB,BM YEONSUNG,48,&H00E3F6FF,&H00FFFFFF,&H50203040,&H00000000,0,0,0,0,100,100,2,0,3,14,0,2,0,0,216,1
+Style: KO,BM YEONSUNG,48,&H00E3F6FF,&H00FFFFFF,&H0012243A,&H00000000,0,0,0,0,100,100,2,0,1,3,0,2,40,40,222,1
+Style: KF,BM YEONSUNG,48,&H00E3F6FF,&H00FFFFFF,&H0012243A,&H00000000,0,0,0,0,100,100,2,0,1,0,0,2,40,40,222,1
+Style: XO,BM DoHyeon,28,&H00FFE0A8,&H00FFFFFF,&H0012243A,&H00000000,0,0,0,0,100,100,0,0,1,3,1,8,30,30,470,1
+Style: XF,BM DoHyeon,28,&H00FFE0A8,&H00FFFFFF,&H0012243A,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,30,30,470,1
+Style: NB,BM DoHyeon,24,&H00E3F6FF,&H00FFFFFF,&H90101820,&H00000000,0,0,0,0,100,100,1,0,3,6,0,4,24,20,0,1
+Style: EO,BM YEONSUNG,40,&H00E3F6FF,&H00FFFFFF,&H0012243A,&H00000000,0,0,0,0,100,100,2,0,1,3,1,5,20,20,0,1
+Style: Rec,DungGeunMo,22,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,1.5,0,7,24,20,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+'''
+L=[]
+rec_end=times['19_sera_end'][1]
+L.append(f"Dialogue: 0,{ts(0)},{ts(rec_end)},Rec,,0,0,0,,{{\\c&H2020FF&}}●{{\\c&HFFFFFF&}} REC   1997.10.30  PM 4:12")
+for k,a,b,x in ev:
+    A_,B_=ts(a),ts(b)
+    if k=='D': L+= [f"Dialogue: 0,{A_},{B_},DO,,0,0,0,,{x}",f"Dialogue: 1,{A_},{B_},DF,,0,0,0,,{x}"]
+    if k=='K': L+= [f"Dialogue: 0,{A_},{B_},KB,,0,0,0,,{{\\alpha&HFF&\\3a&H50&}}　{x}　",f"Dialogue: 1,{A_},{B_},KO,,0,0,0,,{x}",f"Dialogue: 2,{A_},{B_},KF,,0,0,0,,{x}"]
+    if k=='X': L+= [f"Dialogue: 0,{A_},{B_},XO,,0,0,0,,{x}",f"Dialogue: 1,{A_},{B_},XF,,0,0,0,,{x}"]
+    if k=='N': L+= [f"Dialogue: 0,{A_},{B_},NB,,0,0,0,,{{\\pos(24,500)}}{x}"]
+    if k=='E': L+= [f"Dialogue: 0,{A_},{B_},EO,,0,0,0,,{{\\pos(240,560)}}{x}"]
+open('subs.ass','w').write(H+'\n'.join(L)+'\n')
+print(round(t,2)); print(times)
