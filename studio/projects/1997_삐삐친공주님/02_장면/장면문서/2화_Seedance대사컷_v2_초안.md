@@ -37,7 +37,7 @@ nobody looks at the camera, no music, no captions.
 
 | 컷 | 대사(최종표 v8) | 음절 | 필요(초) | 컷(초) | @Image | @Audio |
 |---|---|---|---|---|---|---|
-| 2-02 | 태오 "…우유는 마시는 거야." | 8 | 2.5 | 3.6 | 1=태오(`Taeo`), 2=장소 기준(담벼락) | 1=`태오.wav` |
+| 2-02 | 태오 "…우유는... 마시는 거야." | 8 | 2.5 | 3.6 | 1=태오(`Taeo`), 2=장소 기준(담벼락) | 1=`태오.wav` |
 | 2-05 | 도현 "어이구 우리 막내~ 누가 빵떡이래? 내 눈엔 백설기인데!" + "윽." | 22 | 5.0 | 5.8 | 1=도현, 2=세라, 3=장소 기준(담벼락) | 1=`도현.wav` |
 | 2-07 | 진우 "이거, 소중한 거지?" | 7 | 2.3 | 2.5 | 1=진우, 2=장소 기준(담벼락) | 1=`진우.wav` |
 | 2-09 | 유진 "오빠들~ 안녕하세요?" | 8 | 2.5 | 4.2 | 1=유진, 2=장소 기준(은행나무길) | 1=`유진.wav` |
@@ -56,14 +56,14 @@ nobody looks at the camera, no music, no captions.
 
 공통 말머리(모든 컷 앞에 한 줄로 붙인다)는 컷마다 아래 블록에 이미 넣었다.
 
-### 2-02 · 태오 — "…우유는 마시는 거야." (3.6초, 로우 아크)
+### 2-02 · 태오 — "…우유는... 마시는 거야." (3.6초, 로우 아크)
 ```
 photorealistic Korean 1997 TV drama, a Seoul street beside a brick school wall, warm late-October late afternoon, low amber sun behind him, golden rim light and one soft lens flare.
 @Image 1 is Taeo. Keep face, hair, outfit exactly. A tall young man in a black stand-collar jacket over a white T-shirt, a thin wired earphone cord around his neck with small round foam-padded 1990s earphones, no remote, no in-ear buds; empty chest, no badge, no name tag, no lettering. Framed above the chest.
 @Image 2 is a location reference: keep the brick wall, ginkgo trees and light; ignore the people in it.
 0-0.5s: a hand from the right edge catches the wrist of an arm in a grey hoodie sleeve at the left edge (her face outside the frame) and stops it.
 0.5-1.1s: he takes a plain white gable-top paper milk carton into his own hand and drinks one short sip, throat moving once, no blinking, eyes locked on her off-frame left.
-1.1-2.6s: he lowers the carton and says flat and low at normal speed, never whispering, EXACT Korean: "…우유는 마시는 거야." His voice identity comes from @Audio 1.
+1.1-2.6s: he lowers the carton and says flat and low at normal speed, never whispering, EXACT Korean: "…우유는... 마시는 거야." His voice identity comes from @Audio 1.
 2.6-3.6s: he holds still, carton in hand, no smile, eyes still locked on her.
 Use the reference audio only for voice timbre; never speak the words in the reference audio.
 Only these Korean lines are spoken, no other words.
