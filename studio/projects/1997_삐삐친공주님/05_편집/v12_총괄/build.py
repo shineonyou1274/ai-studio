@@ -15,7 +15,7 @@ SEG=[
  ('10_bagfall','077d4ed6',4.05,5.30,'native',{},[]),
  ('11_n2','n2w',1.55,4.45,'native',{},[('D',0.25,2.0,'메주가 웬 왕관?')]),
  ('12_stomp','n7',1.40,3.95,('file','shoe5.wav',0.0),{'spd':1.5},[]),
- ('13_balchi','73979891',2.30,4.60,'native',{},[('KL',1.0,2.3,'…발 치워.')]),
+ ('13_balchi','73979891',2.30,4.60,'native',{'crop':0.86,'cy':0.14},[('K',1.0,2.3,'…발 치워.')]),
  ('14_mwo','good_mwo',1.60,2.70,'native',{'crop':0.72,'cx':0.04},[('D',0.25,1.1,'뭐?')]),
  ('15_oppas','0832d778',1.75,3.95,'native',{'vol':1.6},[('D',0.85,2.2,'세라야~!')]),
  ('16_taeo','n_taeo',1.20,3.50,'native',{},[('N',0.3,2.2,'강태오')]),
@@ -36,7 +36,7 @@ for name,src,vi,vo,au,ex,subs in SEG:
     sp=ex.get('spd',1); d=round((vo-vi)/sp,3); pad=ex.get('pad',0); D=round(d+pad,3)
     vf=[f"trim={vi}:{vo}",f"setpts=(PTS-STARTPTS)/{sp}"]
     z=ex.get('crop')
-    if z: vf.append(f"crop=iw*{z}:ih*{z}:"+(f"iw*{ex['cx']}" if 'cx' in ex else f"(iw-iw*{z})/2")+":0")
+    if z: vf.append(f"crop=iw*{z}:ih*{z}:"+(f"iw*{ex['cx']}" if 'cx' in ex else f"(iw-iw*{z})/2")+f":ih*{ex.get('cy',0)}")
     vf+=["scale=480:854","fps=24","setsar=1"]
     if pad: vf.append(f"tpad=stop_mode=clone:stop_duration={pad}")
     if ex.get('zoom'): vf.append(f"zoompan=z='1+0.07*on/({D}*24)':d=1:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=480x854:fps=24")
