@@ -36,7 +36,7 @@ nobody looks at the camera, no music, no captions.
 | 컷 | 대사(최종표 v8) | 음절 | 필요(초) | 컷(초) | @Image | @Audio |
 |---|---|---|---|---|---|---|
 | 2-02 | 태오 "…우유는 마시는 거야." | 8 | 2.5 | 3.6 | 1=태오(`Taeo`) | 1=`태오.wav` |
-| 2-05 | 도현 "어이구 우리 막내~ 누가 빵떡이래? 내 눈엔 찹쌀떡인데!" + "윽." | 22 | 5.0 | 5.8 | 1=도현, 2=세라 | 1=`도현.wav` |
+| 2-05 | 도현 "어이구 우리 막내~ 누가 빵떡이래? 내 눈엔 백설기인데!" + "윽." | 22 | 5.0 | 5.8 | 1=도현, 2=세라 | 1=`도현.wav` |
 | 2-07 | 진우 "이거, 소중한 거지?" | 7 | 2.3 | 2.5 | 1=진우 | 1=`진우.wav` |
 | 2-09 | 유진 "오빠들~ 안녕하세요?" | 8 | 2.5 | 4.2 | 1=유진 | 1=`유진.wav` |
 | 2-11 | 세라 "…주웠어." | 3 | 1.5 | 3.8 | 1=세라 | 1=`세라.wav` |
@@ -57,7 +57,7 @@ nobody looks at the camera, no music, no captions.
 ### 2-02 · 태오 — "…우유는 마시는 거야." (3.6초, 로우 아크)
 ```
 photorealistic Korean 1997 TV drama, a Seoul street beside a grey school wall, warm late-October late afternoon, low amber sun behind him, golden rim light and one soft lens flare.
-@Image 1 is Taeo. Keep face, hair, outfit exactly. A tall young man in a black stand-collar jacket over a white T-shirt, a thin wired earphone cord around his neck; empty chest, no badge, no name tag, no lettering. Framed above the chest.
+@Image 1 is Taeo. Keep face, hair, outfit exactly. A tall young man in a black stand-collar jacket over a white T-shirt, a thin wired earphone cord around his neck with small round foam-padded 1990s earphones, no remote, no in-ear buds; empty chest, no badge, no name tag, no lettering. Framed above the chest.
 0-0.5s: a hand from the right edge catches the wrist of an arm in a grey hoodie sleeve at the left edge (her face outside the frame) and stops it.
 0.5-1.1s: he takes a plain white gable-top paper milk carton into his own hand and drinks one short sip, throat moving once, no blinking, eyes locked on her off-frame left.
 1.1-2.6s: he lowers the carton and says flat and low at normal speed, never whispering, EXACT Korean: "…우유는 마시는 거야." His voice identity comes from @Audio 1.
@@ -74,7 +74,7 @@ Avoid: punching, smiling, a paper cup, a lid or straw, readable lettering.
 photorealistic Korean 1997 TV drama, a Seoul street beside a grey school wall, warm late-October late afternoon, low amber sun behind them, golden rim light.
 @Image 1 is Dohyun on the left, @Image 2 is Sera on the right. Keep faces, hair, outfits exactly. Dohyun: a tall young man, fitted navy blazer worn open, loosened striped tie, brown wavy middle-parted hair; Sera: oversized navy blazer, thick black glasses, high messy bun. Empty chests, no badge, no name tag, no lettering. He stands a full head taller than her. Only Dohyun speaks.
 0-0.6s: Dohyun already has his right arm draped over Sera's shoulders.
-0.6-4.4s: he grins off-screen toward a wall of unseen boys, one eyebrow raised, and says teasingly in a cheerful voice, EXACT Korean: "어이구 우리 막내~ 누가 빵떡이래? 내 눈엔 찹쌀떡인데!" His voice identity comes from @Audio 1. At 1.2s Sera squints one eye; at 3.0s her cheeks puff slightly; she says nothing.
+0.6-4.4s: he grins off-screen toward a wall of unseen boys, one eyebrow raised, and says teasingly in a cheerful voice, EXACT Korean: "어이구 우리 막내~ 누가 빵떡이래? 내 눈엔 백설기인데!" His voice identity comes from @Audio 1. At 1.2s Sera squints one eye; at 3.0s her cheeks puff slightly; she says nothing.
 4.4-5.0s: Sera nudges his side with her left elbow; he gives a short grunt, EXACT Korean: "윽." and bends slightly forward, arm still around her.
 5.0-5.8s: one corner of Sera's mouth rises briefly, then drops flat; both hold still.
 Far behind them, blurred silhouettes of schoolboys on a chest-high wall, no faces readable.
@@ -219,3 +219,11 @@ Avoid: shouting, an evil laugh, a warm smile, balloon shards on her face, childr
 4. 2-18은 길이 여유가 0이다(위 2절).
 5. 분식집 기준 컷(`@Image 3`/`2`)은 2-13을 먼저 뽑아 그 프레임을 쓴다(생성 체크리스트 "같은 장소는 기준 컷 하나 고정").
 6. 꼬리 오토바이·배달 소리(현황판 확정)는 소리만이라 이 문서에 넣지 않았다.
+
+## 총괄 답 (2026-12-05)
+1. **되돌림 2건 수용.** 2-13 간판 인서트는 넣지 않는다(길이 그대로). 2-24는 편집 펀치인 110%로.
+2. **장면 문서 v9를 쓴다.** 대사 없는 컷의 카메라(2-01 램핑, 2-03 크레인 다운, 2-04 랙 포커스, 2-06·2-15~17 휩팬·스냅 줌, 2-08·2-12 매치컷, 2-10 OTS 팬, 2-19 유리 반사, 2-20 바닥 트래킹, 2-21 인서트, 2-22·2-25 랙 포커스, 2-26 드론→푸시인→프리즈)를 컷표 `움직임`·`구도`·`전환` 칸과 영어 프롬프트에 옮긴다. 고정은 절반 이하.
+3. **도현 대사 변경(1화 확정본과 맞춤):** "내 눈엔 찹쌀떡인데!" → **"내 눈엔 백설기인데!"**. 1화에서 Seedance가 "찹쌀떡"을 세 번 다 "찝쌀떡"으로 말해 사장님이 백설기로 바꿨다. 이 문서·장면 문서 v8·대사표 v8에 이미 고쳐 둠. 음절 수는 같다.
+4. **태오 이어폰:** 2-02에 `small round foam-padded 1990s earphones, no remote, no in-ear buds`를 넣어 둠. 장면 문서 v9의 태오 컷 전부 같은 문구.
+5. **길목(A) 장소 기준 컷:** `03_요소/장소기준/A_방배동길목_담벼락.png`(1화 도현 컷: 벽돌 담벼락 위 남학생들 + 은행나무), `A_방배동길목_은행나무길.png`(1화 태오 컷: 은행나무 길). A 공간의 모든 컷(2-01~2-12)에 `@Image (마지막 번호) = location reference: keep the brick wall, ginkgo trees and light; ignore the people in it`을 넣는다. 분식집(B)은 2-13을 먼저 뽑아 기준 컷으로.
+6. 2-18 길이 여유 0은 서브가 4초로 뽑고 편집에서 줄이는 안 그대로.
