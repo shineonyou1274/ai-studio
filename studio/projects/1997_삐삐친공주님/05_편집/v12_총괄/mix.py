@@ -9,7 +9,7 @@ for l in open('subs.ass'):
 duck='+'.join(f"between(t,{a:.2f},{b:.2f})" for a,b in ev)
 total=T['23_hand'][1]
 a0=T['01_boys'][0]; a1=T['12_stomp'][0]+0.05
-b0=T['16_taeo'][0]-0.15; b1=total
+b0=T['16_taeo'][0]+1.2; b1=total
 GA,DA=float(sys.argv[1]),float(sys.argv[2]); GB,DB=float(sys.argv[3]),float(sys.argv[4])
 fc=(f"[1:a]atrim=0:{a1-a0},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,equalizer=f=3000:width_type=o:w=1.5:g=-4,"
     f"afade=t=in:d=0.3,afade=t=out:st={a1-a0-0.08}:d=0.08,adelay={int(a0*1000)}|{int(a0*1000)},apad=whole_dur={total},"
