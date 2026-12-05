@@ -14,14 +14,14 @@ SEG=[
  ('09_knock','n4b',0.50,1.90,'native',{},[]),
  ('10_bagfall','077d4ed6',4.05,5.30,'native',{},[]),
  ('11_n2','n2w',1.55,4.45,'native',{},[('D',0.25,2.0,'메주가 웬 왕관?')]),
- ('12_stomp','n7',2.30,3.90,('file','shoe5.wav',0.0),{},[]),
+ ('12_stomp','n7',1.40,3.95,('file','shoe5.wav',0.0),{'spd':1.5},[]),
  ('13_balchi','73979891',2.30,4.60,'native',{},[('K',1.0,2.3,'…발 치워.')]),
  ('14_mwo','good_mwo',1.60,2.70,'native',{'crop':0.72,'cx':0.04},[('D',0.25,1.1,'뭐?')]),
  ('15_oppas','0832d778',1.75,3.95,'native',{'vol':1.6},[('D',0.85,2.2,'세라야~!')]),
  ('16_taeo','n_taeo',1.20,3.50,'native',{},[('N',0.3,2.2,'강태오')]),
  ('17_taeo_oppa','bdd9e654',0.75,2.75,'native',{},[('D',0.1,2.0,'…태오 오빠?')]),
  ('18_dohyun','n6bs',0.30,4.85,'native',{},[('N',0,2.0,'윤도현'),('D',0.3,2.75,'어이구 우리 막내~\\N누가 빵떡이래?'),('D',3.15,4.55,'내 눈엔\\N백설기인데!')]),
- ('18b_yujin','bdd9e654',3.30,4.30,('file','whisper.wav',0.0),{'zoom':1},[]),
+ ('18b_yujin','bdd9e654',2.72,3.28,'tone',{'zoom':1,'tvol':0},[]),
  ('19_sera_end','6f09f846',2.95,5.04,'native',{},[('D',0.15,2.09,'…귀찮게 됐네.')]),
  ('20_pager','pager486b',0.00,1.20,'native',{},[]),
  ('21_sera_q','cc209504',0.15,0.85,'tone',{},[]),
@@ -33,8 +33,8 @@ if os.environ.get('HOOK'):
 os.makedirs('seg',exist_ok=True); lst=[]; t=0.0; times={}; ev=[]
 def ts(x): return f"{int(x//3600)}:{int(x%3600//60):02d}:{x%60:05.2f}"
 for name,src,vi,vo,au,ex,subs in SEG:
-    d=vo-vi; pad=ex.get('pad',0); D=round(d+pad,3)
-    vf=[f"trim={vi}:{vo}","setpts=PTS-STARTPTS"]
+    sp=ex.get('spd',1); d=round((vo-vi)/sp,3); pad=ex.get('pad',0); D=round(d+pad,3)
+    vf=[f"trim={vi}:{vo}",f"setpts=(PTS-STARTPTS)/{sp}"]
     z=ex.get('crop')
     if z: vf.append(f"crop=iw*{z}:ih*{z}:"+(f"iw*{ex['cx']}" if 'cx' in ex else f"(iw-iw*{z})/2")+":0")
     vf+=["scale=480:854","fps=24","setsar=1"]
@@ -42,7 +42,7 @@ for name,src,vi,vo,au,ex,subs in SEG:
     if ex.get('zoom'): vf.append(f"zoompan=z='1+0.07*on/({D}*24)':d=1:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=480x854:fps=24")
     cmd=['ffmpeg','-v','error','-y','-i',A+src+'.mp4']
     if au=='native': af=f"[0:a]atrim={vi}:{vo},asetpts=PTS-STARTPTS"
-    elif au=='tone': cmd+=['-i','tone.wav']; af=f"[1:a]atrim=0:{D},asetpts=PTS-STARTPTS,volume=0.5"
+    elif au=='tone': cmd+=['-i','tone.wav']; af=f"[1:a]atrim=0:{D},asetpts=PTS-STARTPTS,volume={ex.get('tvol',0.5)}"
     elif au[0]=='file': cmd+=['-i',au[1]]; dl=int(ex.get('adel',0)*1000); af=f"[1:a]atrim={au[2]}:{au[2]+D},asetpts=PTS-STARTPTS,adelay={dl}|{dl}"
     else: cmd+=['-i',A+au[1]+'.mp4']; al=ex.get('alen',D); af=f"[1:a]atrim={au[2]}:{au[2]+al},asetpts=PTS-STARTPTS"
     fd=ex.get('afade',0.012)
