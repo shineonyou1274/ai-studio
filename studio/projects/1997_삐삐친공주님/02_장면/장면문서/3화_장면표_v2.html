@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3화 장면표 v2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 촬영 현장의 콘티 노트. 차분하고 정확하게, 고칠 곳에 바로 펜을 대는 종이.
+   IDEA: 1997 방송국 콘티 카드 묶음 — 컷 카드마다 빈 "수정 제안" 칸이 붙어 있다.
+   PICTURE: 맨 위 66초 타임라인 띠. 컷 길이만큼 칸이 넓고, 장면의 빛 색으로 칠했다(아침 창빛→형광등→가로등→스탠드→부스).
+   COLOUR/TYPE: 교복 남색 바탕 + 흰 카드 + 삐삐 액정 연두 강조. 제목 Black Han Sans(시리즈 표지 글꼴), 본문 Noto Sans KR.
+   LAYOUT: 띠 → 결정 3개 → 컷 카드 목록 → 아래 고정된 저장·복사 막대. */
+:root{color-scheme:light dark;--bg:light-dark(#1d2a4a,#0f1628);--card:light-dark(#ffffff,#18213a);--ink:light-dark(#16203a,#e8ecf6);--soft:light-dark(#5a6680,#9aa6c0);--line:light-dark(#dde2ec,#2a3656);--lcd:#b8d66a;--lcdink:#1d2a10;--on:#f4f6fb}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1240px;margin:0 auto}
+header{color:var(--on)}
+h1{font:400 clamp(32px,5vw,52px)/1.05 "Black Han Sans",sans-serif;margin:0 0 8px;text-wrap:balance}
+.sub{color:#c4cce0;margin:0;max-width:70ch}
+.strip{display:flex;gap:3px;margin-top:22px;height:96px;border-radius:10px;overflow:hidden}
+.strip button{flex:var(--w) 1 0;border:0;padding:6px 4px;font:600 12px/1.2 "Noto Sans KR";text-align:start;cursor:pointer;display:flex;flex-direction:column;justify-content:space-between;color:#111}
+.strip button:focus-visible{outline:3px solid var(--lcd);outline-offset:-3px}
+.strip button b{font-size:13px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:10px;color:#c4cce0;font-size:13px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-inline-end:6px;vertical-align:-1px}
+.am{background:#cfe3f2}.office{background:#e6edd2}.night{background:#e7a44a}.room{background:#f2cf86}.booth{background:#a9e1d9}.end{background:var(--lcd)}
+h2{font:400 26px/1.1 "Black Han Sans";margin:0 0 14px;color:var(--on)}
+.panel{background:var(--card);border-radius:14px;padding:20px;margin-bottom:16px}
+.dec{display:grid;gap:14px}
+.dec fieldset{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:0}
+.dec legend{font-weight:800;padding:0 6px}
+.dec p{margin:2px 0 8px;color:var(--soft);font-size:14px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer}
+.opts input{accent-color:#1d2a4a;width:18px;height:18px}
+.cards{display:grid;gap:14px}
+.cut{background:var(--card);border-radius:14px;overflow:hidden;display:grid;grid-template-columns:120px minmax(0,1fr)}
+.cut .tag{padding:16px 12px;display:flex;flex-direction:column;gap:4px;color:#111}
+.cut .tag b{font:400 30px/1 "Black Han Sans"}
+.cut .tag span{font-size:13px;font-weight:600}
+.cut .body{padding:16px 18px}
+.cut .what{margin:0 0 10px;font-weight:600}
+dl{display:grid;grid-template-columns:7em minmax(0,1fr);gap:4px 12px;margin:0 0 12px;font-size:14px}
+dt{color:var(--soft)}dd{margin:0}
+.cr{font-variant-numeric:tabular-nums;white-space:nowrap}
+textarea{width:100%;min-height:64px;font:16px/1.5 "Noto Sans KR";border:1.5px dashed var(--line);border-radius:10px;padding:10px 12px;background:transparent;color:var(--ink);resize:vertical}
+textarea:focus{outline:none;border-style:solid;border-color:#5b74b8}
+textarea.has{border-style:solid;border-color:var(--lcd);background:light-dark(#f6fbe9,#1f2b18)}
+.total{display:flex;flex-wrap:wrap;gap:8px 24px;color:var(--on);font-size:15px;margin:6px 0 18px}
+.total b{font-size:20px}
+.bar{position:sticky;bottom:0;background:light-dark(#101935,#0a0f1e);color:var(--on);padding:12px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;z-index:2}
+.bar .st{font-size:14px;color:#c4cce0}
+.bar button{min-height:44px;padding:0 18px;border-radius:10px;border:0;font:800 15px "Noto Sans KR";cursor:pointer;background:var(--lcd);color:var(--lcdink)}
+.bar button.ghost{background:transparent;color:var(--on);border:1px solid #4a5880}
+.bar button:focus-visible{outline:3px solid #fff}
+@media(max-width:600px){.cut{grid-template-columns:1fr}.cut .tag{flex-direction:row;align-items:baseline;gap:10px}.strip{height:72px}.strip button span{display:none}dl{grid-template-columns:1fr}dt{margin-top:6px}}
+@media(prefers-reduced-motion:no-preference){.cut{transition:box-shadow .3s}.cut.flash{box-shadow:0 0 0 4px var(--lcd)}}
+</style>
+</head>
+<body>
+<header class="band">
+<h1>3화 「워크맨 누명」 장면표 v2</h1>
+<p class="sub">v1 수정 제안을 모두 반영했어요. 16컷, 약 82초, 1차 생성 약 242~248cr(영상은 아직 0cr). DJ 후보 3개만 만들었어요(2.32cr). 더 고칠 곳은 컷마다 빈칸에 적어 주세요.</p>
+<div class="strip" id="strip" aria-label="컷 타임라인"></div>
+<div class="legend"><span><i class="am"></i>교실 아침 창빛</span><span><i class="office"></i>교무실 형광등</span><span><i class="night"></i>저녁 골목(블루 아워)</span><span><i class="room"></i>세라 방 스탠드</span><span><i class="booth"></i>공중전화 부스</span><span><i class="end"></i>486·표지</span></div>
+</header>
+<main class="band">
+<h2>v2에서 지키는 생성 규칙</h2><div class="panel"><p style="margin:0 0 6px">① 장소마다 사람 없는 판 한 장 고정 ② 확정 목소리만 참조, 말투 줄은 2화 문장 그대로 ③ 컷마다 트리거 한 문장 ④ 생성 직전 인물 수 = 요소 세트 수, 요소 ID 열어 확인, 첨부 목록 대조 ⑤ <b>영상 참조는 넣되 바로 앞 컷 원본인지 job ID·프레임으로 대조</b>(사장님 12/07), 프롬프트에 '방·빛·인물 모습만 참고' 명시 ⑥ 세라는 요소 그대로 부스스한 올림머리 + 검정 뿔테(3-04 기존 영상과 같음)</p></div><h2>먼저 정해 주실 것</h2>
+<div class="panel dec" id="dec"></div>
+<h2>컷 카드</h2>
+<div class="total" id="total"></div>
+<div class="cards" id="cards"></div>
+<h2 style="margin-top:24px">전체 의견</h2>
+<div class="panel"><textarea id="general" data-k="general" placeholder="흐름·음악·길이 등 컷과 상관없는 의견"></textarea></div>
+<p style="color:#c4cce0;font-size:13px">기준: 단톡방 #200~#222 확정 흐름 + v1 수정 제안(12/07), 00_지침/지금_기준.md 4-1·8·9·10절, 카메라_도구상자.md 9절. 인물·말투 줄은 2화 채택 프롬프트를 그대로 복사해서 씁니다. 원본 문서: 02_장면/장면문서/3화_장면표_v2.md</p>
+</main>
+<div class="bar"><span class="st" id="st">불러오는 중…</span><span style="display:flex;gap:8px;flex-wrap:wrap"><button class="ghost" id="clear" type="button">비우기</button><button id="copy" type="button">제안 모아 복사</button></span></div>
+<script>
+{
+const CUTS=[{"id": "3-01", "sc": "am", "dur": "5초", "use": 5, "cr": 15, "trig": "유진이 워크맨이 없어진 걸 '발견한' 척을 시작했다", "scene": "교실 아침. 유진이 책상에 엎드려 어깨를 들썩이며 우는 척한다. 손가락 사이로 한 번 세라 쪽(화면 밖 왼쪽)을 훔쳐본다. 양옆의 패A·패B가 등을 토닥이고, 화면 밖 아이들이 웅성거린다", "line": "유진(엎드린 채): \"아빠가… 생일 선물로 사 주신 건데…\" 말투 줄은 2화 2-09 내숭 컷 fd0194e3 문장을 그대로 복사. 새 형용사 없음. 웅성거림은 화면 밖 소리로만", "shot": "MS, 50mm, 앉은 눈높이, 아주 느린 푸시인", "light": "왼쪽 창에서 들어오는 차가운 아침 빛, 먼지 빛줄기", "why": "엎드린 유진과 토닥이는 패거리를 한 프레임에 넣어 '소란의 중심'을 보여 준다. 손가락 사이 눈 하나가 우는 척이라는 걸 시청자에게만 알린다", "link": "시작: 이미 엎드려 있음 → 끝: 손가락 사이 눈이 화면 밖 왼쪽(세라)", "people": "유진(Yujin 9ce3b3a3 + outfit_yujin_uniform c9803041), 패A(YujinGangA 7550fe00 + outfit_yujin_uniform), 패B(YujinGangB 507e736a + outfit_yujin_uniform) = 3명 3세트 ✓. 웅성거리는 반 아이들은 화면에 넣지 않음(요소 없는 얼굴 금지)", "att": "판-교실 1장 · 유진 목소리 9c9bfadb · 패A.wav·패B.wav는 말하지 않으므로 넣지 않음"}, {"id": "3-02", "sc": "am", "dur": "6초", "use": 6, "cr": 18, "trig": "유진이 우는 척을 시작하자 패거리가 세라에게 화살을 돌린다", "scene": "앞쪽에 세라 뒤통수·어깨가 흐릿하게 걸리고, 교실 저쪽 유진 자리 옆에 선 패A·패B만 또렷하다. 둘이 반 전체에 들리게 이죽거리는데, 눈은 처음부터 끝까지 세라에게 고정", "line": "패A(1.0~3.0초): \"이거 소지품 검사해야 하는 거 아니야?\" / 패B(3.5~5.5초): \"아까 교실에 누가 제일 먼저 들어왔더라?\" 목소리는 1화에서 통과한 패A·패B 목소리(제미나이 5/5) 참조", "shot": "세라 어깨 너머 OTS, 85mm, 세라 앉은 눈높이, 고정. 초점은 패거리, 세라는 앞쪽 흐림", "light": "같은 창빛. 앞쪽 세라는 역광 쪽 실루엣에 가깝게", "why": "세라가 '듣고 있는' 자리에서 본다(사장님 제안). 85mm 얕은 심도라 세라는 흐리고 말하는 입만 또렷하다", "link": "시작: 3-01 유진 시선이 세라에 닿음 → 끝: 패거리 시선이 렌즈 쪽 앞(세라 뒤통수)", "people": "세라(Sera_disguise f0f79647 + outfit_sera_baggy d6002536 + glasses_black fc7f7171, 머리는 요소 그대로 부스스한 올림머리)(흐린 전경), 패A(YujinGangA 7550fe00 + outfit_yujin_uniform), 패B(YujinGangB 507e736a + outfit_yujin_uniform) = 3명 3세트 ✓", "att": "판-교실 1장 · 패A.wav, 패B.wav(대사 부분만) · 세라 목소리 없음(말 안 함)"}, {"id": "3-03", "sc": "am", "dur": "6초", "use": 6, "cr": 18, "trig": "뒤에서 자기 이야기가 들려온다", "scene": "창가 자리. 세라가 턱을 괸 채 교과서 한 장을 넘긴다. 창틀 그림자가 교과서 위에 드리운다. 넘기던 손이 멈추고 눈만 오른쪽으로 굴린다. 카메라가 천천히 물러나면 책상 양옆에 선 교복 둘(패A·패B 허리 아래만)이 들어온다. 세라는 고개를 들지 않는다", "line": "없음(앞 컷 이죽거림이 작게 이어짐)", "shot": "CU → MS, 85mm에서 시작해 느린 풀백(달리 아웃), 책상 높이", "light": "창빛 + 창틀 그림자가 교과서 위에", "why": "풀백으로 '둘러싸였다'는 걸 한 번에 드러낸다. 얼굴 없이 교복만 보여 압박감이 커진다", "link": "시작: 3-02의 흐린 뒤통수가 이번엔 정면 → 끝: 양옆 교복, 세라 눈은 오른쪽. 다음은 교무실(3-04 기존 영상)", "people": "세라(Sera_disguise f0f79647 + outfit_sera_baggy d6002536 + glasses_black fc7f7171, 머리는 요소 그대로 부스스한 올림머리), 패A(YujinGangA 7550fe00 + outfit_yujin_uniform)(허리 아래), 패B(YujinGangB 507e736a + outfit_yujin_uniform)(허리 아래) = 3명 3세트 ✓. 몸만 나와도 요소 고정", "att": "판-교실 1장 · 목소리 참조 없음(대사 없음)"}, {"id": "3-04·05", "sc": "office", "dur": "12초 (기존)", "use": 12, "cr": 0, "trig": "—", "scene": "**이미 있는 영상 그대로** (1화 작업 job 73690946, https://higgsfield.ai/s/asNcnZgrSvI). 교무실, 담임 \"부모님은… 안 계시냐? 너 혼자 살어?\" → 세라 \"네.\" → 문 유리창 너머 여학생 둘이 수군거리고 담임이 한숨", "line": "영상 안에 이미 있음(담임 한숨 포함)", "shot": "기존 3샷 그대로", "light": "교무실 아침, 창에서 차가운 빛", "why": "새로 뽑지 않아 0cr. 문 유리창 너머 여학생 둘이 3-06 유진 등장을 미리 깔아 준다", "link": "끝: 문 유리창 → 3-06이 그 문이 열리며 시작", "people": "기존 영상. 세라는 요소와 같은 부스스한 올림머리 + 검정 뿔테(프레임으로 확인함)", "att": "생성 없음. 이 영상 프레임에서 사람을 지운 '판-교무실'을 만들어 3-06~3-09에 씀"}, {"id": "3-06", "sc": "office", "dur": "5초", "use": 5, "cr": 15, "trig": "문밖에서 엿듣던 유진이 기회를 잡았다", "scene": "유리창 달린 교무실 문이 확 열리고 유진이 성큼 들어온다(패A·패B는 문밖에 남음). 담임 책상까지 곧장 와서 말을 던지고, 세라가 든 가방으로 바로 손을 뻗는다", "line": "유진(2.0~4.0초): \"선생님, 가방 뒤져 보면 되잖아요!\" 말투 줄은 2화 fd0194e3 문장 그대로. 유진 목소리 9c9bfadb", "shot": "교무실 안에서 문을 보는 MS, 35mm, 눈높이, 유진을 따라 오른쪽으로 짧은 팬", "light": "교무실 형광등(3-04 영상과 같은 톤)", "why": "들어오는 장면부터 있어야 편집이 자연스럽다(사장님). 팬 한 번으로 문 → 책상 동선을 끊지 않고 보여 준다", "link": "시작: 3-05 끝 문 유리창 → 끝: 유진 손이 세라 가방끈을 잡음", "people": "유진(Yujin 9ce3b3a3 + outfit_yujin_uniform c9803041), 세라(Sera_disguise f0f79647 + outfit_sera_baggy d6002536 + glasses_black fc7f7171, 머리는 요소 그대로 부스스한 올림머리)(서 있음), 담임(Teacher 15de9df6 + outfit_teacher d8506b2f, 앉아 있음) = 3명 3세트 ✓. 패A·패B는 문밖 유리창에도 넣지 않음", "att": "판-교무실 문(d918d9d3, 사람 지움) · 영상 참조 = 바로 앞 컷 원본 73690946(방·빛·담임·세라 모습만, 샷·대사는 따라 하지 말라고 적음) · 유진 목소리 9c9bfadb"}, {"id": "3-07", "sc": "office", "dur": "4초", "use": 4, "cr": 12, "trig": "유진이 가방끈을 잡았다", "scene": "**인서트.** 유진 손이 세라 가방을 덥석 낚아채 책상 위에 거꾸로 쏟는다. 공책, 필통, 동전 몇 개, 접힌 손수건(왕관 무늬 안 보이게)이 쏟아진다. 워크맨은 없다", "line": "담임(화면 밖, 덧입힘): \"…없네.\" 담임 1화 목소리 T3 참조", "shot": "탑샷, 35mm, 책상 위 수직, 고정", "light": "형광등", "why": "탑샷은 '증거가 없다'는 사실만 또렷하게 보여 준다", "link": "시작: 3-06 가방끈 잡은 손 → 끝: 물건이 다 멈춤", "people": "유진 손·소매(Yujin + outfit_yujin_uniform) ✓ + 가방 8ad2ebbf + 손수건 7f58b08c", "att": "판-교무실 책상 부분 · 소리 참조 없음(담임 소리는 따로 만듦)"}, {"id": "3-08", "sc": "office", "dur": "4초", "use": 3, "cr": 12, "trig": "쏟아진 물건 속에 워크맨이 없다", "scene": "유진의 표정이 굳는다. 눈이 책상 위를 두 번 훑는다. 손끝 두 개로 앞머리를 정리하는 버릇", "line": "없음", "shot": "CU, 85mm, 눈높이, 느린 푸시인", "light": "형광등, 얼굴 한쪽 그늘", "why": "이 화의 반전 표정. 푸시인이 굳는 순간을 키운다", "link": "시작: 3-07 멈춘 물건 → 끝: 눈이 화면 아래 책상", "people": "유진(Yujin 9ce3b3a3 + outfit_yujin_uniform c9803041) = 1명 1세트 ✓", "att": "판-교무실 · 소리 없음"}, {"id": "3-09", "sc": "office", "dur": "6초", "use": 6, "cr": 18, "trig": "모두가 보는 앞에서 내 물건이 바닥에 흩어졌다", "scene": "세라가 \"하…\" 하고 짧게 숨을 내쉰 뒤 무릎을 굽혀 줍는다. **손수건부터** 집어 접힌 그대로 가방 맨 안쪽에 넣는다. 아랫입술을 한 번 깨문다. 울지 않는다", "line": "세라: \"하…\"(0.5초, 영상 안에서). 목소리 줄은 2화 그대로 \"a flat, unhurried Korean girl's voice\"", "shot": "MS, 50mm, 책상 높이 옆, 고정 → 마지막 1초 손수건으로 랙 포커스", "light": "형광등", "why": "세라가 지키는 건 누명이 아니라 엄마 손수건이다. 초점 이동으로 짚는다", "link": "시작: 3-08 책상 → 끝: 가방 지퍼 닫힘. **J컷**: 3-10a의 꼬르륵 소리가 여기 끝에서 먼저 들림", "people": "세라(Sera_disguise f0f79647 + outfit_sera_baggy d6002536 + glasses_black fc7f7171, 머리는 요소 그대로 부스스한 올림머리) ✓ + 손수건·가방", "att": "판-교무실 · 세라 목소리 참조(2화 확정 세라 목소리)"}, {"id": "3-10a", "sc": "night", "dur": "4초", "use": 4, "cr": 12, "trig": "하루 종일 굶었고, 오늘 일이 아직 몸에 남아 있다", "scene": "저녁. 해가 막 진 골목, 세라가 가방을 메고 배를 문지르며 걸어온다. 꼬르륵(효과음). 고개를 숙이고 걷는다", "line": "없음. 꼬르륵은 편집에서 효과음으로 얹음(영상 생성 소리에 맡기지 않음)", "shot": "골목 뒤쪽에서 따라가는 MS, 35mm, 눈높이, 느린 따라가기(트래킹)", "light": "블루 아워: 하늘은 짙은 남색, 나트륨 가로등 하나가 막 켜진 주황빛", "why": "뒤에서 따라가면 '혼자 귀가'가 한눈에 읽힌다. 하늘색·가로등으로 저녁 시간을 못 박는다(사장님: 저녁 시간)", "link": "시작: 3-09 지퍼 닫는 손 → 배 문지르는 손(손 → 손 연결) → 끝: 세라가 옛집 문 앞에 다다름", "people": "세라(Sera_disguise f0f79647 + outfit_sera_baggy d6002536 + glasses_black fc7f7171, 머리는 요소 그대로 부스스한 올림머리) = 1명 1세트 ✓", "att": "판-골목 저녁(place_oldhouse_door 골목 그림을 저녁으로 바꾼 판) · 소리 참조 없음"}, {"id": "3-10b", "sc": "night", "dur": "6초", "use": 6, "cr": 18, "trig": "문고리에 모르는 봉지가 걸려 있다", "scene": "현관 문고리에 김 나는 검은 비닐봉지. 세라가 멈칫하며 반 걸음 물러난다(놀람). 주위를 한 번 둘러보고, 조심스럽게 매듭을 풀어 안을 본다. 순대. 그제야 방긋 웃는다", "line": "세라(아주 작게, 웃기 직전): \"…순대?\"(선택. 시안에서 없는 편이 나으면 뺌)", "shot": "문 옆 MS, 50mm, 눈높이, 고정", "light": "블루 아워 + 문 위 가로등 주황 윗빛", "why": "놀람 → 확인 → 웃음 순서가 한 컷 안에 다 보여야 한다(사장님: 먼저 알아보면 안 됨)", "link": "시작: 3-10a 문 앞 도착 → 끝: 웃은 채 고개가 화면 오른쪽 골목 끝으로", "people": "세라(Sera_disguise f0f79647 + outfit_sera_baggy d6002536 + glasses_black fc7f7171, 머리는 요소 그대로 부스스한 올림머리) ✓ + 봉지(요소 없음, 글로만)", "att": "place_oldhouse_door 문고리 그림을 저녁으로 바꾼 판 · 세라 목소리 참조(대사 쓸 때만)"}, {"id": "3-11", "sc": "night", "dur": "4초 (1초 사용)", "use": 1, "cr": 12, "trig": "—", "scene": "골목 끝 가로등 아래 태오. 세라 쪽을 한 번 보고 바로 돌아서 걸어 나간다. 얼굴이 보인다", "line": "없음. **J컷**: DJ 목소리가 여기서 먼저 시작", "shot": "세라 시점 MS, 135mm 망원 압축, 눈높이, 고정", "light": "블루 아워 + 가로등 바로 아래 윗빛(역광 아님)", "why": "망원은 '가까운데 멀다'. 1초라 확신은 주지 않는다", "link": "시작: 3-10b 시선 → 끝: 빈 가로등", "people": "태오(Taeo dcabc3ed + outfit_taeo 41f02893) = 1명 1세트 ✓", "att": "판-골목 저녁 · 소리 없음"}, {"id": "3-12a", "sc": "room", "dur": "6초", "use": 6, "cr": 18, "trig": "라디오에서 낯익은 동네 이야기가 흘러나온다", "scene": "세라 방. 스탠드 아래 순대를 먹는다. 책상 위 카세트 라디오에서 「밤 열 시, 별 다방」 사연. '여자로 보입니다'에서 씹던 입이 멈춘다", "line": "DJ(라디오, 화면 밖): \"한빛고 윤 모 군의 사연입니다. '어릴 때 한동네에서 친동생처럼 같이 자란 애가 있는데요… 요즘 그 애가, 자꾸 여자로 보입니다.'\" (9~12초, 3-11 끝부터 3-12b까지 걸침) 아래에 곡 C 「그냥 아는 사이」 인트로를 라디오 소리로", "shot": "MCU, 50mm, 책상 높이, 아주 느린 푸시인", "light": "스탠드 한 개의 따뜻한 빛, 주변은 어둠", "why": "혼자인 방에서 라디오가 말을 건다. 사연이 억울한 일이 아니라 '어릴 적 친구'라서 시청자가 관계를 알아차린다(사장님)", "link": "시작: 3-11 J컷 DJ 목소리 → 끝: 세라 눈이 벽(화면 오른쪽 위)으로", "people": "세라(Sera_disguise f0f79647 + outfit_sera_baggy d6002536 + glasses_black fc7f7171, 머리는 요소 그대로 부스스한 올림머리) = 1명 1세트 ✓", "att": "판-세라 방 · 소리 참조 없음(DJ는 따로 만든 확정 후보를 편집에서 얹음)"}, {"id": "3-12b", "sc": "room", "dur": "5초", "use": 6, "cr": 15, "trig": "사연 속 '어릴 때 같이 자란 애'", "scene": "벽에 붙은 어릴 적 사진(photo_childhood). 초점이 순대 젓가락·세라 옆얼굴에서 벽 사진으로 넘어간다. 세라는 사진을 한참 본다", "line": "DJ 사연 끝부분이 이어짐", "shot": "세라 어깨 너머, 85mm, 앉은 눈높이, 고정 + 랙 포커스(세라 → 사진)", "light": "스탠드 빛이 사진에 살짝 닿음", "why": "사진을 손에 쥐는 것보다 벽에 붙은 쪽이 찍기 좋다(사장님). 랙 포커스가 '생각이 사진으로 간다'를 보여 준다", "link": "시작: 3-12a 시선이 벽 → 끝: 사진에 초점. 다음 3-13 부스", "people": "세라(Sera_disguise f0f79647 + outfit_sera_baggy d6002536 + glasses_black fc7f7171, 머리는 요소 그대로 부스스한 올림머리)(어깨·옆얼굴) ✓ + 사진 ffe0c455", "att": "판-세라 방 · 소리 참조 없음"}, {"id": "3-13", "sc": "booth", "dur": "4초 ×3", "use": 6, "cr": 36, "trig": "—", "scene": "**공중전화 부스 3분할**(도현 → 태오 → 진우가 차례로 켜짐). 같은 부스, 같은 화각. 셋 다 동전을 넣고 번호를 누르고(**손가락·숫자판 안 보임**) 수화기를 귀에 댄 채 한 박 기다린다", "line": "없음(번호음은 효과음)", "shot": "셋 다 MS, 50mm, 부스 밖 정면 눈높이, 고정", "light": "부스 형광등만, 셋 다 같은 빛, 역광 아님", "why": "같은 화각·같은 동작이라 누가 보냈는지 가려진다(방 확정)", "link": "시작: 3-12b 사진 → 끝: 셋이 동시에 수화기를 내림", "people": "컷마다 1명 1세트 ✓ (도현 af13a13b+1bf64699 / 태오 dcabc3ed+41f02893 / 진우 5559da14+a0e19b11)", "att": "place_phonebooth 56e7b7f0 · 소리 없음"}, {"id": "3-14", "sc": "end", "dur": "3초", "use": 3, "cr": 12, "trig": "—", "scene": "세라 책상 위 삐삐가 떨며 운다. 화면에 486(편집 그래픽)", "line": "삐삐 진동", "shot": "인서트 CU, 85mm, 고정", "light": "스탠드빛", "why": "매 화의 마무리 리듬", "link": "시작: 3-13 수화기 내림 → 끝: 486", "people": "사람 없음", "att": "판-세라 방 책상 · 소리 없음"}, {"id": "3-15", "sc": "end", "dur": "3초", "use": 3, "cr": 0, "trig": "—", "scene": "간판 표지 + 4화 예고", "line": "곡 B 피아노 2마디", "shot": "편집 그래픽", "light": "—", "why": "2화와 같은 마무리", "link": "—", "people": "—", "att": "—"}];
+const DEC=[
+ {k:"dj",q:"라디오 DJ 목소리 (세 개 모두 받아쓰기 일치)",p:"후보 1 낮고 부드럽게 12.1초 · 후보 2 장난기 있게 12.1초 · 후보 3 마이크 가까이 차분하게 9.3초. 듣기 링크는 스레드 메시지에 있어요",o:["후보 1","후보 2","후보 3","다시 만들어 줘"]},
+ {k:"site",q:"세계관 사이트 3화 예고 문구",p:"비·우산·체육 창고는 4화 대본 내용이고, '태오의 우산'은 어느 대본에도 없어요",o:["3화 흐름에 맞게 고치기","그대로 두기","나중에"]}
+];
+const scene=id=>(CUTS.find(c=>c.id===id)||{}).sc||"end";
+const sec=c=>c.use||3;
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>");
+let S={cuts:{},dec:{},general:""};
+const $=id=>document.getElementById(id);
+$("strip").innerHTML=CUTS.map(c=>`<button type="button" class="${scene(c.id)}" style="--w:${sec(c)}" data-go="${c.id}"><b>${c.id.slice(2)}</b><span>${sec(c)}초</span></button>`).join("");
+$("dec").innerHTML=DEC.map(d=>`<fieldset><legend>${esc(d.q)}</legend><p>${esc(d.p)}</p><div class="opts">${d.o.map((o,i)=>`<label><input type="radio" name="${d.k}" value="${esc(o)}"> ${esc(o)}</label>`).join("")}</div></fieldset>`).join("");
+const tot=CUTS.reduce((a,c)=>a+(parseFloat(c.cr)||0),0);
+$("total").innerHTML=`<span>영상 합 <b class="cr">${tot}cr</b></span><span>장소 판·목소리·업스케일 포함 <b class="cr">약 242~248cr</b></span><span>다시 뽑기 예비 포함 <b class="cr">약 290~318cr</b></span>`;
+$("cards").innerHTML=CUTS.map(c=>`<article class="cut" id="c${c.id}"><div class="tag ${scene(c.id)}"><b>${c.id}</b><span>${esc(c.dur)}</span><span class="cr">${esc(c.cr)}cr</span></div><div class="body"><p class="what">${md(c.scene)}</p><dl><dt>트리거</dt><dd>${md(c.trig)}</dd><dt>대사</dt><dd>${md(c.line)}</dd><dt>카메라</dt><dd>${md(c.shot)}</dd><dt>빛</dt><dd>${md(c.light)}</dd><dt>왜</dt><dd>${md(c.why)}</dd><dt>앞뒤 연결</dt><dd>${md(c.link)}</dd><dt>인물 = 요소</dt><dd>${md(c.people)}</dd><dt>첨부</dt><dd>${md(c.att)}</dd></dl><textarea data-k="cut" data-id="${c.id}" aria-label="${c.id} 수정 제안" placeholder="${c.id} 수정 제안 (비워 두면 이대로 진행)"></textarea></div></article>`).join("");
+document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>{const el=$("c"+b.dataset.go);el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.add("flash");setTimeout(()=>el.classList.remove("flash"),900)}));
+function paint(){document.querySelectorAll("textarea").forEach(t=>{const v=t.dataset.k=="general"?S.general:(S.cuts[t.dataset.id]||"");if(document.activeElement!==t)t.value=v;t.classList.toggle("has",!!v.trim())});DEC.forEach(d=>document.querySelectorAll(`input[name=${d.k}]`).forEach(r=>r.checked=S.dec[d.k]===r.value))}
+let db=null,ref=null,timer=null,lastSaved="";
+const st=t=>$("st").textContent=t;
+const local=()=>{try{localStorage.setItem("ep3v2",JSON.stringify(S))}catch(e){}};
+try{const l=JSON.parse(localStorage.getItem("ep3v2")||"null");if(l)S=Object.assign(S,l)}catch(e){}
+paint();st("이 브라우저에만 임시 저장 중");
+function save(){local();clearTimeout(timer);timer=setTimeout(async()=>{const body=JSON.stringify(S);if(!ref||body===lastSaved)return;st("저장 중…");try{await ref.set({...S,savedAt:new Date().toLocaleString("ko-KR")});lastSaved=body;st("저장됨 — Claude가 읽을 수 있어요")}catch(e){st("저장 실패: 아래 복사 버튼으로 보내 주세요")}},800)}
+document.addEventListener("input",e=>{const t=e.target;if(t.matches("textarea")){if(t.dataset.k=="general")S.general=t.value;else S.cuts[t.dataset.id]=t.value;t.classList.toggle("has",!!t.value.trim());save()}if(t.matches("input[type=radio]")){S.dec[t.name]=t.value;save()}});
+function text(){const L=["[3화 장면표 v2 수정 제안]"];DEC.forEach(d=>{if(S.dec[d.k])L.push(`- ${d.q}: ${S.dec[d.k]}`)});CUTS.forEach(c=>{const v=(S.cuts[c.id]||"").trim();if(v)L.push(`- ${c.id}: ${v}`)});if(S.general.trim())L.push(`- 전체: ${S.general.trim()}`);return L.length>1?L.join("\n"):"[3화 장면표 v2] 수정 없음, 이대로 진행"}
+$("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(text());st("복사됨 — 채팅에 붙여 넣어 주세요")}catch(e){st("복사가 막혔어요. 저장은 되어 있어요")}});
+$("clear").addEventListener("click",()=>{if($("clear").dataset.sure){S={cuts:{},dec:{},general:""};paint();save();delete $("clear").dataset.sure;$("clear").textContent="비우기"}else{$("clear").dataset.sure=1;$("clear").textContent="정말 비울까요?";setTimeout(()=>{delete $("clear").dataset.sure;$("clear").textContent="비우기"},3000)}});
+(async()=>{try{const c=window.claude;if(!c||!c.use){return}db=await c.use("db");if(!db)return;ref=db.doc("notes/ep3v2");const g=setTimeout(()=>st("저장소 연결이 늦어요. 이 브라우저에 임시 저장 중"),10000);const snap=await ref.get();clearTimeout(g);const d=snap&&snap.exists?(snap.data?snap.data():snap):null;if(d){S={cuts:d.cuts||{},dec:d.dec||{},general:d.general||""};lastSaved=JSON.stringify(S);paint();st("저장된 제안을 불러왔어요"+(d.savedAt?` (${d.savedAt})`:""))}else st("저장 준비됨 — 적으면 자동 저장")}catch(e){st("이 브라우저에 임시 저장 중 (복사 버튼으로 보내 주세요)")}})();
+}
+</script>
+</body>
+</html>

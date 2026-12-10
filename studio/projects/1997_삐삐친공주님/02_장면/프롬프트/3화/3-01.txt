@@ -1,0 +1,13 @@
+5s, 9:16, one continuous shot. No background music; quiet diegetic classroom sound only, a low murmur of unseen classmates off-screen. Look: a 1997 Korean TV drama on 35mm film, cool early-morning window light as in the reference image, floating dust, soft fine grain, not digital-sharp.
+Location exactly as the reference image: the empty 1997 Korean high school classroom with tall wooden windows, wooden desks and metal chairs; keep its place, light and colors exactly; it has no people.
+[Art] <<<9ce3b3a3-3dcf-4875-91b3-5d6b143bd565>>> is Yujin. Keep her face and hair exactly: shoulder-length dark-brown hair with outward-flipped ends and soft feathered bangs. She wears <<<c9803041-af71-4ec4-b7e4-1894a3227a0e>>>: a navy school blazer, white blouse, black ribbon. Glossy strawberry-pink lip gloss. She sits at a desk by the window, her open bag on the desk.
+Standing on her left: <<<7550fe00-752c-4fe0-9550-5f9c56794300>>>, friend A, chin-length straight black bob with blunt bangs. Standing on her right: <<<507e736a-3b90-4d1d-afe6-e4b2a5a38018>>>, friend B, shoulder-length layered black hair with a side part. Both friends wear the same school uniform as Yujin <<<c9803041-af71-4ec4-b7e4-1894a3227a0e>>>. No other people in frame.
+[Acting] Trigger: Yujin has just announced that her Walkman is gone, and the whole class is turning to look.
+0-1.5s: Yujin is folded face-down on her arms on the desk, shoulders shaking in small fake sobs; friend A rubs her back, friend B pats her shoulder.
+1.5-3.8s: without lifting her head, her muffled voice comes out of her arms, sniffling between words, EXACT Korean: "아빠가… 생일 선물로 사 주신 건데…" Her voice identity comes from the reference audio.
+3.8-5s: she spreads two fingers over her eyes and, through the gap, one dry eye slides to off-frame left for a moment; the friends do not notice.
+[Dialogue] Use the reference audio only for voice timbre; never speak the words in the reference audio. Only this Korean line is spoken, no other words. The murmur of classmates stays off-screen and unintelligible.
+[Camera] Medium shot, 50mm f/2.8, seated eye level, a very slow push-in toward Yujin.
+End on: Yujin's one eye between her fingers looking off-frame left, the two friends bent over her.
+Preserve: all three faces, hair, uniforms, the classroom.
+Avoid: real tears, a wailing cry, an evil laugh, a warm smile, other students' faces, long straight hair on Yujin, readable lettering, logos, name tags, badges with text, looking at the camera, background music, glowing eyes.
