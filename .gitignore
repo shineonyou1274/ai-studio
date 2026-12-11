@@ -1,0 +1,17 @@
+studio/projects/*/05_편집/build/
+studio/projects/*/05_편집/build_*/
+__pycache__/
+
+# 영상·음원·그림은 깃에 올리지 않는다 (구글 드라이브에 보관)
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.psd
+*.zip
