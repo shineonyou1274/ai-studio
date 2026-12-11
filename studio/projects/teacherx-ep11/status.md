@@ -1,0 +1,18 @@
+# 교사X 11화 상태 (2026-11-27)
+- **최종: v9 (사장님 11/28 "난 좋아. 가자")** — upload.md(제목 3안·커버 3안·고정 댓글·설명란) 완료. 사장님이 제목·커버 고르고 12/11(금) 18:00 예약.
+- 대본 v2 확정(사장님 "괜찮아 시작해 가자. 묻지말고 주욱 뽑아").
+- 생성 끝: 그림·녹음·대사 영상 26·반응 12 (04_생성물/생성로그.md).
+- 편집 v9: https://d2ol7oe51mr4n9.cloudfront.net/user_3FTKXD9o00xF3LlXkylAhMW8MLY/4e829327-b383-4ff3-9c81-d82eb93d800f.mp4 (교감 "네?"만, 끝 신문 1면, 129.4초)
+- 편집 v8: https://d2ol7oe51mr4n9.cloudfront.net/user_3FTKXD9o00xF3LlXkylAhMW8MLY/23f6f32b-6007-43ce-9329-ed7cfe4fd910.mp4 (긴 컷 펀치 인, 엔딩 12화 12/14(월) 18시, 133.5초, 컷 74)
+- 편집 v7: https://d2ol7oe51mr4n9.cloudfront.net/user_3FTKXD9o00xF3LlXkylAhMW8MLY/abf4c5b1-8257-4591-b653-b9b687ca96fd.mp4 (Gemini v6 검수 반영, 편집만, 133.5초, 컷 69)
+- 편집 v6: https://d2ol7oe51mr4n9.cloudfront.net/user_3FTKXD9o00xF3LlXkylAhMW8MLY/18b7e7fe-3e40-42b9-93cc-a2c2c9f632b1.mp4 (13 "선생님, 지금 뭐라고 하셨어요?" / 14 "그건 집중력.", 133.5초)
+- 편집 v5: https://d2ol7oe51mr4n9.cloudfront.net/user_3FTKXD9o00xF3LlXkylAhMW8MLY/503c156e-26eb-4b22-8605-f2325530ac51.mp4 (03·04 뺌, 준호 음높이 맞춤, 132.5초, 끝 4.4초)
+- 편집 v4: https://d2ol7oe51mr4n9.cloudfront.net/user_3FTKXD9o00xF3LlXkylAhMW8MLY/94b583ca-f0fd-46f1-9dda-31538d925f8d.mp4 (Gemini v3 검수 반영, 135.9초, 컷 69, 끝 4.4초)
+- 편집 v3: https://d2ol7oe51mr4n9.cloudfront.net/user_3FTKXD9o00xF3LlXkylAhMW8MLY/1638137a-7090-4b16-9086-65353fe8f929.mp4 (Gemini 검수 반영, 140.2초, 컷 67, 끝 4.4초)
+- 편집 v2: https://d2ol7oe51mr4n9.cloudfront.net/user_3FTKXD9o00xF3LlXkylAhMW8MLY/cad27057-f842-4bd8-89f8-6c56ad0d2b4a.mp4 (이사장 다시·색 보정, 140.4초, 끝 5.1초)
+- 편집 v1: https://d2ol7oe51mr4n9.cloudfront.net/user_3FTKXD9o00xF3LlXkylAhMW8MLY/d9588f4f-8205-411f-9b23-c6ad1b28fc55.mp4
+  - 140.7초, 컷 65, 마지막 대사 뒤 5.4초, 자막 겹침 0. 스크립트 도구/build_ep11_v1.py (샌드박스 ~/ep12).
+- 사장님 결정 기다림: ① 길이(140초 → 줄일지) ② 22 '선생'·10 '받습니다' 청취 ③ 엔딩 문구 12화 날짜 ④ 국어 말발 규칙 문장 매뉴얼 반영
+- 다음: Gemini 검수 → v2.
+- 11/29 사장님: 커버 A 확정, 제목 '화장실 청소를 엄마가 대신? 15분 지각생에게 날린 한마디 | 교사X 11화'(11/28). 남은 것: 12/11 예약(사장님), 설명란 10화 링크
+- **11/30 사장님: 교사X 조기 종영 → 11화 = 파트1 마지막 화.** 최종 v10(엔딩 '교사X 파트1 끝 / 파트2에서 다시 만나요'), 설명란 고침. 12화는 만들지 않음(12/14 예약 없음).
