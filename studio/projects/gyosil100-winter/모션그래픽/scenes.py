@@ -139,7 +139,8 @@ E6 = dim3d.Flow(F, '끝', ['끝 이름'], t3d=(bt(5, 3), bt(5, 7)), depth=110,
                 cam=[(bt(5, 3), dict(yaw=-0.38, pitch=-0.16, zoom=1.03)), (bt(5, 7), dict(yaw=0.0, pitch=0.0, zoom=1.0, ease='back'))],
                 wire=(bt(5, 3), bt(5, 4) + 0.2), fill=(bt(5, 4) + 0.2, bt(5, 5) + 0.2), shine=(bt(5, 6), bt(5, 7)), pre='hide', split='glyph', land=0.4, grow=0.3, rim=0.0)
 SW = lambda n: moves.swing((470, 230), XF[5] / 2, amp=14, freq=0.9, decay=1.1, kick=1.57, strings=([(0.12, 0.0), (0.88, 0.0)] if n == '딱지 판' else []))
-F.scene('S6.dc.html', LEN[5] + 0.0, name='끝', level=3, hand='매달린 딱지 = moves.swing(SHP-06) · 도장 쾅은 엔진 등장에 없음', draw=snow(WHITE, 5),
+END = os.environ.get('END', '')            # 끝 화면: '' 예고 · '_모집' · '_진행'
+F.scene(f'S6{END}.dc.html', LEN[5] + 0.0, name='끝', level=3, hand='매달린 딱지 = moves.swing(SHP-06) · 도장 쾅은 엔진 등장에 없음', draw=snow(WHITE, 5),
         steps=[(n, 'custom', 0.0, LEN[5] + 0.3, {'fn': SW(n)}) for n in ('딱지 판', '딱지 날짜', '딱지 글')]
               + [ST('할인', bt(5, 2) - 0.2, 5, 0.2), ('응원', 'up', bt(5, 3) - 0.2, 0.3), ('끝 꼬리', 'fade', bt(5, 5), 0.3)]
               + E6.steps(LEN[5], hits=[(bt(5, 7), 'done')]))
@@ -157,4 +158,4 @@ F.accept('줄 붙음 훅 질문', '질문은 층이 쌓이기 전에 사라지�
 F.accept('겹쳐 보기 걱정', '걱정 쪽지가 선물 상자로 들어가 사라지는 것이 이 장면의 내용')
 F.accept('겹쳐 보기 훅', '질문이 사라진 뒤 간판이 선다')
 F.read('훅', '간판 글', END1)
-F.run(globals(), os.path.join(HERE, 'out', 'gyosil100_winter.mp4'))
+F.run(globals(), os.path.join(HERE, 'out', f'gyosil100_winter{END}.mp4'))
