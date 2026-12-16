@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>A1 — 훅 · 층 안내 화면</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+@font-face{font-family:'Pretendard';font-weight:700;src:url(/_blob/92aa3b49c8206eeac70b24e3b724181a)}
+@font-face{font-family:'Pretendard';font-weight:400;src:url(/_blob/fd9acb5a86659e0907634220ee88d348)}
+</style>
+</helmet>
+<div data-name="바탕" style="position: relative; width: 1080px; height: 1920px; overflow: hidden; background: linear-gradient(180deg, #F6F3EC 0%, #EDE8DD 100%)">
+<div data-name="둥근 장식" style="position: absolute; left: 740px; top: -160px; width: 480px; height: 480px; border-radius: 240px; background: #E4DDCC"></div>
+<div data-name="꼬리표" style="position: absolute; left: 80px; top: 320px; width: 360px; font-family: 'Pretendard'; font-size: 40px; font-weight: 700; line-height: 76px; text-align: center; color: #FFFFFF; height: 76px; border-radius: 38px; background: #1C2433">2026 겨울방학</div>
+<div data-name="제목 윗줄" style="position: absolute; left: 80px; top: 430px; width: 800px; font-family: 'Pretendard'; font-size: 120px; font-weight: 700; line-height: 140px; text-align: left; color: #1C2433; ">없는 게 없는</div>
+<div data-name="제목 교실백점" style="position: absolute; left: 76px; top: 566px; width: 810px; font-family: 'Pretendard'; font-size: 200px; font-weight: 700; line-height: 224px; text-align: left; color: #C8323C; letter-spacing: -4px">교실백점</div>
+<div data-name="부제" style="position: absolute; left: 80px; top: 810px; width: 800px; font-family: 'Pretendard'; font-size: 58px; font-weight: 400; line-height: 72px; text-align: left; color: #1C2433; ">교사를 위한 연수 백화점</div>
+<div data-name="층 안내 판" style="position: absolute; left: 80px; top: 930px; width: 800px; height: 500px; border-radius: 44px; background: #FFFFFF; box-shadow: 0px 24px 60px 0px rgba(28,36,51,0.14)"></div>
+<div data-name="판 제목" style="position: absolute; left: 124px; top: 958px; width: 300px; font-family: 'Pretendard'; font-size: 42px; font-weight: 700; line-height: 60px; text-align: left; color: #1C2433; ">층 안내</div>
+<div data-name="층 표시창" style="position: absolute; left: 680px; top: 956px; width: 160px; font-family: 'Pretendard'; font-size: 42px; font-weight: 700; line-height: 64px; text-align: center; color: #FFD66B; height: 64px; border-radius: 16px; background: #1C2433">6F</div>
+<div data-name="층 단추 1" style="position: absolute; left: 120px; top: 1050px; width: 350px; font-family: 'Pretendard'; font-size: 40px; font-weight: 700; line-height: 104px; text-align: center; color: #FFFFFF; height: 104px; border-radius: 52px; background: #C8323C">바이브코딩</div>
+<div data-name="층 단추 2" style="position: absolute; left: 490px; top: 1050px; width: 350px; font-family: 'Pretendard'; font-size: 40px; font-weight: 700; line-height: 104px; text-align: center; color: #1C2433; height: 104px; border-radius: 52px; background: #F1EEE6">방탈출</div>
+<div data-name="층 단추 3" style="position: absolute; left: 120px; top: 1174px; width: 350px; font-family: 'Pretendard'; font-size: 40px; font-weight: 700; line-height: 104px; text-align: center; color: #1C2433; height: 104px; border-radius: 52px; background: #F1EEE6">재테크</div>
+<div data-name="층 단추 4" style="position: absolute; left: 490px; top: 1174px; width: 350px; font-family: 'Pretendard'; font-size: 40px; font-weight: 700; line-height: 104px; text-align: center; color: #1C2433; height: 104px; border-radius: 52px; background: #F1EEE6">건강</div>
+<div data-name="층 단추 5" style="position: absolute; left: 120px; top: 1298px; width: 350px; font-family: 'Pretendard'; font-size: 40px; font-weight: 700; line-height: 104px; text-align: center; color: #1C2433; height: 104px; border-radius: 52px; background: #F1EEE6">교사 마음건강</div>
+<div data-name="층 단추 6" style="position: absolute; left: 490px; top: 1298px; width: 350px; font-family: 'Pretendard'; font-size: 40px; font-weight: 700; line-height: 104px; text-align: center; color: #1C2433; height: 104px; border-radius: 52px; background: #F1EEE6">교과별·학교급별</div>
+<svg data-name="커서" style="position: absolute; left: 408px; top: 1126px; width: 72px; height: 84px" viewBox="0 0 72 84"><path d="M8 6 L8 66 L24 52 L36 78 L48 72 L36 47 L58 47 Z" fill="#1C2433" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/></svg>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1080,"height":1920}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
