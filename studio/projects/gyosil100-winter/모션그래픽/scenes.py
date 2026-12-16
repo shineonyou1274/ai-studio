@@ -153,7 +153,9 @@ F.edit('기간', 'push', XF[4], dir='up')
 F.edit('끝', 'cube', XF[5])
 F.sfx('기간', bt(4, 1), 'stamp', 0.6, hit=True); F.sfx('끝', bt(5, 2), 'stamp', 0.6, hit=True)
 for i in range(6): F.sfx('걱정', round(bt(1, 4) + 0.2 + i * 0.12 + 0.34, 2), 'tick', 0.3)
-F.music(bgm_gain=0.0, bgm_fade=0, lufs=None)     # 배경음은 받은 노래 — 엔진은 효과음만 내고 소리_입히기.sh 가 노래와 섞는다
+BGM = os.environ.get('BGM', '')            # '' = 효과음만(노래는 소리_입히기.sh 가 섞음) · 장르 이름 = 엔진이 영상 박(107.67bpm)에 맞춰 작곡
+if BGM: F.music(style=BGM, bpm=107.67, seed=int(os.environ.get('SEED', '1225')), sounds='경쾌 팝', bgm_gain=0.42)
+else: F.music(bgm_gain=0.0, bgm_fade=0, lufs=None)
 F.accept('줄 붙음 훅 질문', '질문은 층이 쌓이기 전에 사라지고 그 자리에 "없는 게 없는"이 들어온다 — 함께 보이지 않음')
 F.accept('겹쳐 보기 걱정', '걱정 쪽지가 선물 상자로 들어가 사라지는 것이 이 장면의 내용')
 F.accept('겹쳐 보기 훅', '질문이 사라진 뒤 간판이 선다')
