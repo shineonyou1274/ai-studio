@@ -26,20 +26,21 @@ class Component extends DCLogic {{ renderVals() {{ return {{}}; }} }}
 </script></body></html>''')
 BGR=f'linear-gradient(180deg, #D02A35 0%, {RED} 50%, {RED2} 100%)'; BGG=f'linear-gradient(180deg, #12805A 0%, {GREEN} 50%, {GREEN2} 100%)'
 # S1 훅 — 선물 상자 층이 쌓여 트리 모양 백화점
-FLO=['교과별 학교급별','교사 마음건강','바이브코딩','재테크','방탈출','건강']
+FLO=['교과별 수업 꿀팁','특별한 학급경영 노하우','AI 디지털 활용 능력','각종 연구대회 준비','몸건강 · 마음건강','자산 관리 · 재테크']   # 1F → 6F · 교실 일에서 나를 돌보는 것으로
 e=[T('질문',60,300,820,'겨울방학,<br>뭐 하며 보내실 거예요?',76,W,94,BH,400),
    T('없는 게',150,304,330,'없는 게',92,W,104,BH,400),T('없는',480,304,250,'없는',92,W,104,BH,400),
    '<svg data-name="별" style="position: absolute; left: 425px; top: 412px; width: 90px; height: 86px" viewBox="0 0 90 86"><path d="M45 2 L57 31 L88 33 L64 53 L72 84 L45 67 L18 84 L26 53 L2 33 L33 31 Z" fill="#F2C14E"/></svg>',
    R('간판',190,500,560,150,f'background: {W}; border-radius: 20px'),T('간판 글',190,500,560,'교실백점',124,RED,150,st='letter-spacing: -2px')]
 for i,f in enumerate(FLO):
-    w=760-48*i; x=470-w//2; y=1228-i*112; g=i%2==1
+    w=780-36*i; x=470-w//2; y=1228-i*112; g=i%2==1
     e+=[R(f'층 {i+1}',x,y,w,104,f'background: {GREEN if g else W}; border-radius: 12px'),
-        R(f'층 띠 {i+1}',x+34,y,26,104,f'background: {GOLD}'),
-        T(f'층 글 {i+1}',x,y,w,f,60,W if g else DG,104)]
+        R(f'층 띠 {i+1}',x+30,y,22,104,f'background: {GOLD}'),
+        T(f'층 번글 {i+1}',x+58,y,96,f'{i+1}F',44,GOLD if g else RED,104),
+        T(f'층 글 {i+1}',x+150,y,w-170,f,50,W if g else DG,104)]
 e+=[R('바닥',60,1336,820,14,f'background: {W}; border-radius: 7px'),T('부제',60,1362,820,'교사를 위한 연수 백화점',56,W,70)]
 page('S1.dc.html','1 훅',BGR,e)
 # S2 걱정
-W6=['복귀 걱정','AI 수업','새로운 것','내 건강','내 자산','잘할 수 있을까']
+W6=['복귀 걱정','AI 수업','새로운 시도','내 건강','내 자산','잘할 수 있을까']
 e=[T('윗줄',60,316,820,'새 학년 준비 걱정은',84,W,100,BH,400)]
 for i,t in enumerate(W6):
     e.append(T(f'걱정 {i+1}',70+(i%2)*410,480+(i//2)*120,380,t,46,DG,96,st=f'height: 96px; border-radius: 48px; background: {W}'))

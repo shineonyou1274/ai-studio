@@ -71,7 +71,7 @@ def stack(i, p, lt):                      # 손 코드: 층 단위(상자 + 띠 
     if u < 1: return (0, -1600 * (1 - u * u), 0, 0, 0, (0.14 if k % 2 else -0.14) * (1 - u))
     q = lt - LANDS[k]
     return (0, -abs(math.sin(q * 10.0)) * 44 * math.exp(-q * 6.0), 0, 0, 0, 0)
-N1 = ['간판', '별', '간판 글'] + [n for i in range(1, 7) for n in (f'층 {i}', f'층 띠 {i}', f'층 글 {i}')]
+N1 = ['간판', '별', '간판 글'] + [n for i in range(1, 7) for n in (f'층 {i}', f'층 띠 {i}', f'층 번글 {i}', f'층 글 {i}')]
 END1 = bt(0, 10)
 FL = dim3d.Flow(F, '훅', N1, t3d=(0.0, END1), depth={**{f'층 {i}': 300 for i in range(1, 7)}, '간판': 280, '별': 60},
                 cam=[(0.0, dict(yaw=-0.40, pitch=-0.34, zoom=1.05)), (LANDS[5], dict(yaw=0.30, pitch=-0.12, zoom=0.98)),
