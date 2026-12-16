@@ -1,0 +1,13 @@
+{
+ "video": "모션그래픽",
+ "when": "2026-12-16 10:00",
+ "sig": [
+  "3|멈춤|fade+pop+up|||선물 상자 층이 쌓여 백화점|",
+  "2|멈춤|drop_in+fly+pop|zoom_cut|||",
+  "3|멈춤|fade+pop+wipe|zoom_cut|||",
+  "2|멈춤|drop_in+up|slash_one|||",
+  "2|시선 옮기기|fade+pop+up+wipe|push|||",
+  "3|멈춤|fade+up|cube|||"
+ ],
+ "risky": []
+}
