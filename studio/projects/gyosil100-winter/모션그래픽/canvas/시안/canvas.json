@@ -1,0 +1,326 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-16T08:00:00Z"
+ },
+ "title": "2026 겨울방학 교실백점 모션그래픽",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1080,
+   "h": 1920,
+   "title": "A1 — 훅 · 층 안내 화면",
+   "guides": [
+    {
+     "kind": "rows",
+     "align": "start",
+     "count": 1,
+     "size": 300,
+     "offset": 0,
+     "color": "rgba(245,120,20,0.16)"
+    },
+    {
+     "kind": "rows",
+     "align": "end",
+     "count": 1,
+     "size": 480,
+     "offset": 0,
+     "color": "rgba(245,120,20,0.16)"
+    },
+    {
+     "kind": "columns",
+     "align": "end",
+     "count": 1,
+     "size": 200,
+     "offset": 0,
+     "color": "rgba(245,120,20,0.16)"
+    },
+    {
+     "kind": "columns",
+     "align": "start",
+     "count": 1,
+     "size": 60,
+     "offset": 0,
+     "color": "rgba(245,120,20,0.16)"
+    }
+   ]
+  },
+  "A2.dc.html": {
+   "x": 1160,
+   "y": 0,
+   "w": 1080,
+   "h": 1920,
+   "title": "A2 — 본문 · 강좌 112개",
+   "guides": [
+    {
+     "kind": "rows",
+     "align": "start",
+     "count": 1,
+     "size": 300,
+     "offset": 0,
+     "color": "rgba(245,120,20,0.16)"
+    },
+    {
+     "kind": "rows",
+     "align": "end",
+     "count": 1,
+     "size": 480,
+     "offset": 0,
+     "color": "rgba(245,120,20,0.16)"
+    },
+    {
+     "kind": "columns",
+     "align": "end",
+     "count": 1,
+     "size": 200,
+     "offset": 0,
+     "color": "rgba(245,120,20,0.16)"
+    },
+    {
+     "kind": "columns",
+     "align": "start",
+     "count": 1,
+     "size": 60,
+     "offset": 0,
+     "color": "rgba(245,120,20,0.16)"
+    }
+   ]
+  },
+  "B1.dc.html": {
+   "x": 2560,
+   "y": 0,
+   "w": 1080,
+   "h": 1920,
+   "title": "B1 — 훅 · 전구 간판",
+   "guides": [
+    {
+     "kind": "rows",
+     "align": "start",
+     "count": 1,
+     "size": 300,
+     "offset": 0,
+     "color": "rgba(255,60,60,0.10)"
+    },
+    {
+     "kind": "rows",
+     "align": "end",
+     "count": 1,
+     "size": 480,
+     "offset": 0,
+     "color": "rgba(255,60,60,0.10)"
+    },
+    {
+     "kind": "columns",
+     "align": "end",
+     "count": 1,
+     "size": 200,
+     "offset": 0,
+     "color": "rgba(255,60,60,0.10)"
+    },
+    {
+     "kind": "columns",
+     "align": "start",
+     "count": 1,
+     "size": 60,
+     "offset": 0,
+     "color": "rgba(255,60,60,0.10)"
+    }
+   ]
+  },
+  "B2.dc.html": {
+   "x": 3720,
+   "y": 0,
+   "w": 1080,
+   "h": 1920,
+   "title": "B2 — 본문 · 층별 안내판",
+   "guides": [
+    {
+     "kind": "rows",
+     "align": "start",
+     "count": 1,
+     "size": 300,
+     "offset": 0,
+     "color": "rgba(255,60,60,0.10)"
+    },
+    {
+     "kind": "rows",
+     "align": "end",
+     "count": 1,
+     "size": 480,
+     "offset": 0,
+     "color": "rgba(255,60,60,0.10)"
+    },
+    {
+     "kind": "columns",
+     "align": "end",
+     "count": 1,
+     "size": 200,
+     "offset": 0,
+     "color": "rgba(255,60,60,0.10)"
+    },
+    {
+     "kind": "columns",
+     "align": "start",
+     "count": 1,
+     "size": 60,
+     "offset": 0,
+     "color": "rgba(255,60,60,0.10)"
+    }
+   ]
+  },
+  "C1.dc.html": {
+   "x": 5120,
+   "y": 0,
+   "w": 1080,
+   "h": 1920,
+   "title": "C1 — 훅 · 걱정 쪽지와 쇼핑 가방",
+   "guides": [
+    {
+     "kind": "rows",
+     "align": "start",
+     "count": 1,
+     "size": 300,
+     "offset": 0,
+     "color": "rgba(245,120,20,0.16)"
+    },
+    {
+     "kind": "rows",
+     "align": "end",
+     "count": 1,
+     "size": 480,
+     "offset": 0,
+     "color": "rgba(245,120,20,0.16)"
+    },
+    {
+     "kind": "columns",
+     "align": "end",
+     "count": 1,
+     "size": 200,
+     "offset": 0,
+     "color": "rgba(245,120,20,0.16)"
+    },
+    {
+     "kind": "columns",
+     "align": "start",
+     "count": 1,
+     "size": 60,
+     "offset": 0,
+     "color": "rgba(245,120,20,0.16)"
+    }
+   ]
+  },
+  "C2.dc.html": {
+   "x": 6280,
+   "y": 0,
+   "w": 1080,
+   "h": 1920,
+   "title": "C2 — 본문 · 영수증",
+   "guides": [
+    {
+     "kind": "rows",
+     "align": "start",
+     "count": 1,
+     "size": 300,
+     "offset": 0,
+     "color": "rgba(245,120,20,0.16)"
+    },
+    {
+     "kind": "rows",
+     "align": "end",
+     "count": 1,
+     "size": 480,
+     "offset": 0,
+     "color": "rgba(245,120,20,0.16)"
+    },
+    {
+     "kind": "columns",
+     "align": "end",
+     "count": 1,
+     "size": 200,
+     "offset": 0,
+     "color": "rgba(245,120,20,0.16)"
+    },
+    {
+     "kind": "columns",
+     "align": "start",
+     "count": 1,
+     "size": 60,
+     "offset": 0,
+     "color": "rgba(245,120,20,0.16)"
+    }
+   ]
+  },
+  "SafeGuide.dc.html": {
+   "x": 0,
+   "y": 2320,
+   "w": 1080,
+   "h": 1920,
+   "title": "참고 · 화면 안전 영역 가이드 설명 (영상에 안 나와요)"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "A2.dc.html",
+  "B1.dc.html",
+  "B2.dc.html",
+  "C1.dc.html",
+  "C2.dc.html",
+  "SafeGuide.dc.html"
+ ],
+ "notes": {
+  "pick": {
+   "x": -900,
+   "y": -980,
+   "w": 700,
+   "text": "고르는 법\n\n시안 중에 골라 주세요 · 섞어도 돼요(“A 움직임에 B 색”) · 판을 직접 고쳐도 돼요.\n\n여기 없으면 원하는 스타일 · 참조 이미지 · 넣고 싶은 움직임을 알려 주세요 — 영상 · 이미지 첨부나 말로.\n\n그림을 만들어 주시면 그걸 써요 · 그림까지 넣은 시안을 지금 보고 싶으면 말씀해 주세요 — 그림 프롬프트를 드려요.",
+   "fill": "gray",
+   "size": "l"
+  },
+  "A": {
+   "x": 0,
+   "y": -980,
+   "w": 700,
+   "text": "시안 A — 층 안내 화면 (정석)\n\n엘리베이터 단추를 누르면 화면이 다음 층으로 바뀌어요. 지딜한마당 영상의 결을 잇되 깊이와 카메라를 더한 깔끔한 화면.\n룩: 눈빛 흰 바탕 · 남색 글자 · 겨울 빨강 하나.\n맞는 영상: 정보가 또렷해야 하는 안내 · 모집.\n\n(참고) 움직임 — 커서 누름 · 단추가 숫자로 모핑 · 막대 자람 · 숫자 올라감",
+   "fill": "blue",
+   "size": "l"
+  },
+  "B": {
+   "x": 2560,
+   "y": -980,
+   "w": 700,
+   "text": "시안 B — 전구 간판과 층별 안내판 (MotionStudio Style)\n\n겨울밤 백화점 앞에 서서 간판에 불이 켜지는 것을 올려다봐요. 창 안의 오리 선생님 자리는 애니메이션 캐릭터를 넣을 수 있어요.\n룩: 짙은 초록 밤 · 와인색 간판 · 금빛 전구 · 눈.\n맞는 영상: 방학 내내 거는 분위기 있는 홍보 · 애니메이션과 한 세트.\n\n(참고) 움직임 — 전구 차례로 켜짐 · 아래에서 위로 올려 찍기 · 안내판 층 띠 내려감 · 눈 내림",
+   "fill": "orange",
+   "size": "l"
+  },
+  "C": {
+   "x": 5120,
+   "y": -980,
+   "w": 700,
+   "text": "시안 C — 걱정 쪽지와 영수증 (MotionStudio Style)\n\n걱정 쪽지가 쇼핑 가방에 쏙 들어가고, 강좌 수는 영수증 합계로 찍혀 나와요. 손글씨가 선생님께 말을 거는 느낌.\n룩: 크림 종이 · 손글씨 · 빨강 가방 · 청록 펜.\n맞는 영상: 친근하고 따뜻한 말 걸기 · 공감이 먼저인 홍보.\n\n(참고) 움직임 — 쪽지 떨어짐 · 손글씨 써짐 · 영수증 뽑혀 나옴 · 펜 동그라미",
+   "fill": "green",
+   "size": "l"
+  },
+  "safe_row": {
+   "kind": "title1",
+   "text": "참고 — 영상에는 안 나와요",
+   "x": 0,
+   "y": 2020,
+   "maxW": 2240
+  },
+  "safe_note": {
+   "x": 1160,
+   "y": 2320,
+   "w": 1120,
+   "fill": "teal",
+   "size": 40,
+   "text": "🎬 장면 화면의 옅은 빨간 · 주황 띠 = 쇼츠 안전 영역 가이드\n\n폰에서 메뉴 · 버튼 · 제목에 가려지는 자리예요. 핵심 글은 띠 밖에 둬요.\n\n영상에는 안 나와요 · 자세한 설명은 왼쪽 화면"
+  }
+ },
+ "designSystems": []
+}
