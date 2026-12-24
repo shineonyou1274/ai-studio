@@ -1,0 +1,4 @@
+N1_유진빵떡_t1 lang=ko p=0.99 [('어머,', np.float64(0.0), np.float64(0.72)), ('이', np.float64(1.38), np.float64(1.48)), ('빵뚝은', np.float64(1.48), np.float64(2.14)), ('뭐니?', np.float64(2.14), np.float64(2.56)), ('격떨어지게?', np.float64(3.5), np.float64(4.64))]
+N2_유진왕관_t1 lang=ko p=0.96 [('매주가', np.float64(0.0), np.float64(1.96)), ('웬', np.float64(1.96), np.float64(2.12)), ('왕건?', np.float64(2.12), np.float64(2.56)), ('킹킹!', np.float64(3.22), np.float64(4.0))]
+N3_세라그래서왜_t1 lang=ko p=0.96 [('그래서', np.float64(1.38), np.float64(2.18)), ('왜?', np.float64(2.18), np.float64(2.48))]
+우유붓기_t1 lang=en p=0.34 [('So,', np.float64(0.0), np.float64(0.96)), ("that's", np.float64(4.5), np.float64(4.5)), ('it', np.float64(4.5), np.float64(4.5)), ('for', np.float64(4.5), np.float64(4.5)), ('this', np.float64(4.5), np.float64(4.5)), ('video.', np.float64(4.5), np.float64(4.5))]

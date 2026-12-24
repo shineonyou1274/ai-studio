@@ -1,0 +1,15 @@
+5s, 9:16, one continuous shot. No background music; quiet office room tone only. Look: a 1997 Korean TV drama on 35mm film, cool flat fluorescent office light, soft fine grain, not digital-sharp.
+Location: the 1997 teachers' office from the reference video. The reference image is the same office's grey door with a small glass window, empty; keep the door, window, walls, light and colors exactly. Use the reference video only for the room, its light, the teacher's look and the plain girl's look; do not copy its shots, its dialogue, its camera or the two girls behind the door glass.
+Continues from: the previous shot ended on this grey door's small window; behind the closed door someone has been listening in.
+[Art] <<<9ce3b3a3-3dcf-4875-91b3-5d6b143bd565>>> is Yujin. Keep her face and hair exactly: shoulder-length dark-brown hair with outward-flipped ends and soft feathered bangs. She wears <<<c9803041-af71-4ec4-b7e4-1894a3227a0e>>>: a navy school blazer, white blouse, black ribbon. Glossy strawberry-pink lip gloss.
+At the teacher's desk on the right: <<<15de9df6-3354-4f72-acbb-b936545a0838>>> in <<<d8506b2f-739a-4d94-9ab5-aac1d25bf844>>>, the thin tired teacher, sitting behind stacks of papers, a crumpled white shirt and an old patterned tie. Standing beside the desk: <<<f0f79647-244a-4334-86c4-c3301ce60146>>> in <<<d6002536-87a9-4b3d-82de-b4013bf9b092>>>, the plain girl in an oversized baggy navy blazer, messy updo with loose strands, thick black glasses <<<fc7f7171-8f33-42ae-b0fa-bfaa5b9ffc30>>>, holding a worn navy canvas backpack <<<8ad2ebbf-ad77-448c-9992-b0a6af4b85d5>>> by one strap at her side.
+[Acting] Trigger: Yujin was listening behind the door and just heard there is no proof yet.
+0-1.2s: the door swings open and Yujin strides straight in, chin up, eyes already on the backpack.
+1.2-2.0s: she stops beside the desk, in front of the teacher.
+2.0-4.0s: her lips clearly move with every syllable as she says low and slow, never raising her voice, EXACT Korean: "선생님, 가방 뒤져 보면 되잖아요." Her voice identity comes from the reference audio.
+4.0-5.0s: lips close; she lunges and grabs the backpack strap out of the plain girl's hand. The plain girl does not cry; she only lets go. The teacher looks up from his papers.
+[Dialogue] Use the reference audio only for voice timbre; never speak the words in the reference audio. Only this Korean line is spoken, no other words. Clear, crisp Korean enunciation.
+[Camera] Inside the office facing the door at eye level, medium shot, 35mm f/2.8; a short pan right following Yujin from the door to the desk, then locked. Normal speed.
+End on: Yujin's hand gripping the backpack strap above the desk, the teacher looking up, the plain girl's empty hand.
+Preserve: all three faces, hair, uniforms, glasses, the backpack, the office.
+Avoid: shouting, an evil laugh, a warm smile, other students in the room, faces in the door window, long straight hair on Yujin, readable lettering, logos, name tags, looking at the camera, background music, glowing eyes.
